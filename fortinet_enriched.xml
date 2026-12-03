@@ -5,7 +5,7 @@
     <link>https://fortiguard.fortinet.com/psirt</link>
     <description>Fortinet PSIRT advisories enriched with affected and fixed versions</description>
     <language>en</language>
-    <lastBuildDate>Tue, 01 Dec 2026 23:38:18 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 04:46:19 +0000</lastBuildDate>
     <item>
       <title>Improper certificate validation in RADIUS protocol</title>
       <link>https://fortiguard.fortinet.com/psirt/FG-IR-26-247</link>
