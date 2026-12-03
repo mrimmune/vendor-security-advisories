@@ -1,6 +1,30 @@
 [
   {
     "Vendor": "Cisco",
+    "AdvisoryKey": "cisco-sa-nov2026-java-rce-eCa6ss9z",
+    "Title": "Vulnerability in Oracle OpenJDK (Java4Shell) Affecting Cisco Products: November 2026",
+    "URL": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-nov2026-java-rce-eCa6ss9z",
+    "Severity": "HIGH",
+    "CVE": [
+      "CVE-2026-114938"
+    ],
+    "CVSS": null,
+    "AffectedProduct": [
+      "Cisco IQ Virtual Appliance",
+      "Crosswork Workflow Manager"
+    ],
+    "AffectedVersions": [],
+    "FixedVersion": [
+      "Cisco IQ Virtual Appliance -> v1.3.2 (Dec 2026)",
+      "Crosswork Workflow Manager -> 3.0 (Dec 2026)"
+    ],
+    "OriginalPublishedDate": "2026-11-18T16:00:00",
+    "LastUpdated": "2026-12-02T19:47:23",
+    "Summary": "<p>On November 17, 2026, Oracle announced the availability of fixes for a vulnerability in OpenJDK that could lead to remote code execution identified by CVE-2026-114938.</p>\r\n<p>The vulnerability affects OpenJDK Java 17.0.6 and later on x86-64 platforms when processing Base64 encoded content.&nbsp;</p>\r\n<p>For more information, see the <a href=\"https://www.oracle.com/security-alerts/cspunov2026.html\">Oracle Critical Security Patch Update Advisory - November 2026</a> and the <a href=\"https://openjdk.org/groups/vulnerability/advisories/2026-11-17\">OpenJDK Vulnerability Advisory: 2026/11/17</a>.</p>\r\n<p>For additional information, see the Talos blog post: <a href=\"https://blog.talosintelligence.com/java4shell/\">Talos Threat Advisory CVE-2026-114938: Critical vulnerability in OpenJDK JAVA</a></p>\r\n<p><strong>Important</strong>: If a product is not listed within this advisory, Cisco's review indicates that the product is not affected by this vulnerability.</p>\r\n<p>This advisory is available at the following link:<br><a href=\"https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-nov2026-java-rce-eCa6ss9z\">https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-nov2026-java-rce-eCa6ss9z</a></p>",
+    "CSAFURL": "https://sec.cloudapps.cisco.com/security/center/contentjson/CiscoSecurityAdvisory/cisco-sa-nov2026-java-rce-eCa6ss9z/csaf/cisco-sa-nov2026-java-rce-eCa6ss9z.json"
+  },
+  {
+    "Vendor": "Cisco",
     "AdvisoryKey": "cisco-sa-nginx-nov-2026-e8jska2s",
     "Title": "Vulnerabilities in nginx Affecting Cisco Products: November 2026",
     "URL": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-nginx-nov-2026-e8jska2s",
@@ -61,28 +85,6 @@
     "LastUpdated": "2026-12-01T16:11:16",
     "Summary": "<p>On November 19, 2026, the PHP Foundation announced the availability of security fixes that address a critical vulnerability that could lead to remote code execution. This vulnerability is identified by CVE-2026-126714.</p>\r\n<p>For information about this vulnerability, see the advisory&nbsp;<a href=\"https://github.com/php/php-src/security/advisories/GHSA-fm2m-fjf5-v3cp\" target=\"_blank\" rel=\"noopener\">GHSA-fm2m-fjf5-v3cp</a>.&nbsp;This vulnerability is being referenced as <a href=\"https://depthfirst.com/research/phpaftershell\">phpAfterShell</a>.</p>\r\n<p>For information about Splunk products and offerings, see&nbsp;<a href=\"https://advisory.splunk.com/advisories/SVD-2026-1113\" target=\"_blank\" rel=\"noopener\">Vulnerabilities in PHP affecting Splunk Products - November 2026</a>.<br><br>This advisory is available at the following link:<br><a href=\"https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-phpaftershell-nov-2026-kT9pL4Xe\">https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-phpaftershell-nov-2026-kT9pL4Xe</a></p>",
     "CSAFURL": "https://sec.cloudapps.cisco.com/security/center/contentjson/CiscoSecurityAdvisory/cisco-sa-phpaftershell-nov-2026-kT9pL4Xe/csaf/cisco-sa-phpaftershell-nov-2026-kT9pL4Xe.json"
-  },
-  {
-    "Vendor": "Cisco",
-    "AdvisoryKey": "cisco-sa-nov2026-java-rce-eCa6ss9z",
-    "Title": "Vulnerability in Oracle OpenJDK (Java4Shell) Affecting Cisco Products: November 2026",
-    "URL": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-nov2026-java-rce-eCa6ss9z",
-    "Severity": "HIGH",
-    "CVE": [
-      "CVE-2026-114938"
-    ],
-    "CVSS": null,
-    "AffectedProduct": [
-      "Crosswork Workflow Manager"
-    ],
-    "AffectedVersions": [],
-    "FixedVersion": [
-      "Crosswork Workflow Manager -> 3.0 (Dec 2026)"
-    ],
-    "OriginalPublishedDate": "2026-11-18T16:00:00",
-    "LastUpdated": "2026-11-30T21:31:10",
-    "Summary": "<p>On November 17, 2026, Oracle announced the availability of fixes for a vulnerability in OpenJDK that could lead to remote code execution identified by CVE-2026-114938.</p>\r\n<p>The vulnerability affects OpenJDK Java 17.0.6 and later on x86-64 platforms when processing Base64 encoded content.&nbsp;</p>\r\n<p>For more information, see the <a href=\"https://www.oracle.com/security-alerts/cspunov2026.html\">Oracle Critical Security Patch Update Advisory - November 2026</a> and the <a href=\"https://openjdk.org/groups/vulnerability/advisories/2026-11-17\">OpenJDK Vulnerability Advisory: 2026/11/17</a>.</p>\r\n<p>For additional information, see the Talos blog post: <a href=\"https://blog.talosintelligence.com/java4shell/\">Talos Threat Advisory CVE-2026-114938: Critical vulnerability in OpenJDK JAVA</a></p>\r\n<p>This advisory will be updated as additional information becomes available.&nbsp;</p>\r\n<p>This advisory is available at the following link:<br><a href=\"https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-nov2026-java-rce-eCa6ss9z\">https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-nov2026-java-rce-eCa6ss9z</a></p>",
-    "CSAFURL": "https://sec.cloudapps.cisco.com/security/center/contentjson/CiscoSecurityAdvisory/cisco-sa-nov2026-java-rce-eCa6ss9z/csaf/cisco-sa-nov2026-java-rce-eCa6ss9z.json"
   },
   {
     "Vendor": "Cisco",
