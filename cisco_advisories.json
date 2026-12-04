@@ -1,27 +1,43 @@
 [
   {
     "Vendor": "Cisco",
-    "AdvisoryKey": "cisco-sa-nov2026-java-rce-eCa6ss9z",
-    "Title": "Vulnerability in Oracle OpenJDK (Java4Shell) Affecting Cisco Products: November 2026",
-    "URL": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-nov2026-java-rce-eCa6ss9z",
+    "AdvisoryKey": "cisco-sa-oct2026-node-js-Jj3SQ19u",
+    "Title": "Vulnerabilities in Node.js and Brotli Affecting Cisco Products: October 2026",
+    "URL": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-oct2026-node-js-Jj3SQ19u",
     "Severity": "HIGH",
     "CVE": [
-      "CVE-2026-114938"
+      "CVE-2026-105482",
+      "CVE-2026-105483",
+      "CVE-2026-106069",
+      "CVE-2026-111497"
     ],
-    "CVSS": null,
+    "CVSS": 7.4,
     "AffectedProduct": [
-      "Cisco IQ Virtual Appliance",
-      "Crosswork Workflow Manager"
+      "Cisco AppDynamics",
+      "Cisco Catalyst Center",
+      "Cisco CloudCenter",
+      "Cisco Firepower Extensible Operating System (FXOS)",
+      "Cisco ISE Passive Identity Connector",
+      "Cisco Identity Services Engine Software",
+      "Cisco License On-Prem",
+      "Cisco NX-OS Software",
+      "Cisco Nexus Dashboard Fabric Controller (NDFC), formerly Data Center Network Manager (DCNM)",
+      "Cisco Secure Endpoint",
+      "Cisco Secure Endpoint Private Cloud Administration Portal",
+      "Cisco Secure Endpoint Private Cloud Console",
+      "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software",
+      "Cisco Secure Firewall Management Center (FMC)",
+      "Cisco Secure Firewall Threat Defense (FTD) Software",
+      "Cisco Secure Malware Analytics",
+      "Cisco Smart License Utility",
+      "Cisco Virtualized Infrastructure Manager"
     ],
     "AffectedVersions": [],
-    "FixedVersion": [
-      "Cisco IQ Virtual Appliance -> v1.3.2 (Dec 2026)",
-      "Crosswork Workflow Manager -> 3.0 (Dec 2026)"
-    ],
-    "OriginalPublishedDate": "2026-11-18T16:00:00",
-    "LastUpdated": "2026-12-02T19:47:23",
-    "Summary": "<p>On November 17, 2026, Oracle announced the availability of fixes for a vulnerability in OpenJDK that could lead to remote code execution identified by CVE-2026-114938.</p>\r\n<p>The vulnerability affects OpenJDK Java 17.0.6 and later on x86-64 platforms when processing Base64 encoded content.&nbsp;</p>\r\n<p>For more information, see the <a href=\"https://www.oracle.com/security-alerts/cspunov2026.html\">Oracle Critical Security Patch Update Advisory - November 2026</a> and the <a href=\"https://openjdk.org/groups/vulnerability/advisories/2026-11-17\">OpenJDK Vulnerability Advisory: 2026/11/17</a>.</p>\r\n<p>For additional information, see the Talos blog post: <a href=\"https://blog.talosintelligence.com/java4shell/\">Talos Threat Advisory CVE-2026-114938: Critical vulnerability in OpenJDK JAVA</a></p>\r\n<p><strong>Important</strong>: If a product is not listed within this advisory, Cisco's review indicates that the product is not affected by this vulnerability.</p>\r\n<p>This advisory is available at the following link:<br><a href=\"https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-nov2026-java-rce-eCa6ss9z\">https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-nov2026-java-rce-eCa6ss9z</a></p>",
-    "CSAFURL": "https://sec.cloudapps.cisco.com/security/center/contentjson/CiscoSecurityAdvisory/cisco-sa-nov2026-java-rce-eCa6ss9z/csaf/cisco-sa-nov2026-java-rce-eCa6ss9z.json"
+    "FixedVersion": [],
+    "OriginalPublishedDate": "2026-10-27T21:30:00",
+    "LastUpdated": "2026-12-03T20:23:42",
+    "Summary": "\r\n<p>On October 21, 2026, Node.js announced the availability of fixes for multiple vulnerabilities across the following supported release lines: 22.x, 24.x, and 26.x.&nbsp;</p>\r\n<p>These vulnerabilities impact critical operations such as the Brotli decoder, DNS resolution, and TLS certificate validation. The vulnerabilities pose risks for remote code execution and traffic interception. For more information, see <a href=\"https://nodejs.org/en/blog/vulnerability/october-2026-security-releases\" target=\"_blank\" rel=\"noopener\">Node.js Security Release</a>.&nbsp;</p>\r\n<p>The following vulnerabilities have a Security Impact Rating (SIR) of High and are addressed in this advisory:&nbsp;</p>\r\n<ul>\r\n<li>CVE-2026-111497 - Brotli decoder out-of-bounds write; potential remote code execution</li>\r\n<li>CVE-2026-105482 - DNS resolution truncation involving embedded NUL characters</li>\r\n<li>CVE-2026-105483 - TLS hostname validation bypass using fullwidth IP digits</li>\r\n<li>CVE-2026-106069 - TLS hostname validation bypass with noncanonical IP addresses</li>\r\n</ul>\r\n<p>For information about Splunk products and offerings, including AppDynamics, see <a href=\"https://advisory.splunk.com/advisories/SVD-2026-1015\">Vulnerabilities in Node.js (CVE-2026-111497, CVE-2026-105482, CVE-2026-105483, CVE-2026-106069) on Splunk Products - October 2026</a></p>\r\n<p>This investigation was expanded to cover Brotli outside of Node.js on October 30, 2026. The Brotli decoder flaw (CVE-2026-111497), which is in the Google Brotli C decoder, is often bundled with or linked to other software, so products beyond Node.js may be affected. For software that may be affected, see&nbsp;<a title=\"https://broccoli2shell.com/\" href=\"https://broccoli2shell.com/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" data-outlook-id=\"33538e9f-dac8-44dc-a9e3-abc25ad3b5de\">Broccoli2Shell</a>.</p>\r\n<p><strong>Important: </strong>If a product is not listed within this advisory, Cisco's review indicates that the product is not affected by these vulnerabilities.</p>\r\n\r\n<p>This advisory is available at the following link:<br><a href=\"https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-oct2026-node-js-Jj3SQ19u\">https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-oct2026-node-js-Jj3SQ19u</a></p>",
+    "CSAFURL": "https://sec.cloudapps.cisco.com/security/center/contentjson/CiscoSecurityAdvisory/cisco-sa-oct2026-node-js-Jj3SQ19u/csaf/cisco-sa-oct2026-node-js-Jj3SQ19u.json"
   },
   {
     "Vendor": "Cisco",
@@ -48,6 +64,7 @@
       "CX SmartLog -> 1.2 (Dec 2026)",
       "Crosswork Hierarchical Controller -> 11.0.4 (Nov 2026) 12.0.1 (Nov 2026)",
       "Developer Sandbox -> 1.30.7 (Dec 2026)",
+      "Enterprise Network Function Virtualization Infrastructure Software -> 4.18.6 (Dec 2026) 26.2.2 (Dec 2026)",
       "IQ -> 1.3.2 (Dec 2026)",
       "Identity Services Engine (ISE) -> 3.5 Patch 5 (Dec 2026)",
       "Intersight -> 1.30.7, 1.31.f (Dec 2026)",
@@ -58,9 +75,85 @@
       "Webex Assistant for Meetings -> 1.15.16 (Nov 2026)"
     ],
     "OriginalPublishedDate": "2026-11-20T16:00:00",
-    "LastUpdated": "2026-12-01T19:55:40",
-    "Summary": "<p>On November 18, 2026, nginx announced the availability of a fix for multiple critical vulnerabilities in nginx that could lead to remote code execution. These vulnerabilities affect nginx releases 1.9.5 through 1.31.8 and is fixed in releases 1.31.9 (mainline) and 1.30.7 (stable).&nbsp;</p>\r\n<p>These vulnerabilities were identified by the following CVEs:</p>\r\n<ul>\r\n<li>CVE-2026-113425: NGINX ngx_mail_proxy_module vulnerability</li>\r\n<li>CVE-2026-121810: NGINX ngx_http_v3_module vulnerability</li>\r\n<li>CVE-2026-123007: NGINX ngx_http_v2_module vulnerability</li>\r\n<li>CVE-2026-123633: NGINX ngx_http_v2_module vulnerability</li>\r\n<li>CVE-2026-123634: NGINX resolver vulnerability</li>\r\n</ul>\r\n<p>For more information, see the <a href=\"https://nginx.org/en/security_advisories.html\">nginx Security Advisories</a>.</p>\r\n<p>This advisory will be updated as additional information becomes available.</p>\r\n<p>This advisory is available at the following link:<br><a href=\"https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-nginx-nov-2026-e8jska2s\" target=\"_blank\" rel=\"noopener\">https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-nginx-nov-2026-e8jska2s</a></p>",
+    "LastUpdated": "2026-12-03T18:55:35",
+    "Summary": "<p>On November 18, 2026, nginx announced the availability of a fix for multiple critical vulnerabilities in nginx that could lead to remote code execution. These vulnerabilities affect nginx releases 1.9.5 through 1.31.8 and is fixed in releases 1.31.9 (mainline) and 1.30.7 (stable).&nbsp;&nbsp;</p>\r\n<p>These vulnerabilities were identified by the following CVEs:</p>\r\n<ul>\r\n<li>CVE-2026-113425: NGINX ngx_mail_proxy_module vulnerability</li>\r\n<li>CVE-2026-121810: NGINX ngx_http_v3_module vulnerability</li>\r\n<li>CVE-2026-123007: NGINX ngx_http_v2_module vulnerability</li>\r\n<li>CVE-2026-123633: NGINX ngx_http_v2_module vulnerability</li>\r\n<li>CVE-2026-123634: NGINX resolver vulnerability</li>\r\n</ul>\r\n<p>For more information, see the <a href=\"https://nginx.org/en/security_advisories.html\">nginx Security Advisories</a>.</p>\r\n<p>This advisory will be updated as additional information becomes available.</p>\r\n<p>This advisory is available at the following link:<br><a href=\"https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-nginx-nov-2026-e8jska2s\" target=\"_blank\" rel=\"noopener\">https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-nginx-nov-2026-e8jska2s</a></p>",
     "CSAFURL": "https://sec.cloudapps.cisco.com/security/center/contentjson/CiscoSecurityAdvisory/cisco-sa-nginx-nov-2026-e8jska2s/csaf/cisco-sa-nginx-nov-2026-e8jska2s.json"
+  },
+  {
+    "Vendor": "Cisco",
+    "AdvisoryKey": "cisco-sa-finesse-ssrf-mmSuyugS",
+    "Title": "Cisco Finesse Server-Side Request Forgery Vulnerability",
+    "URL": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-finesse-ssrf-mmSuyugS",
+    "Severity": "HIGH",
+    "CVE": [
+      "CVE-2026-20362"
+    ],
+    "CVSS": 7.2,
+    "AffectedProduct": [
+      "Cisco Finesse",
+      "Cisco Unified Contact Center Express"
+    ],
+    "AffectedVersions": [
+      "Cisco Finesse 12.6(1)",
+      "Cisco Finesse 12.6(1)ES1",
+      "Cisco Finesse 12.6(1)ES10",
+      "Cisco Finesse 12.6(1)ES11",
+      "Cisco Finesse 12.6(1)ES2",
+      "Cisco Finesse 12.6(1)ES3",
+      "Cisco Finesse 12.6(1)ES4",
+      "Cisco Finesse 12.6(1)ES5",
+      "Cisco Finesse 12.6(1)ES6",
+      "Cisco Finesse 12.6(1)ES7",
+      "Cisco Finesse 12.6(1)ES8",
+      "Cisco Finesse 12.6(1)ES9",
+      "Cisco Finesse 12.6(2)",
+      "Cisco Finesse 12.6(2)ES1",
+      "Cisco Finesse 12.6(2)ES2",
+      "Cisco Finesse 12.6(2)ES3",
+      "Cisco Finesse 12.6(2)ES4",
+      "Cisco Finesse 12.6(2)ES5",
+      "Cisco Finesse 12.6(2)ES6",
+      "Cisco Finesse 12.6(2)ES7",
+      "Cisco Finesse 12.6(2)ES8",
+      "Cisco Finesse 15.0(1)",
+      "Cisco Finesse 15.0(1)ES202508",
+      "Cisco Finesse 15.0(1)ES202511",
+      "Cisco Finesse 15.0(1)SU1",
+      "Cisco Finesse 15.0(1)SU2"
+    ],
+    "FixedVersion": [
+      "12.6 -> 12.6(2) ES09",
+      "15.0 -> 15.0(1) SU1",
+      "15.0 -> 15.0(1) SU2 ES1"
+    ],
+    "OriginalPublishedDate": "2026-10-07T16:00:00",
+    "LastUpdated": "2026-12-03T13:30:20",
+    "Summary": "\r\n<p>A vulnerability in the web-based management interface of Cisco Finesse could allow an unauthenticated, remote attacker to conduct server-side request forgery (SSRF) attacks through an affected device.</p>\r\n<p>This vulnerability is due to improper input validation for specific HTTP requests. <span class=\"more\">An attacker could exploit this vulnerability by sending a crafted HTTP request to an affected device. A successful exploit could allow the attacker to obtain limited sensitive information for services that are associated with the affected device.</span></p>\r\n\r\n<p>Cisco has released software updates that address this vulnerability. There are no workarounds that address this vulnerability.</p>\r\n<p>This advisory is available at the following link:<br><a href=\"https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-finesse-ssrf-mmSuyugS\">https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-finesse-ssrf-mmSuyugS</a></p>",
+    "CSAFURL": "https://sec.cloudapps.cisco.com/security/center/contentjson/CiscoSecurityAdvisory/cisco-sa-finesse-ssrf-mmSuyugS/csaf/cisco-sa-finesse-ssrf-mmSuyugS.json"
+  },
+  {
+    "Vendor": "Cisco",
+    "AdvisoryKey": "cisco-sa-nov2026-java-rce-eCa6ss9z",
+    "Title": "Vulnerability in Oracle OpenJDK (Java4Shell) Affecting Cisco Products: November 2026",
+    "URL": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-nov2026-java-rce-eCa6ss9z",
+    "Severity": "HIGH",
+    "CVE": [
+      "CVE-2026-114938"
+    ],
+    "CVSS": null,
+    "AffectedProduct": [
+      "Cisco IQ Virtual Appliance",
+      "Crosswork Workflow Manager"
+    ],
+    "AffectedVersions": [],
+    "FixedVersion": [
+      "Cisco IQ Virtual Appliance -> v1.3.2 (Dec 2026)",
+      "Crosswork Workflow Manager -> 3.0 (Dec 2026)"
+    ],
+    "OriginalPublishedDate": "2026-11-18T16:00:00",
+    "LastUpdated": "2026-12-02T19:47:23",
+    "Summary": "<p>On November 17, 2026, Oracle announced the availability of fixes for a vulnerability in OpenJDK that could lead to remote code execution identified by CVE-2026-114938.</p>\r\n<p>The vulnerability affects OpenJDK Java 17.0.6 and later on x86-64 platforms when processing Base64 encoded content.&nbsp;</p>\r\n<p>For more information, see the <a href=\"https://www.oracle.com/security-alerts/cspunov2026.html\">Oracle Critical Security Patch Update Advisory - November 2026</a> and the <a href=\"https://openjdk.org/groups/vulnerability/advisories/2026-11-17\">OpenJDK Vulnerability Advisory: 2026/11/17</a>.</p>\r\n<p>For additional information, see the Talos blog post: <a href=\"https://blog.talosintelligence.com/java4shell/\">Talos Threat Advisory CVE-2026-114938: Critical vulnerability in OpenJDK JAVA</a></p>\r\n<p><strong>Important</strong>: If a product is not listed within this advisory, Cisco's review indicates that the product is not affected by this vulnerability.</p>\r\n<p>This advisory is available at the following link:<br><a href=\"https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-nov2026-java-rce-eCa6ss9z\">https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-nov2026-java-rce-eCa6ss9z</a></p>",
+    "CSAFURL": "https://sec.cloudapps.cisco.com/security/center/contentjson/CiscoSecurityAdvisory/cisco-sa-nov2026-java-rce-eCa6ss9z/csaf/cisco-sa-nov2026-java-rce-eCa6ss9z.json"
   },
   {
     "Vendor": "Cisco",
@@ -505,46 +598,6 @@
     "LastUpdated": "2026-11-25T18:29:45",
     "Summary": "\r\n<p>A vulnerability in the Unified Extensible Firmware Interface (UEFI) Shell implementation of Cisco UCS Servers and UCS-based appliances could allow an authenticated attacker with valid credentials for a user account with the role of <em>user</em> or <em>admin</em>&nbsp;or an unauthenticated attacker with physical access to an affected device to bypass UEFI Secure Boot validation checks and execute unauthorized software.</p>\r\n<p>This vulnerability is due to the availability of memory write commands in the UEFI Shell while UEFI Secure Boot is enabled on a device. An attacker could exploit this vulnerability by selecting the UEFI Shell boot option at boot time and using available shell commands to modify UEFI memory variables. A successful exploit could allow the attacker to manipulate the preboot environment, overwrite UEFI Secure Boot-related memory values, and execute unauthorized software on the affected device.</p>\r\n\r\n<p>Cisco has released software updates that address this vulnerability. There are no workarounds that address this vulnerability.</p>\r\n<p>This advisory is available at the following link:<br><a href=\"https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-ucs-uefi-sb-bypass-eb6xC5GW\">https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-ucs-uefi-sb-bypass-eb6xC5GW</a></p>",
     "CSAFURL": "https://sec.cloudapps.cisco.com/security/center/contentjson/CiscoSecurityAdvisory/cisco-sa-ucs-uefi-sb-bypass-eb6xC5GW/csaf/cisco-sa-ucs-uefi-sb-bypass-eb6xC5GW.json"
-  },
-  {
-    "Vendor": "Cisco",
-    "AdvisoryKey": "cisco-sa-oct2026-node-js-Jj3SQ19u",
-    "Title": "Vulnerabilities in Node.js and Brotli Affecting Cisco Products: October 2026",
-    "URL": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-oct2026-node-js-Jj3SQ19u",
-    "Severity": "HIGH",
-    "CVE": [
-      "CVE-2026-105482",
-      "CVE-2026-105483",
-      "CVE-2026-106069",
-      "CVE-2026-111497"
-    ],
-    "CVSS": 7.4,
-    "AffectedProduct": [
-      "Cisco AppDynamics",
-      "Cisco Catalyst Center",
-      "Cisco CloudCenter",
-      "Cisco Firepower Extensible Operating System (FXOS)",
-      "Cisco ISE Passive Identity Connector",
-      "Cisco Identity Services Engine Software",
-      "Cisco License On-Prem",
-      "Cisco NX-OS Software",
-      "Cisco Nexus Dashboard Fabric Controller (NDFC), formerly Data Center Network Manager (DCNM)",
-      "Cisco Secure Endpoint",
-      "Cisco Secure Endpoint Private Cloud Administration Portal",
-      "Cisco Secure Endpoint Private Cloud Console",
-      "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software",
-      "Cisco Secure Firewall Management Center (FMC)",
-      "Cisco Secure Firewall Threat Defense (FTD) Software",
-      "Cisco Secure Malware Analytics",
-      "Cisco Smart License Utility",
-      "Cisco Virtualized Infrastructure Manager"
-    ],
-    "AffectedVersions": [],
-    "FixedVersion": [],
-    "OriginalPublishedDate": "2026-10-27T21:30:00",
-    "LastUpdated": "2026-11-24T21:17:47",
-    "Summary": "\r\n<p>On October 21, 2026, Node.js announced the availability of fixes for multiple vulnerabilities across the following supported release lines: 22.x, 24.x, and 26.x.&nbsp;</p>\r\n<p>These vulnerabilities impact critical operations such as the Brotli decoder, DNS resolution, and TLS certificate validation. The vulnerabilities pose risks for remote code execution and traffic interception. For more information, see <a href=\"https://nodejs.org/en/blog/vulnerability/october-2026-security-releases\" target=\"_blank\" rel=\"noopener\">Node.js Security Release</a>.&nbsp;</p>\r\n<p>The following vulnerabilities have a Security Impact Rating (SIR) of High and are addressed in this advisory:&nbsp;</p>\r\n<ul>\r\n<li>CVE-2026-111497 - Brotli decoder out-of-bounds write; potential remote code execution</li>\r\n<li>CVE-2026-105482 - DNS resolution truncation involving embedded NUL characters</li>\r\n<li>CVE-2026-105483 - TLS hostname validation bypass using fullwidth IP digits</li>\r\n<li>CVE-2026-106069 - TLS hostname validation bypass with noncanonical IP addresses</li>\r\n</ul>\r\n<p>For information about Splunk products and offerings, including AppDynamics, see <a href=\"https://advisory.splunk.com/advisories/SVD-2026-1015\">Vulnerabilities in Node.js (CVE-2026-111497, CVE-2026-105482, CVE-2026-105483, CVE-2026-106069) on Splunk Products - October 2026</a></p>\r\n<p>This investigation was expanded to cover Brotli outside of Node.js on October 30, 2026. The Brotli decoder flaw (CVE-2026-111497), which is in the Google Brotli C decoder, is often bundled with or linked to other software, so products beyond Node.js may be affected. For software that may be affected, see&nbsp;<a title=\"https://broccoli2shell.com/\" href=\"https://broccoli2shell.com/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" data-outlook-id=\"33538e9f-dac8-44dc-a9e3-abc25ad3b5de\">Broccoli2Shell</a>.</p>\r\n<p><strong>Important: </strong>If a product is not listed within this advisory, Cisco's review indicates that the product is not affected by these vulnerabilities.</p>\r\n\r\n<p>This advisory is available at the following link:<br><a href=\"https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-oct2026-node-js-Jj3SQ19u\">https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-oct2026-node-js-Jj3SQ19u</a></p>",
-    "CSAFURL": "https://sec.cloudapps.cisco.com/security/center/contentjson/CiscoSecurityAdvisory/cisco-sa-oct2026-node-js-Jj3SQ19u/csaf/cisco-sa-oct2026-node-js-Jj3SQ19u.json"
   },
   {
     "Vendor": "Cisco",
@@ -1241,57 +1294,6 @@
     "LastUpdated": "2026-11-03T17:05:12",
     "Summary": "\r\n<p>A vulnerability in the email parsing of Cisco AsyncOS Software for Cisco Secure Email Gateway could allow an unauthenticated, remote attacker to execute arbitrary commands with <em>root</em> privileges on the underlying operating system.</p>\r\n<p>This vulnerability is due to insufficient validation in the email parsing logic. An attacker could exploit this vulnerability by sending a crafted email message that contains malicious SQL statements through an affected device. A successful exploit could allow the attacker to execute arbitrary SQL statements, leading to command execution with <em>root</em> privileges on the underlying operating system.</p>\r\n\r\n<p>Cisco has released software updates that address this vulnerability. There are no workarounds that address this vulnerability.</p>\r\n<p>This advisory is available at the following link:<br><a href=\"https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-inj-2bLVGmhX\">https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-inj-2bLVGmhX</a></p>",
     "CSAFURL": "https://sec.cloudapps.cisco.com/security/center/contentjson/CiscoSecurityAdvisory/cisco-sa-esa-inj-2bLVGmhX/csaf/cisco-sa-esa-inj-2bLVGmhX.json"
-  },
-  {
-    "Vendor": "Cisco",
-    "AdvisoryKey": "cisco-sa-finesse-ssrf-mmSuyugS",
-    "Title": "Cisco Finesse Server-Side Request Forgery Vulnerability",
-    "URL": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-finesse-ssrf-mmSuyugS",
-    "Severity": "HIGH",
-    "CVE": [
-      "CVE-2026-20362"
-    ],
-    "CVSS": 7.2,
-    "AffectedProduct": [
-      "Cisco Finesse",
-      "Cisco Unified Contact Center Express"
-    ],
-    "AffectedVersions": [
-      "Cisco Finesse 12.6(1)",
-      "Cisco Finesse 12.6(1)ES1",
-      "Cisco Finesse 12.6(1)ES10",
-      "Cisco Finesse 12.6(1)ES11",
-      "Cisco Finesse 12.6(1)ES2",
-      "Cisco Finesse 12.6(1)ES3",
-      "Cisco Finesse 12.6(1)ES4",
-      "Cisco Finesse 12.6(1)ES5",
-      "Cisco Finesse 12.6(1)ES6",
-      "Cisco Finesse 12.6(1)ES7",
-      "Cisco Finesse 12.6(1)ES8",
-      "Cisco Finesse 12.6(1)ES9",
-      "Cisco Finesse 12.6(2)",
-      "Cisco Finesse 12.6(2)ES1",
-      "Cisco Finesse 12.6(2)ES2",
-      "Cisco Finesse 12.6(2)ES3",
-      "Cisco Finesse 12.6(2)ES4",
-      "Cisco Finesse 12.6(2)ES5",
-      "Cisco Finesse 12.6(2)ES6",
-      "Cisco Finesse 12.6(2)ES7",
-      "Cisco Finesse 12.6(2)ES8",
-      "Cisco Finesse 15.0(1)",
-      "Cisco Finesse 15.0(1)ES202508",
-      "Cisco Finesse 15.0(1)ES202511",
-      "Cisco Finesse 15.0(1)SU1",
-      "Cisco Finesse 15.0(1)SU2"
-    ],
-    "FixedVersion": [
-      "15.0 -> 15.0(1) SU1",
-      "15.0 -> 15.0(1) SU2 ES1"
-    ],
-    "OriginalPublishedDate": "2026-10-07T16:00:00",
-    "LastUpdated": "2026-10-29T21:22:28",
-    "Summary": "\r\n<p>A vulnerability in the web-based management interface of Cisco Finesse could allow an unauthenticated, remote attacker to conduct server-side request forgery (SSRF) attacks through an affected device.</p>\r\n<p>This vulnerability is due to improper input validation for specific HTTP requests. <span class=\"more\">An attacker could exploit this vulnerability by sending a crafted HTTP request to an affected device. A successful exploit could allow the attacker to obtain limited sensitive information for services that are associated with the affected device.</span></p>\r\n\r\n<p>Cisco plans to release software updates that address this vulnerability. There are no workarounds that address this vulnerability.</p>\r\n<p>This advisory is available at the following link:<br><a href=\"https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-finesse-ssrf-mmSuyugS\">https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-finesse-ssrf-mmSuyugS</a></p>",
-    "CSAFURL": "https://sec.cloudapps.cisco.com/security/center/contentjson/CiscoSecurityAdvisory/cisco-sa-finesse-ssrf-mmSuyugS/csaf/cisco-sa-finesse-ssrf-mmSuyugS.json"
   },
   {
     "Vendor": "Cisco",
