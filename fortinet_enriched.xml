@@ -5,7 +5,14 @@
     <link>https://fortiguard.fortinet.com/psirt</link>
     <description>Fortinet PSIRT advisories enriched with affected and fixed versions</description>
     <language>en</language>
-    <lastBuildDate>Fri, 04 Dec 2026 05:49:52 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 14:07:34 +0000</lastBuildDate>
+    <item>
+      <title>Double free in signal handler</title>
+      <link>https://fortiguard.fortinet.com/psirt/FG-IR-26-182</link>
+      <guid isPermaLink="true">https://fortiguard.fortinet.com/psirt/FG-IR-26-182</guid>
+      <pubDate>Tue, 13 Oct 2026 07:00:00 +0000</pubDate>
+      <description>{"Severity":"LOW","CVE":["CVE-2026-106175"],"AffectedProduct":["FortiOS 7.6","FortiOS 7.4","FortiOS 7.2","FortiProxy 7.6","FortiProxy 7.4","FortiProxy 7.2","FortiSwitch 7.6","FortiSwitch 7.4"],"AffectedVersions":[{"Product":"FortiOS 7.6","Versions":"7.6.0 through 7.6.9"},{"Product":"FortiOS 7.4","Versions":"7.4 all versions"},{"Product":"FortiOS 7.2","Versions":"7.2 all versions"},{"Product":"FortiProxy 7.6","Versions":"7.6.0 through 7.6.6"},{"Product":"FortiProxy 7.4","Versions":"7.4 all versions"},{"Product":"FortiProxy 7.2","Versions":"7.2 all versions"},{"Product":"FortiSwitch 7.6","Versions":"7.6.0 through 7.6.6"},{"Product":"FortiSwitch 7.4","Versions":"7.4 all versions"}],"FixedVersion":[{"Product":"FortiOS 7.6","Solution":"Upgrade to upcoming 7.6.10 or above"},{"Product":"FortiOS 7.4","Solution":"Migrate to a fixed release"},{"Product":"FortiOS 7.2","Solution":"Migrate to a fixed release"},{"Product":"FortiProxy 7.6","Solution":"Upgrade to 7.6.7 or above"},{"Product":"FortiProxy 7.4","Solution":"Migrate to a fixed release"},{"Product":"FortiProxy 7.2","Solution":"Migrate to a fixed release"},{"Product":"FortiSwitch 7.6","Solution":"Upgrade to 7.6.7 or above"},{"Product":"FortiSwitch 7.4","Solution":"Migrate to a fixed release"}],"AffectedVersionsText":"FortiOS 7.6: 7.6.0 through 7.6.9\nFortiOS 7.4: 7.4 all versions\nFortiOS 7.2: 7.2 all versions\nFortiProxy 7.6: 7.6.0 through 7.6.6\nFortiProxy 7.4: 7.4 all versions\nFortiProxy 7.2: 7.2 all versions\nFortiSwitch 7.6: 7.6.0 through 7.6.6\nFortiSwitch 7.4: 7.4 all versions","FixedVersionText":"FortiOS 7.6: Upgrade to upcoming 7.6.10 or above\nFortiOS 7.4: Migrate to a fixed release\nFortiOS 7.2: Migrate to a fixed release\nFortiProxy 7.6: Upgrade to 7.6.7 or above\nFortiProxy 7.4: Migrate to a fixed release\nFortiProxy 7.2: Migrate to a fixed release\nFortiSwitch 7.6: Upgrade to 7.6.7 or above\nFortiSwitch 7.4: Migrate to a fixed release","ExtractionStatus":"Version table extracted","OriginalPublishedDate":"Tue, 13 Oct 2026 00:00:00 -0700"}</description>
+    </item>
     <item>
       <title>Improper certificate validation in RADIUS protocol</title>
       <link>https://fortiguard.fortinet.com/psirt/FG-IR-26-247</link>
@@ -110,13 +117,6 @@
       <guid isPermaLink="true">https://fortiguard.fortinet.com/psirt/FG-IR-26-204</guid>
       <pubDate>Fri, 27 Nov 2026 14:51:17 +0000</pubDate>
       <description>{"Severity":"HIGH","CVE":["CVE-2026-126152"],"AffectedProduct":["FortiMail 8.0","FortiMail 7.6","FortiMail 7.4"],"AffectedVersions":[{"Product":"FortiMail 8.0","Versions":"8.0.0 through 8.0.1"},{"Product":"FortiMail 7.6","Versions":"7.6.0 through 7.6.6"},{"Product":"FortiMail 7.4","Versions":"7.4.0 through 7.4.8"}],"FixedVersion":[{"Product":"FortiMail 8.0","Solution":"Upgrade to 8.0.2 or above"},{"Product":"FortiMail 7.6","Solution":"Upgrade to 7.6.7 or above"},{"Product":"FortiMail 7.4","Solution":"Upgrade to 7.4.9 or above"}],"AffectedVersionsText":"FortiMail 8.0: 8.0.0 through 8.0.1\nFortiMail 7.6: 7.6.0 through 7.6.6\nFortiMail 7.4: 7.4.0 through 7.4.8","FixedVersionText":"FortiMail 8.0: Upgrade to 8.0.2 or above\nFortiMail 7.6: Upgrade to 7.6.7 or above\nFortiMail 7.4: Upgrade to 7.4.9 or above","ExtractionStatus":"Version table extracted","OriginalPublishedDate":"Tue, 10 Nov 2026 00:00:00 -0700"}</description>
-    </item>
-    <item>
-      <title>Authorization bypass through user-controlled key</title>
-      <link>https://fortiguard.fortinet.com/psirt/FG-IR-26-211</link>
-      <guid isPermaLink="true">https://fortiguard.fortinet.com/psirt/FG-IR-26-211</guid>
-      <pubDate>Fri, 27 Nov 2026 14:51:17 +0000</pubDate>
-      <description>{"Severity":"HIGH","CVE":["CVE-2026-126159"],"AffectedProduct":["FortiMail 8.0","FortiMail 7.6","FortiMail 7.4"],"AffectedVersions":[{"Product":"FortiMail 8.0","Versions":"8.0.0 through 8.0.1"},{"Product":"FortiMail 7.6","Versions":"7.6.0 through 7.6.6"},{"Product":"FortiMail 7.4","Versions":"7.4.0 through 7.4.8"}],"FixedVersion":[{"Product":"FortiMail 8.0","Solution":"Upgrade to 8.0.2 or above"},{"Product":"FortiMail 7.6","Solution":"Upgrade to 7.6.7 or above"},{"Product":"FortiMail 7.4","Solution":"Upgrade to 7.4.9 or above"}],"AffectedVersionsText":"FortiMail 8.0: 8.0.0 through 8.0.1\nFortiMail 7.6: 7.6.0 through 7.6.6\nFortiMail 7.4: 7.4.0 through 7.4.8","FixedVersionText":"FortiMail 8.0: Upgrade to 8.0.2 or above\nFortiMail 7.6: Upgrade to 7.6.7 or above\nFortiMail 7.4: Upgrade to 7.4.9 or above","ExtractionStatus":"Version table extracted","OriginalPublishedDate":"Tue, 10 Nov 2026 00:00:00 -0700"}</description>
     </item>
   </channel>
 </rss>
