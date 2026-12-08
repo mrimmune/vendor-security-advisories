@@ -1,0 +1,54 @@
+
+name: Test Trend Micro Collector V8
+on:
+  push:
+    branches: [test-trendmicro-v1]
+    paths:
+      - trendmicro_collector_v8.py
+      - .github/workflows/test-trendmicro-collector-v8.yml
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  regression:
+    if: github.ref == 'refs/heads/test-trendmicro-v1'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+
+    steps:
+      - uses: actions/checkout@v5
+
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+
+      - name: Check required fixtures
+        run: |
+          for f in trendmicro_collector_v7.py trendmicro_collector_v8.py trendmicro_ground_truth_v7.json trendmicro-collector-v6-results.zip trendmicro-collector-v7-results.zip trendmicro-collector-v1-results.zip; do
+            test -f "$f" || { echo "Missing fixture: $f"; exit 1; }
+          done
+
+      - run: python -m pip install beautifulsoup4
+
+      - run: python -m py_compile trendmicro_collector_v8.py
+
+      - run: python trendmicro_collector_v8.py --offline-zip trendmicro-collector-v6-results.zip --ground-truth trendmicro_ground_truth_v7.json --baseline trendmicro-collector-v7-results.zip --discovery trendmicro-collector-v1-results.zip
+
+      - name: Check regression results
+        run: |
+          python - <<'PY'
+          import json
+          d=json.load(open('trendmicro_v8_results/trendmicro_v8_debug.json'))
+          assert d['Succeeded']==d['CVEAvailable']==20
+          assert d['ProductionCount']==0
+          assert d['ReviewConfusionMatrix'].get('FN',0)==0
+          PY
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: trendmicro-collector-v8-results
+          path: trendmicro_v8_results/
+          retention-days: 7
+          if-no-files-found: error
