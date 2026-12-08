@@ -1,0 +1,122 @@
+{
+  "KA-0011637": {
+    "Review": true,
+    "Status": "AFFECTED",
+    "Evidence": "are vulnerable to a memory exhaustion vulnerability",
+    "SHA256": "a3d9e8832945f8addf56b81cac8d3c436abd41c7244ef6b33f4077ac883cbf41"
+  },
+  "KA-0024778": {
+    "Review": true,
+    "Status": "AFFECTED",
+    "Evidence": "Server and Agent Builds below 20113",
+    "SHA256": "9582d55d3c8d3da73e63a7949cea77562107ccf08bf7130bf8cc440b26c265e9"
+  },
+  "KA-0024708": {
+    "Review": false,
+    "Status": "NOT_AFFECTED_DSA",
+    "Evidence": "implementation of the library in the product is not affected",
+    "SHA256": "b2dd0525d7e015c60b60e617bfd044bc0518a0b6bbd999c5a0494bdfcfa658ab"
+  },
+  "KA-0011997": {
+    "Review": true,
+    "Status": "AFFECTED",
+    "Evidence": "exists within TPS 5.3.0",
+    "SHA256": "767a2d486e705358d8a062b4ff97a9cd1f61df770abf66ded6894f5954f7de1f"
+  },
+  "KA-0025138": {
+    "Review": true,
+    "Status": "MIXED",
+    "Evidence": "ETA for Hotfix release",
+    "SHA256": "adf080b333d340032d9790d74848191105e67c3848b94675a35f3e7facfa942d"
+  },
+  "KA-0024925": {
+    "Review": false,
+    "Status": "PROTECTION_ONLY",
+    "Evidence": "TrendAI Protection and Detection Against Exploitation",
+    "SHA256": "5ab1de5fe2419804e3de0f4a74e16ed296f5cc06faf1d9c12f57a80551261e11"
+  },
+  "KA-0024802": {
+    "Review": true,
+    "Status": "MIXED",
+    "Evidence": "Impacted - Critical Patch: CP B20113",
+    "SHA256": "1783462d814467105d4791810a4438671f681b856b010b93048cec95eb9b9350"
+  },
+  "KA-0024867": {
+    "Review": true,
+    "Status": "MIXED",
+    "Evidence": "Private Access Connector",
+    "SHA256": "b0e4ad57294bfe32c8db95eab348902c4a7878ad2c436fbfd2831a3a5bd59945"
+  },
+  "KA-0025027": {
+    "Review": true,
+    "Status": "MIXED",
+    "Evidence": "Impact Under Investigation",
+    "SHA256": "e9023a4b98bcb42b807841f38e3eb929c63af7f1e4dfc8a83d6eed41eb947c47"
+  },
+  "KA-0025110": {
+    "Review": true,
+    "Status": "MIXED",
+    "Evidence": "Deep Discovery Inspector",
+    "SHA256": "cb398673fe6ec85a1da0e3000fb025bf1b85d3616b1f137a5db0d4cb86e535f7"
+  },
+  "KA-0024789": {
+    "Review": false,
+    "Status": "PROTECTION_ONLY",
+    "Evidence": "PHP released an advisory",
+    "SHA256": "1c597b4c8650cc6c5e7a18f7cf599eca006a660310aed830be738faa84096bdc"
+  },
+  "KA-0025062": {
+    "Review": false,
+    "Status": "PROTECTION_ONLY",
+    "Evidence": "Affected 3rd Party Products",
+    "SHA256": "c3192bfd7504da22a6b723729e38d3558015d38804b5f2e13dc2010f5232ce9f"
+  },
+  "KA-0024830": {
+    "Review": false,
+    "Status": "PROTECTION_ONLY",
+    "Evidence": "Patched Node.js Versions",
+    "SHA256": "3acb7cd94ca1514375b0ece4f6e0fefba31bafeef4818f74cb4e36c42e82ca52"
+  },
+  "KA-0023728": {
+    "Review": true,
+    "Status": "MIXED",
+    "Evidence": "one of the components used by the sensor",
+    "SHA256": "d4f1bf7a244405af7b18fdce7cf9bc99c80048b42b4e963681f67f18dddc1f11"
+  },
+  "KA-0024592": {
+    "Review": false,
+    "Status": "NOT_AFFECTED_DSA",
+    "Evidence": "implementation of libcurl in DSA is not vulnerable",
+    "SHA256": "2038adb5675848070e4133608ebd7ce8ef6a731fb0896f51dc06d447a24e4451"
+  },
+  "KA-0022821": {
+    "Review": false,
+    "Status": "NOT_AFFECTED",
+    "Evidence": "SWP/Deep Security is not affected or impacted",
+    "SHA256": "01088d51ac7e65b201b21f7402edad1ff6e3bce1064fe691f54cde9a46e8476b"
+  },
+  "KA-0022458": {
+    "Review": true,
+    "Status": "AFFECTED",
+    "Evidence": "Apex One management console",
+    "SHA256": "2666fe01e61d20332ae4551c651d6f2fc80addf39764ea0b42a68ace1774c3b2"
+  },
+  "KA-0024257": {
+    "Review": true,
+    "Status": "POTENTIALLY_AFFECTED",
+    "Evidence": "may be susceptible to the reported issue",
+    "SHA256": "e707b9de0a6fc8ded6d4ffd28ef505b06ec515489b70d5395c2b39cf68812d7b"
+  },
+  "KA-0023937": {
+    "Review": false,
+    "Status": "HISTORICAL",
+    "Evidence": "Both vulnerabilities in this bulletin were resolved",
+    "SHA256": "c0798b10da6930740bc6034fe58914d39d8db879e63f973cc9d09f34324781cc"
+  },
+  "KA-0023936": {
+    "Review": true,
+    "Status": "FIX_REPORTED",
+    "Evidence": "Endpoint Basecamp updated the affected component",
+    "SHA256": "f9c97ae5cde81c326bb0682dfac1c7110814b44185d1b7f28122a061364834cd"
+  }
+}
