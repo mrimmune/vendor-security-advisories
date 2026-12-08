@@ -1,0 +1,41 @@
+
+name: Test Trend Micro Collector V2
+
+on:
+  push:
+    branches: [test-trendmicro-v1]
+    paths:
+      - trendmicro_collector_v2.py
+      - .github/workflows/test-trendmicro-collector-v2.yml
+
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    if: github.ref == 'refs/heads/test-trendmicro-v1'
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+
+    steps:
+      - uses: actions/checkout@v5
+
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+
+      - run: python -m pip install requests beautifulsoup4
+
+      - run: python -m py_compile trendmicro_collector.py trendmicro_collector_v2.py
+
+      - run: python trendmicro_collector_v2.py --limit 20
+
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: trendmicro-collector-v2-results
+          path: trendmicro_v2_results/
+          retention-days: 7
+          if-no-files-found: warn
