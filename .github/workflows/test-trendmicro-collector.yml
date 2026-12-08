@@ -1,0 +1,90 @@
+
+name: Test Trend Micro Collector V1
+
+on:
+  push:
+    branches:
+      - test-trendmicro-v1
+    paths:
+      - 'trendmicro_collector.py'
+      - '.github/workflows/test-trendmicro-collector.yml'
+
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  trendmicro-collector:
+    if: github.ref == 'refs/heads/test-trendmicro-v1'
+
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v5
+
+      - name: Set up Python
+        uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install requests
+
+      - name: Validate Python syntax
+        run: |
+          python -m py_compile trendmicro_collector.py
+
+      - name: Run Trend Micro Collector
+        run: |
+          python trendmicro_collector.py
+
+      - name: Validate discovery results
+        run: |
+          python - <<'PY'
+          import json
+          from pathlib import Path
+
+          path = Path(
+              "trendmicro_test_results/trendmicro_discovery.json"
+          )
+
+          data = json.loads(
+              path.read_text(encoding="utf-8")
+          )
+
+          records = data["Advisories"]
+          ids = [r["AdvisoryKey"] for r in records]
+
+          assert records, "No advisory records found"
+          assert len(ids) == len(set(ids)), "Duplicate IDs"
+          assert len(records) == data["StructuredRecords"]
+          assert len(ids) == data["UniqueAdvisoryIDs"]
+
+          print("Validation completed successfully")
+          print("Raw KA IDs:", data["RawKAIDs"])
+          print("Structured records:", len(records))
+          print("Unique IDs:", len(set(ids)))
+          print("Unmatched IDs:", data["UnmatchedKAIDs"])
+          print("Invalid dates:", data["InvalidDateRecords"])
+
+          for record in records[:10]:
+              print(
+                  record["AdvisoryKey"],
+                  record["LastUpdated"],
+                  record["Title"]
+              )
+          PY
+
+      - name: Upload collector results
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: trendmicro-collector-v1-results
+          path: trendmicro_test_results/
+          retention-days: 7
+          if-no-files-found: warn
