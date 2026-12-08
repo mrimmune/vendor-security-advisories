@@ -1,0 +1,56 @@
+
+name: Test Trend Micro Collector V5
+on:
+  push:
+    branches: [test-trendmicro-v1]
+    paths:
+      - trendmicro_collector_v5.py
+      - .github/workflows/test-trendmicro-collector-v5.yml
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    if: github.ref == 'refs/heads/test-trendmicro-v1'
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+
+    steps:
+      - uses: actions/checkout@v5
+
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+
+      - run: python -m pip install requests beautifulsoup4
+
+      - run: python -m py_compile trendmicro_collector_v5.py
+
+      - run: python trendmicro_collector_v5.py
+
+      - name: Validate test output
+        run: |
+          python - <<'PY'
+          import json, xml.etree.ElementTree as ET
+          from pathlib import Path
+          p = Path('trendmicro_v5_results')
+          d = json.loads((p/'trendmicro_v5_debug.json').read_text())
+          assert d['Succeeded'] == len(d['Advisories']) == 20
+          assert len({r['AdvisoryKey'] for r in d['Advisories']}) == 20
+          assert all(r['ProductionEligible'] is False for r in d['Advisories'])
+          items = ET.parse(p/'trendmicro_enriched_test.xml').findall('./channel/item')
+          assert len(items) == d['CandidateCount']
+          assert all(json.loads(i.findtext('description'))['ProductionEligible'] is False for i in items)
+          PY
+
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: trendmicro-collector-v5-results
+          path: |
+            trendmicro_v5_results/
+            trendmicro_v3_results/
+          retention-days: 7
+          if-no-files-found: error
