@@ -1,0 +1,56 @@
+
+name: Test Trend Micro PSIRT Probe
+
+on:
+  push:
+    branches:
+      - test-trendmicro-v1
+    paths:
+      - 'trendmicro_probe.py'
+      - '.github/workflows/test-trendmicro-probe.yml'
+
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  trendmicro-probe:
+    if: github.ref == 'refs/heads/test-trendmicro-v1'
+
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install requests beautifulsoup4
+
+      - name: Run Trend Micro PSIRT Probe
+        run: |
+          python trendmicro_probe.py
+
+      - name: Display probe results
+        if: always()
+        run: |
+          if [ -f trendmicro_probe_results/trendmicro_probe.json ]; then
+            cat trendmicro_probe_results/trendmicro_probe.json
+          fi
+
+      - name: Upload probe results
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: trendmicro-probe-results
+          path: trendmicro_probe_results/
+          retention-days: 7
+          if-no-files-found: warn
