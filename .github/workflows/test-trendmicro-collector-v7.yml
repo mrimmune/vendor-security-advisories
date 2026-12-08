@@ -1,0 +1,56 @@
+
+name: Test Trend Micro Collector V7
+on:
+  push:
+    branches: [test-trendmicro-v1]
+    paths:
+      - trendmicro_collector_v7.py
+      - trendmicro_ground_truth_v7.json
+      - trendmicro-collector-v6-results.zip
+      - .github/workflows/test-trendmicro-collector-v7.yml
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  regression:
+    if: github.ref == 'refs/heads/test-trendmicro-v1'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+
+    steps:
+      - uses: actions/checkout@v5
+
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+
+      - run: python -m pip install beautifulsoup4
+
+      - run: python -m py_compile trendmicro_collector_v7.py
+
+      - run: python trendmicro_collector_v7.py --offline-zip trendmicro-collector-v6-results.zip --ground-truth trendmicro_ground_truth_v7.json
+
+      - name: Validate test feeds
+        run: |
+          python - <<'PY'
+          import json, xml.etree.ElementTree as ET
+          from pathlib import Path
+          p=Path('trendmicro_v7_results')
+          d=json.loads((p/'trendmicro_v7_debug.json').read_text())
+          assert d['Succeeded']==20 and d['ProductionCount']==0
+          assert d['ReviewConfusionMatrix'].get('FN',0)==0
+          for name,count in [('validated',d['ValidatedCount']),('review',d['ReviewCount'])]:
+              items=ET.parse(p/f'trendmicro_{name}_test.xml').findall('./channel/item')
+              assert len(items)==count
+              assert all(json.loads(i.findtext('description'))['ProductionEligible'] is False for i in items)
+          PY
+
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: trendmicro-collector-v7-results
+          path: trendmicro_v7_results/
+          retention-days: 7
+          if-no-files-found: error
