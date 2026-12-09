@@ -97,26 +97,49 @@ jobs:
 
           d = json.loads(p.read_text(encoding='utf-8'))
 
+          raw = d['ReviewConfusionMatrix']
+
+          assert isinstance(raw, dict)
+          assert set(raw).issubset({'TP', 'FP', 'FN', 'TN'})
+          assert all(type(v) is int and v >= 0 for v in raw.values())
+
+          cm = {
+              key: raw.get(key, 0)
+              for key in ('TP', 'FP', 'FN', 'TN')
+          }
+
           print("Succeeded:", d['Succeeded'])
           print("CVE Available:", d['CVEAvailable'])
           print("Production Count:", d['ProductionCount'])
-          print("Confusion Matrix:", d['ReviewConfusionMatrix'])
+          print("Confusion Matrix:", cm)
 
           assert d['Succeeded'] == 20
           assert d['CVEAvailable'] == 20
           assert d['ProductionCount'] == 0
-          assert d['ReviewConfusionMatrix']['FN'] == 0
+
+          assert sum(cm.values()) == d['Succeeded'], \
+              "Confusion Matrix count mismatch"
+
+          assert cm['FN'] == 0, \
+              "False Negatives detected"
 
           print("All regression checks passed")
           PY
 
       - name: Show generated files
-        run: ls -lah trendmicro_v8_results/
+        if: always()
+        run: |
+          if [ -d trendmicro_v8_results ]; then
+            ls -lah trendmicro_v8_results/
+          else
+            echo "Results directory not found"
+          fi
 
       - name: Upload V8 test results
+        if: always()
         uses: actions/upload-artifact@v4
         with:
           name: trendmicro-collector-v8-results
           path: trendmicro_v8_results/
           retention-days: 7
-          if-no-files-found: error
+          if-no-files-found: warn
