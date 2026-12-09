@@ -1,10 +1,102 @@
 [
   {
     "Vendor": "Fortinet",
+    "Title": "HTTP/2 Bomb CVE-2026-49975",
+    "URL": "https://fortiguard.fortinet.com/psirt/FG-IR-26-163",
+    "PublishedDate": "Wed, 12 Aug 2026 00:00:00 -0700",
+    "CollectedAt": "2026-12-09T18:45:33.595683+00:00",
+    "AffectedProduct": [
+      "FortiAnalyzer 8.0",
+      "FortiAnalyzer 7.6",
+      "FortiAnalyzer 7.4",
+      "FortiAnalyzer 7.2",
+      "FortiManager 8.0",
+      "FortiManager 7.6",
+      "FortiManager 7.4",
+      "FortiManager 7.2"
+    ],
+    "AffectedVersions": [
+      {
+        "Product": "FortiAnalyzer 8.0",
+        "Versions": "8.0.0"
+      },
+      {
+        "Product": "FortiAnalyzer 7.6",
+        "Versions": "7.6.0 through 7.6.7"
+      },
+      {
+        "Product": "FortiAnalyzer 7.4",
+        "Versions": "7.4 all versions"
+      },
+      {
+        "Product": "FortiAnalyzer 7.2",
+        "Versions": "7.2 all versions"
+      },
+      {
+        "Product": "FortiManager 8.0",
+        "Versions": "8.0.0"
+      },
+      {
+        "Product": "FortiManager 7.6",
+        "Versions": "7.6.0 through 7.6.7"
+      },
+      {
+        "Product": "FortiManager 7.4",
+        "Versions": "7.4 all versions"
+      },
+      {
+        "Product": "FortiManager 7.2",
+        "Versions": "7.2 all versions"
+      }
+    ],
+    "FixedVersion": [
+      {
+        "Product": "FortiAnalyzer 8.0",
+        "Solution": "Upgrade to 8.0.1 or above"
+      },
+      {
+        "Product": "FortiAnalyzer 7.6",
+        "Solution": "Upgrade to 7.6.8 or above"
+      },
+      {
+        "Product": "FortiAnalyzer 7.4",
+        "Solution": "Migrate to a fixed release"
+      },
+      {
+        "Product": "FortiAnalyzer 7.2",
+        "Solution": "Migrate to a fixed release"
+      },
+      {
+        "Product": "FortiManager 8.0",
+        "Solution": "Upgrade to 8.0.1 or above"
+      },
+      {
+        "Product": "FortiManager 7.6",
+        "Solution": "Upgrade to 7.6.8 or above"
+      },
+      {
+        "Product": "FortiManager 7.4",
+        "Solution": "Migrate to a fixed release"
+      },
+      {
+        "Product": "FortiManager 7.2",
+        "Solution": "Migrate to a fixed release"
+      }
+    ],
+    "CVE": [
+      "CVE-2026-49975"
+    ],
+    "Severity": "MEDIUM",
+    "ExtractionStatus": "Version table extracted",
+    "ContentUpdatedAt": "",
+    "ContentHash": "d7ec8f7636cda2f9a3d02f00cfc4d245a23506990662f855a788b13f8b26f6cd"
+  },
+  {
+    "Vendor": "Fortinet",
     "Title": "Java4Shell Vulnerability - CVE-2026-114938",
     "URL": "https://fortiguard.fortinet.com/psirt/FG-IR-26-278",
     "PublishedDate": "Wed, 18 Nov 2026 00:00:00 -0700",
-    "CollectedAt": "2026-12-08T16:28:03.175120+00:00",
+    "CollectedAt": "2026-12-09T18:45:33.595683+00:00",
     "AffectedProduct": [],
     "AffectedVersions": [],
     "FixedVersion": [],
@@ -20,7 +112,7 @@
     "Title": "Double free in signal handler",
     "URL": "https://fortiguard.fortinet.com/psirt/FG-IR-26-182",
     "PublishedDate": "Tue, 13 Oct 2026 00:00:00 -0700",
-    "CollectedAt": "2026-12-08T16:28:03.175120+00:00",
+    "CollectedAt": "2026-12-09T18:45:33.595683+00:00",
     "AffectedProduct": [
       "FortiOS 7.6",
       "FortiOS 7.4",
@@ -112,7 +204,7 @@
     "Title": "NGINX vulnerabilities",
     "URL": "https://fortiguard.fortinet.com/psirt/FG-IR-26-279",
     "PublishedDate": "Fri, 20 Nov 2026 00:00:00 -0700",
-    "CollectedAt": "2026-12-08T16:28:03.175120+00:00",
+    "CollectedAt": "2026-12-09T18:45:33.595683+00:00",
     "AffectedProduct": [],
     "AffectedVersions": [],
     "FixedVersion": [],
@@ -136,7 +228,7 @@
     "Title": "Improper certificate validation in RADIUS protocol",
     "URL": "https://fortiguard.fortinet.com/psirt/FG-IR-26-247",
     "PublishedDate": "Tue, 10 Nov 2026 00:00:00 -0700",
-    "CollectedAt": "2026-12-08T16:28:03.175120+00:00",
+    "CollectedAt": "2026-12-09T18:45:33.595683+00:00",
     "AffectedProduct": [
       "FortiAnalyzer 8.0",
       "FortiAnalyzer 7.6",
@@ -336,7 +428,7 @@
     "Title": "Improper neutralization of special elements used in a template engine i",
     "URL": "https://fortiguard.fortinet.com/psirt/FG-IR-26-225",
     "PublishedDate": "Tue, 10 Nov 2026 00:00:00 -0700",
-    "CollectedAt": "2026-12-08T16:28:03.175120+00:00",
+    "CollectedAt": "2026-12-09T18:45:33.595683+00:00",
     "AffectedProduct": [
       "FortiManager 8.0",
       "FortiManager 7.6",
@@ -410,7 +502,7 @@
     "Title": "Improper neutralization of special elements used in an OS command",
     "URL": "https://fortiguard.fortinet.com/psirt/FG-IR-26-246",
     "PublishedDate": "Tue, 10 Nov 2026 00:00:00 -0700",
-    "CollectedAt": "2026-12-08T16:28:03.175120+00:00",
+    "CollectedAt": "2026-12-09T18:45:33.595683+00:00",
     "AffectedProduct": [
       "FortiAnalyzer 8.0",
       "FortiAnalyzer 7.6",
@@ -556,7 +648,7 @@
     "Title": "Improper neutralization of special elements used in an SQL command",
     "URL": "https://fortiguard.fortinet.com/psirt/FG-IR-26-221",
     "PublishedDate": "Tue, 10 Nov 2026 00:00:00 -0700",
-    "CollectedAt": "2026-12-08T16:28:03.175120+00:00",
+    "CollectedAt": "2026-12-09T18:45:33.595683+00:00",
     "AffectedProduct": [
       "FortiAnalyzer 7.6",
       "FortiAnalyzer 7.4",
@@ -684,7 +776,7 @@
     "Title": "Linux kernel RCE CVE-2026-98432",
     "URL": "https://fortiguard.fortinet.com/psirt/FG-IR-26-188",
     "PublishedDate": "Mon, 02 Nov 2026 00:00:00 -0700",
-    "CollectedAt": "2026-12-08T16:28:03.175120+00:00",
+    "CollectedAt": "2026-12-09T18:45:33.595683+00:00",
     "AffectedProduct": [],
     "AffectedVersions": [],
     "FixedVersion": [],
@@ -700,7 +792,7 @@
     "Title": "Node2Shell CVEs",
     "URL": "https://fortiguard.fortinet.com/psirt/FG-IR-26-187",
     "PublishedDate": "Mon, 26 Oct 2026 00:00:00 -0700",
-    "CollectedAt": "2026-12-08T16:28:03.175120+00:00",
+    "CollectedAt": "2026-12-09T18:45:33.595683+00:00",
     "AffectedProduct": [],
     "AffectedVersions": [],
     "FixedVersion": [],
@@ -724,7 +816,7 @@
     "Title": "Unauthenticated adjacent command execution via HA",
     "URL": "https://fortiguard.fortinet.com/psirt/FG-IR-26-273",
     "PublishedDate": "Tue, 10 Nov 2026 00:00:00 -0700",
-    "CollectedAt": "2026-12-08T16:28:03.175120+00:00",
+    "CollectedAt": "2026-12-09T18:45:33.595683+00:00",
     "AffectedProduct": [
       "FortiOS 8.0",
       "FortiOS 7.6",
@@ -780,7 +872,7 @@
     "Title": "Numeric truncation error",
     "URL": "https://fortiguard.fortinet.com/psirt/FG-IR-26-268",
     "PublishedDate": "Tue, 10 Nov 2026 00:00:00 -0700",
-    "CollectedAt": "2026-12-08T16:28:03.175120+00:00",
+    "CollectedAt": "2026-12-09T18:45:33.595683+00:00",
     "AffectedProduct": [
       "FortiOS 8.0",
       "FortiOS 7.6",
@@ -916,7 +1008,7 @@
     "Title": "SSLVPN Improper Certificate Validation",
     "URL": "https://fortiguard.fortinet.com/psirt/FG-IR-26-193",
     "PublishedDate": "Tue, 10 Nov 2026 00:00:00 -0700",
-    "CollectedAt": "2026-12-08T16:28:03.175120+00:00",
+    "CollectedAt": "2026-12-09T18:45:33.595683+00:00",
     "AffectedProduct": [
       "FortiOS 7.6",
       "FortiOS 7.4",
@@ -963,7 +1055,7 @@
     "Title": "Allocation of resources without limits or throttling in fastapi",
     "URL": "https://fortiguard.fortinet.com/psirt/FG-IR-26-258",
     "PublishedDate": "Tue, 10 Nov 2026 00:00:00 -0700",
-    "CollectedAt": "2026-12-08T16:28:03.175120+00:00",
+    "CollectedAt": "2026-12-09T18:45:33.595683+00:00",
     "AffectedProduct": [
       "FortiAuthenticator 8.0",
       "FortiAuthenticator 6.6"
@@ -1001,7 +1093,7 @@
     "Title": "Arbitrary file write and delete in JSON API",
     "URL": "https://fortiguard.fortinet.com/psirt/FG-IR-26-190",
     "PublishedDate": "Tue, 10 Nov 2026 00:00:00 -0700",
-    "CollectedAt": "2026-12-08T16:28:03.175120+00:00",
+    "CollectedAt": "2026-12-09T18:45:33.595683+00:00",
     "AffectedProduct": [
       "FortiAnalyzer 7.6",
       "FortiAnalyzer 7.4",
@@ -1102,7 +1194,7 @@
     "Title": "Authentication bypass",
     "URL": "https://fortiguard.fortinet.com/psirt/FG-IR-26-271",
     "PublishedDate": "Tue, 10 Nov 2026 00:00:00 -0700",
-    "CollectedAt": "2026-12-08T16:28:03.175120+00:00",
+    "CollectedAt": "2026-12-09T18:45:33.595683+00:00",
     "AffectedProduct": [
       "FortiAuthenticator 8.0",
       "FortiAuthenticator 6.6"
@@ -1140,7 +1232,7 @@
     "Title": "Authentication bypass by primary weakness",
     "URL": "https://fortiguard.fortinet.com/psirt/FG-IR-26-267",
     "PublishedDate": "Tue, 10 Nov 2026 00:00:00 -0700",
-    "CollectedAt": "2026-12-08T16:28:03.175120+00:00",
+    "CollectedAt": "2026-12-09T18:45:33.595683+00:00",
     "AffectedProduct": [
       "FortiOS 8.0",
       "FortiOS 7.6",
@@ -1285,7 +1377,7 @@
     "Title": "Authentication bypass by spoofing",
     "URL": "https://fortiguard.fortinet.com/psirt/FG-IR-26-229",
     "PublishedDate": "Tue, 10 Nov 2026 00:00:00 -0700",
-    "CollectedAt": "2026-12-08T16:28:03.175120+00:00",
+    "CollectedAt": "2026-12-09T18:45:33.595683+00:00",
     "AffectedProduct": [
       "FortiAnalyzer 8.0",
       "FortiAnalyzer 7.6",
@@ -1512,7 +1604,7 @@
     "Title": "Authorization bypass through user-controlled key",
     "URL": "https://fortiguard.fortinet.com/psirt/FG-IR-26-235",
     "PublishedDate": "Tue, 10 Nov 2026 00:00:00 -0700",
-    "CollectedAt": "2026-12-08T16:28:03.175120+00:00",
+    "CollectedAt": "2026-12-09T18:45:33.595683+00:00",
     "AffectedProduct": [
       "FortiManager 8.0",
       "FortiManager 7.6",
@@ -1559,7 +1651,7 @@
     "Title": "Authorization bypass through user-controlled key",
     "URL": "https://fortiguard.fortinet.com/psirt/FG-IR-26-208",
     "PublishedDate": "Tue, 10 Nov 2026 00:00:00 -0700",
-    "CollectedAt": "2026-12-08T16:28:03.175120+00:00",
+    "CollectedAt": "2026-12-09T18:45:33.595683+00:00",
     "AffectedProduct": [
       "FortiMail 8.0",
       "FortiMail 7.6",
@@ -1600,52 +1692,5 @@
     "ExtractionStatus": "Version table extracted",
     "ContentUpdatedAt": "2026-11-27T14:51:17.942804+00:00",
     "ContentHash": "36e96e36d1a28e2d4a86087cebb1e88d664d9cd535fd4e01917e994c0915dff0"
-  },
-  {
-    "Vendor": "Fortinet",
-    "Title": "Authorization bypass through user-controlled key",
-    "URL": "https://fortiguard.fortinet.com/psirt/FG-IR-26-204",
-    "PublishedDate": "Tue, 10 Nov 2026 00:00:00 -0700",
-    "CollectedAt": "2026-12-08T16:28:03.175120+00:00",
-    "AffectedProduct": [
-      "FortiMail 8.0",
-      "FortiMail 7.6",
-      "FortiMail 7.4"
-    ],
-    "AffectedVersions": [
-      {
-        "Product": "FortiMail 8.0",
-        "Versions": "8.0.0 through 8.0.1"
-      },
-      {
-        "Product": "FortiMail 7.6",
-        "Versions": "7.6.0 through 7.6.6"
-      },
-      {
-        "Product": "FortiMail 7.4",
-        "Versions": "7.4.0 through 7.4.8"
-      }
-    ],
-    "FixedVersion": [
-      {
-        "Product": "FortiMail 8.0",
-        "Solution": "Upgrade to 8.0.2 or above"
-      },
-      {
-        "Product": "FortiMail 7.6",
-        "Solution": "Upgrade to 7.6.7 or above"
-      },
-      {
-        "Product": "FortiMail 7.4",
-        "Solution": "Upgrade to 7.4.9 or above"
-      }
-    ],
-    "CVE": [
-      "CVE-2026-126152"
-    ],
-    "Severity": "HIGH",
-    "ExtractionStatus": "Version table extracted",
-    "ContentUpdatedAt": "2026-11-27T14:51:17.942804+00:00",
-    "ContentHash": "8c0e0cf420bdf1776c4ca4c33b53e9c3355457d4e85263837e36c298dbf392bf"
   }
 ]

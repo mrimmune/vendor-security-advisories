@@ -5,7 +5,14 @@
     <link>https://fortiguard.fortinet.com/psirt</link>
     <description>Fortinet PSIRT advisories enriched with affected and fixed versions</description>
     <language>en</language>
-    <lastBuildDate>Tue, 08 Dec 2026 16:28:04 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 18:45:40 +0000</lastBuildDate>
+    <item>
+      <title>HTTP/2 Bomb CVE-2026-49975</title>
+      <link>https://fortiguard.fortinet.com/psirt/FG-IR-26-163</link>
+      <guid isPermaLink="true">https://fortiguard.fortinet.com/psirt/FG-IR-26-163</guid>
+      <pubDate>Wed, 12 Aug 2026 07:00:00 +0000</pubDate>
+      <description>{"Severity":"MEDIUM","CVE":["CVE-2026-49975"],"AffectedProduct":["FortiAnalyzer 8.0","FortiAnalyzer 7.6","FortiAnalyzer 7.4","FortiAnalyzer 7.2","FortiManager 8.0","FortiManager 7.6","FortiManager 7.4","FortiManager 7.2"],"AffectedVersions":[{"Product":"FortiAnalyzer 8.0","Versions":"8.0.0"},{"Product":"FortiAnalyzer 7.6","Versions":"7.6.0 through 7.6.7"},{"Product":"FortiAnalyzer 7.4","Versions":"7.4 all versions"},{"Product":"FortiAnalyzer 7.2","Versions":"7.2 all versions"},{"Product":"FortiManager 8.0","Versions":"8.0.0"},{"Product":"FortiManager 7.6","Versions":"7.6.0 through 7.6.7"},{"Product":"FortiManager 7.4","Versions":"7.4 all versions"},{"Product":"FortiManager 7.2","Versions":"7.2 all versions"}],"FixedVersion":[{"Product":"FortiAnalyzer 8.0","Solution":"Upgrade to 8.0.1 or above"},{"Product":"FortiAnalyzer 7.6","Solution":"Upgrade to 7.6.8 or above"},{"Product":"FortiAnalyzer 7.4","Solution":"Migrate to a fixed release"},{"Product":"FortiAnalyzer 7.2","Solution":"Migrate to a fixed release"},{"Product":"FortiManager 8.0","Solution":"Upgrade to 8.0.1 or above"},{"Product":"FortiManager 7.6","Solution":"Upgrade to 7.6.8 or above"},{"Product":"FortiManager 7.4","Solution":"Migrate to a fixed release"},{"Product":"FortiManager 7.2","Solution":"Migrate to a fixed release"}],"AffectedVersionsText":"FortiAnalyzer 8.0: 8.0.0\nFortiAnalyzer 7.6: 7.6.0 through 7.6.7\nFortiAnalyzer 7.4: 7.4 all versions\nFortiAnalyzer 7.2: 7.2 all versions\nFortiManager 8.0: 8.0.0\nFortiManager 7.6: 7.6.0 through 7.6.7\nFortiManager 7.4: 7.4 all versions\nFortiManager 7.2: 7.2 all versions","FixedVersionText":"FortiAnalyzer 8.0: Upgrade to 8.0.1 or above\nFortiAnalyzer 7.6: Upgrade to 7.6.8 or above\nFortiAnalyzer 7.4: Migrate to a fixed release\nFortiAnalyzer 7.2: Migrate to a fixed release\nFortiManager 8.0: Upgrade to 8.0.1 or above\nFortiManager 7.6: Upgrade to 7.6.8 or above\nFortiManager 7.4: Migrate to a fixed release\nFortiManager 7.2: Migrate to a fixed release","ExtractionStatus":"Version table extracted","OriginalPublishedDate":"Wed, 12 Aug 2026 00:00:00 -0700"}</description>
+    </item>
     <item>
       <title>Double free in signal handler</title>
       <link>https://fortiguard.fortinet.com/psirt/FG-IR-26-182</link>
@@ -110,13 +117,6 @@
       <guid isPermaLink="true">https://fortiguard.fortinet.com/psirt/FG-IR-26-208</guid>
       <pubDate>Fri, 27 Nov 2026 14:51:17 +0000</pubDate>
       <description>{"Severity":"CRITICAL","CVE":["CVE-2026-126156"],"AffectedProduct":["FortiMail 8.0","FortiMail 7.6","FortiMail 7.4"],"AffectedVersions":[{"Product":"FortiMail 8.0","Versions":"8.0.0 through 8.0.1"},{"Product":"FortiMail 7.6","Versions":"7.6.0 through 7.6.6"},{"Product":"FortiMail 7.4","Versions":"7.4.0 through 7.4.8"}],"FixedVersion":[{"Product":"FortiMail 8.0","Solution":"Upgrade to 8.0.2 or above"},{"Product":"FortiMail 7.6","Solution":"Upgrade to 7.6.7 or above"},{"Product":"FortiMail 7.4","Solution":"Upgrade to 7.4.9 or above"}],"AffectedVersionsText":"FortiMail 8.0: 8.0.0 through 8.0.1\nFortiMail 7.6: 7.6.0 through 7.6.6\nFortiMail 7.4: 7.4.0 through 7.4.8","FixedVersionText":"FortiMail 8.0: Upgrade to 8.0.2 or above\nFortiMail 7.6: Upgrade to 7.6.7 or above\nFortiMail 7.4: Upgrade to 7.4.9 or above","ExtractionStatus":"Version table extracted","OriginalPublishedDate":"Tue, 10 Nov 2026 00:00:00 -0700"}</description>
-    </item>
-    <item>
-      <title>Authorization bypass through user-controlled key</title>
-      <link>https://fortiguard.fortinet.com/psirt/FG-IR-26-204</link>
-      <guid isPermaLink="true">https://fortiguard.fortinet.com/psirt/FG-IR-26-204</guid>
-      <pubDate>Fri, 27 Nov 2026 14:51:17 +0000</pubDate>
-      <description>{"Severity":"HIGH","CVE":["CVE-2026-126152"],"AffectedProduct":["FortiMail 8.0","FortiMail 7.6","FortiMail 7.4"],"AffectedVersions":[{"Product":"FortiMail 8.0","Versions":"8.0.0 through 8.0.1"},{"Product":"FortiMail 7.6","Versions":"7.6.0 through 7.6.6"},{"Product":"FortiMail 7.4","Versions":"7.4.0 through 7.4.8"}],"FixedVersion":[{"Product":"FortiMail 8.0","Solution":"Upgrade to 8.0.2 or above"},{"Product":"FortiMail 7.6","Solution":"Upgrade to 7.6.7 or above"},{"Product":"FortiMail 7.4","Solution":"Upgrade to 7.4.9 or above"}],"AffectedVersionsText":"FortiMail 8.0: 8.0.0 through 8.0.1\nFortiMail 7.6: 7.6.0 through 7.6.6\nFortiMail 7.4: 7.4.0 through 7.4.8","FixedVersionText":"FortiMail 8.0: Upgrade to 8.0.2 or above\nFortiMail 7.6: Upgrade to 7.6.7 or above\nFortiMail 7.4: Upgrade to 7.4.9 or above","ExtractionStatus":"Version table extracted","OriginalPublishedDate":"Tue, 10 Nov 2026 00:00:00 -0700"}</description>
     </item>
   </channel>
 </rss>
