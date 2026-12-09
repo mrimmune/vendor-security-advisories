@@ -1,10 +1,16 @@
 
 name: Test Trend Micro Collector V8
+
 on:
   push:
     branches: [test-trendmicro-v1]
     paths:
       - trendmicro_collector_v8.py
+      - trendmicro_collector_v7.py
+      - trendmicro_ground_truth_v7.json
+      - trendmicro-collector-v6-results.zip
+      - trendmicro-collector-v7-results.zip
+      - trendmicro-collector-v1-results.zip
       - .github/workflows/test-trendmicro-collector-v8.yml
   workflow_dispatch:
 
@@ -18,35 +24,97 @@ jobs:
     timeout-minutes: 10
 
     steps:
-      - uses: actions/checkout@v5
+      - name: Checkout repository
+        uses: actions/checkout@v5
 
-      - uses: actions/setup-python@v6
+      - name: Show checkout diagnostics
+        run: |
+          echo "Branch: $GITHUB_REF"
+          echo "Commit: $GITHUB_SHA"
+          git log -1 --oneline
+          pwd
+          ls -lah
+
+      - name: Setup Python
+        uses: actions/setup-python@v6
         with:
           python-version: '3.12'
 
       - name: Check required fixtures
         run: |
-          for f in trendmicro_collector_v7.py trendmicro_collector_v8.py trendmicro_ground_truth_v7.json trendmicro-collector-v6-results.zip trendmicro-collector-v7-results.zip trendmicro-collector-v1-results.zip; do
-            test -f "$f" || { echo "Missing fixture: $f"; exit 1; }
+          missing=0
+
+          for f in \
+            trendmicro_collector_v7.py \
+            trendmicro_collector_v8.py \
+            trendmicro_ground_truth_v7.json \
+            trendmicro-collector-v6-results.zip \
+            trendmicro-collector-v7-results.zip \
+            trendmicro-collector-v1-results.zip
+          do
+            if [ -f "$f" ]; then
+              echo "FOUND: $f"
+            else
+              echo "MISSING: $f"
+              missing=1
+            fi
           done
 
-      - run: python -m pip install beautifulsoup4
+          if [ "$missing" -ne 0 ]; then
+            echo "ERROR: Required fixtures are missing"
+            exit 1
+          fi
 
-      - run: python -m py_compile trendmicro_collector_v8.py
+          echo "All required fixtures found"
 
-      - run: python trendmicro_collector_v8.py --offline-zip trendmicro-collector-v6-results.zip --ground-truth trendmicro_ground_truth_v7.json --baseline trendmicro-collector-v7-results.zip --discovery trendmicro-collector-v1-results.zip
+      - name: Install dependencies
+        run: python -m pip install beautifulsoup4
+
+      - name: Validate Python syntax
+        run: |
+          python -m py_compile trendmicro_collector_v7.py
+          python -m py_compile trendmicro_collector_v8.py
+
+      - name: Run Trend Micro Collector V8
+        run: |
+          python trendmicro_collector_v8.py \
+            --offline-zip trendmicro-collector-v6-results.zip \
+            --ground-truth trendmicro_ground_truth_v7.json \
+            --baseline trendmicro-collector-v7-results.zip \
+            --discovery trendmicro-collector-v1-results.zip
 
       - name: Check regression results
         run: |
           python - <<'PY'
           import json
-          d=json.load(open('trendmicro_v8_results/trendmicro_v8_debug.json'))
-          assert d['Succeeded']==d['CVEAvailable']==20
-          assert d['ProductionCount']==0
-          assert d['ReviewConfusionMatrix'].get('FN',0)==0
+          from pathlib import Path
+
+          p = Path(
+              'trendmicro_v8_results/trendmicro_v8_debug.json'
+          )
+
+          assert p.is_file(), "Debug JSON is missing"
+
+          d = json.loads(p.read_text(encoding='utf-8'))
+
+          print("Succeeded:", d['Succeeded'])
+          print("CVE Available:", d['CVEAvailable'])
+          print("Production Count:", d['ProductionCount'])
+          print("Confusion Matrix:", d['ReviewConfusionMatrix'])
+
+          assert d['Succeeded'] == 20
+          assert d['CVEAvailable'] == 20
+          assert d['ProductionCount'] == 0
+          assert d['ReviewConfusionMatrix']['FN'] == 0
+
+          print("All regression checks passed")
           PY
 
-      - uses: actions/upload-artifact@v4
+      - name: Show generated files
+        run: ls -lah trendmicro_v8_results/
+
+      - name: Upload V8 test results
+        uses: actions/upload-artifact@v4
         with:
           name: trendmicro-collector-v8-results
           path: trendmicro_v8_results/
