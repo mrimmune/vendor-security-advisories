@@ -1,10 +1,580 @@
 [
   {
     "Vendor": "Fortinet",
+    "Title": "Concurrent execution using shared resource with improper synchronization in httpd",
+    "URL": "https://fortiguard.fortinet.com/psirt/FG-IR-26-292",
+    "PublishedDate": "Wed, 09 Dec 2026 00:00:00 -0700",
+    "CollectedAt": "2026-12-10T20:42:46.447146+00:00",
+    "AffectedProduct": [
+      "FortiAnalyzer 8.0",
+      "FortiAnalyzer 7.6",
+      "FortiAnalyzer Cloud 8.0",
+      "FortiAnalyzer Cloud 7.6",
+      "FortiManager 8.0",
+      "FortiManager 7.6",
+      "FortiManager Cloud 8.0",
+      "FortiManager Cloud 7.6"
+    ],
+    "AffectedVersions": [
+      {
+        "Product": "FortiAnalyzer 8.0",
+        "Versions": "8.0.0 through 8.0.2"
+      },
+      {
+        "Product": "FortiAnalyzer 7.6",
+        "Versions": "7.6.0 through 7.6.9"
+      },
+      {
+        "Product": "FortiAnalyzer Cloud 8.0",
+        "Versions": "8.0.0 through 8.0.2"
+      },
+      {
+        "Product": "FortiAnalyzer Cloud 7.6",
+        "Versions": "7.6.0 through 7.6.9"
+      },
+      {
+        "Product": "FortiManager 8.0",
+        "Versions": "8.0.0 through 8.0.2"
+      },
+      {
+        "Product": "FortiManager 7.6",
+        "Versions": "7.6.0 through 7.6.9"
+      },
+      {
+        "Product": "FortiManager Cloud 8.0",
+        "Versions": "8.0.0 through 8.0.2"
+      },
+      {
+        "Product": "FortiManager Cloud 7.6",
+        "Versions": "7.6.0 through 7.6.9"
+      }
+    ],
+    "FixedVersion": [
+      {
+        "Product": "FortiAnalyzer 8.0",
+        "Solution": "Upgrade to 8.0.3 or above"
+      },
+      {
+        "Product": "FortiAnalyzer 7.6",
+        "Solution": "Upgrade to upcoming 7.6.10 or above"
+      },
+      {
+        "Product": "FortiAnalyzer Cloud 8.0",
+        "Solution": "Upgrade to 8.0.3 or above"
+      },
+      {
+        "Product": "FortiAnalyzer Cloud 7.6",
+        "Solution": "Upgrade to upcoming 7.6.10 or above"
+      },
+      {
+        "Product": "FortiManager 8.0",
+        "Solution": "Upgrade to 8.0.3 or above"
+      },
+      {
+        "Product": "FortiManager 7.6",
+        "Solution": "Upgrade to upcoming 7.6.10 or above"
+      },
+      {
+        "Product": "FortiManager Cloud 8.0",
+        "Solution": "Upgrade to 8.0.3 or above"
+      },
+      {
+        "Product": "FortiManager Cloud 7.6",
+        "Solution": "Upgrade to upcoming 7.6.10 or above"
+      }
+    ],
+    "CVE": [
+      "CVE-2026-149134"
+    ],
+    "Severity": "HIGH",
+    "ExtractionStatus": "Version table extracted",
+    "ContentUpdatedAt": "",
+    "ContentHash": "435d42b555351d418cc1f9be258a509315088bab95ce24fbb6a832e476fff831"
+  },
+  {
+    "Vendor": "Fortinet",
+    "Title": "Incorrect comparison in clusterd",
+    "URL": "https://fortiguard.fortinet.com/psirt/FG-IR-26-293",
+    "PublishedDate": "Wed, 09 Dec 2026 00:00:00 -0700",
+    "CollectedAt": "2026-12-10T20:42:46.447146+00:00",
+    "AffectedProduct": [
+      "FortiAnalyzer 8.0",
+      "FortiAnalyzer 7.6",
+      "FortiAnalyzer 7.4",
+      "FortiAnalyzer 7.2",
+      "FortiAnalyzer Cloud 8.0",
+      "FortiAnalyzer Cloud 7.6",
+      "FortiAnalyzer Cloud 7.4",
+      "FortiAnalyzer Cloud 7.2",
+      "FortiManager 8.0",
+      "FortiManager 7.6",
+      "FortiManager 7.4",
+      "FortiManager 7.2",
+      "FortiManager Cloud 8.0",
+      "FortiManager Cloud 7.6",
+      "FortiManager Cloud 7.4",
+      "FortiManager Cloud 7.2"
+    ],
+    "AffectedVersions": [
+      {
+        "Product": "FortiAnalyzer 8.0",
+        "Versions": "8.0.0 through 8.0.3"
+      },
+      {
+        "Product": "FortiAnalyzer 7.6",
+        "Versions": "7.6.4 through 7.6.9"
+      },
+      {
+        "Product": "FortiAnalyzer 7.4",
+        "Versions": "7.4.7 through 7.4.11"
+      },
+      {
+        "Product": "FortiAnalyzer 7.2",
+        "Versions": "7.2.0 through 7.2.12"
+      },
+      {
+        "Product": "FortiAnalyzer Cloud 8.0",
+        "Versions": "8.0.0 through 8.0.2"
+      },
+      {
+        "Product": "FortiAnalyzer Cloud 7.6",
+        "Versions": "7.6.4 through 7.6.8"
+      },
+      {
+        "Product": "FortiAnalyzer Cloud 7.4",
+        "Versions": "7.4.7 through 7.4.11"
+      },
+      {
+        "Product": "FortiAnalyzer Cloud 7.2",
+        "Versions": "7.2.1 through 7.2.12"
+      },
+      {
+        "Product": "FortiManager 8.0",
+        "Versions": "8.0.0 through 8.0.3"
+      },
+      {
+        "Product": "FortiManager 7.6",
+        "Versions": "7.6.4 through 7.6.9"
+      },
+      {
+        "Product": "FortiManager 7.4",
+        "Versions": "7.4.7 through 7.4.11"
+      },
+      {
+        "Product": "FortiManager 7.2",
+        "Versions": "7.2.0 through 7.2.12"
+      },
+      {
+        "Product": "FortiManager Cloud 8.0",
+        "Versions": "8.0.0 through 8.0.2"
+      },
+      {
+        "Product": "FortiManager Cloud 7.6",
+        "Versions": "7.6.4 through 7.6.8"
+      },
+      {
+        "Product": "FortiManager Cloud 7.4",
+        "Versions": "7.4.7 through 7.4.11"
+      },
+      {
+        "Product": "FortiManager Cloud 7.2",
+        "Versions": "7.2.1 through 7.2.12"
+      }
+    ],
+    "FixedVersion": [
+      {
+        "Product": "FortiAnalyzer 8.0",
+        "Solution": "Upgrade to upcoming 8.0.4 or above"
+      },
+      {
+        "Product": "FortiAnalyzer 7.6",
+        "Solution": "Upgrade to upcoming 7.6.10 or above"
+      },
+      {
+        "Product": "FortiAnalyzer 7.4",
+        "Solution": "Upgrade to 7.4.12 or above"
+      },
+      {
+        "Product": "FortiAnalyzer 7.2",
+        "Solution": "Upgrade to 7.2.13 or above"
+      },
+      {
+        "Product": "FortiAnalyzer Cloud 8.0",
+        "Solution": "Upgrade to 8.0.3 or above"
+      },
+      {
+        "Product": "FortiAnalyzer Cloud 7.6",
+        "Solution": "Upgrade to 7.6.9 or above"
+      },
+      {
+        "Product": "FortiAnalyzer Cloud 7.4",
+        "Solution": "Upgrade to 7.4.12 or above"
+      },
+      {
+        "Product": "FortiAnalyzer Cloud 7.2",
+        "Solution": "Upgrade to 7.2.13 or above"
+      },
+      {
+        "Product": "FortiManager 8.0",
+        "Solution": "Upgrade to upcoming 8.0.4 or above"
+      },
+      {
+        "Product": "FortiManager 7.6",
+        "Solution": "Upgrade to upcoming 7.6.10 or above"
+      },
+      {
+        "Product": "FortiManager 7.4",
+        "Solution": "Upgrade to 7.4.12 or above"
+      },
+      {
+        "Product": "FortiManager 7.2",
+        "Solution": "Upgrade to 7.2.13 or above"
+      },
+      {
+        "Product": "FortiManager Cloud 8.0",
+        "Solution": "Upgrade to 8.0.3 or above"
+      },
+      {
+        "Product": "FortiManager Cloud 7.6",
+        "Solution": "Upgrade to 7.6.9 or above"
+      },
+      {
+        "Product": "FortiManager Cloud 7.4",
+        "Solution": "Upgrade to 7.4.12 or above"
+      },
+      {
+        "Product": "FortiManager Cloud 7.2",
+        "Solution": "Upgrade to 7.2.13 or above"
+      }
+    ],
+    "CVE": [
+      "CVE-2026-149135"
+    ],
+    "Severity": "HIGH",
+    "ExtractionStatus": "Version table extracted",
+    "ContentUpdatedAt": "",
+    "ContentHash": "cbbfefab48515017d004a14736c45a9dd4a38c9b283f4c2e0c6ae0ae9a4362f6"
+  },
+  {
+    "Vendor": "Fortinet",
+    "Title": "Missing release of memory after effective lifetime in iked",
+    "URL": "https://fortiguard.fortinet.com/psirt/FG-IR-26-291",
+    "PublishedDate": "Wed, 09 Dec 2026 00:00:00 -0700",
+    "CollectedAt": "2026-12-10T20:42:46.447146+00:00",
+    "AffectedProduct": [
+      "FortiOS 8.0"
+    ],
+    "AffectedVersions": [
+      {
+        "Product": "FortiOS 8.0",
+        "Versions": "8.0.0 through 8.0.3"
+      }
+    ],
+    "FixedVersion": [
+      {
+        "Product": "FortiOS 8.0",
+        "Solution": "Upgrade to upcoming 8.0.4 or above"
+      }
+    ],
+    "CVE": [
+      "CVE-2026-149133"
+    ],
+    "Severity": "HIGH",
+    "ExtractionStatus": "Version table extracted",
+    "ContentUpdatedAt": "",
+    "ContentHash": "59a100a5833c91ecefb3d9deae1d9b81ee7d455884f2779d8c2fcdf396a84d40"
+  },
+  {
+    "Vendor": "Fortinet",
+    "Title": "Out-of-bound write",
+    "URL": "https://fortiguard.fortinet.com/psirt/FG-IR-26-281",
+    "PublishedDate": "Thu, 10 Dec 2026 00:00:00 -0700",
+    "CollectedAt": "2026-12-10T20:42:46.447146+00:00",
+    "AffectedProduct": [
+      "FortiMail 8.0",
+      "FortiMail 7.6",
+      "FortiMail 7.4",
+      "FortiNDR 7.6",
+      "FortiNDR 7.4",
+      "FortiNDR 7.2",
+      "FortiNDR 7.1",
+      "FortiRecorder 7.6",
+      "FortiRecorder 7.2",
+      "FortiVoice 8.0",
+      "FortiVoice 7.4",
+      "FortiVoice 7.2",
+      "FortiVoice 7.0"
+    ],
+    "AffectedVersions": [
+      {
+        "Product": "FortiMail 8.0",
+        "Versions": "8.0.0"
+      },
+      {
+        "Product": "FortiMail 7.6",
+        "Versions": "7.6.0 through 7.6.5"
+      },
+      {
+        "Product": "FortiMail 7.4",
+        "Versions": "7.4.0 through 7.4.7"
+      },
+      {
+        "Product": "FortiNDR 7.6",
+        "Versions": "7.6.0 through 7.6.4"
+      },
+      {
+        "Product": "FortiNDR 7.4",
+        "Versions": "7.4 all versions"
+      },
+      {
+        "Product": "FortiNDR 7.2",
+        "Versions": "7.2 all versions"
+      },
+      {
+        "Product": "FortiNDR 7.1",
+        "Versions": "7.1 all versions"
+      },
+      {
+        "Product": "FortiRecorder 7.6",
+        "Versions": "7.6.0"
+      },
+      {
+        "Product": "FortiRecorder 7.2",
+        "Versions": "7.2.0 through 7.2.11"
+      },
+      {
+        "Product": "FortiVoice 8.0",
+        "Versions": "8.0.0 through 8.0.1"
+      },
+      {
+        "Product": "FortiVoice 7.4",
+        "Versions": "7.4.0 through 7.4.1"
+      },
+      {
+        "Product": "FortiVoice 7.2",
+        "Versions": "7.2.0 through 7.2.4"
+      },
+      {
+        "Product": "FortiVoice 7.0",
+        "Versions": "7.0 all versions"
+      }
+    ],
+    "FixedVersion": [
+      {
+        "Product": "FortiMail 8.0",
+        "Solution": "Upgrade to 8.0.2 or above"
+      },
+      {
+        "Product": "FortiMail 7.6",
+        "Solution": "Upgrade to 7.6.6 or above"
+      },
+      {
+        "Product": "FortiMail 7.4",
+        "Solution": "Upgrade to 7.4.8 or above"
+      },
+      {
+        "Product": "FortiNDR 7.6",
+        "Solution": "Upgrade to 7.6.5 or above"
+      },
+      {
+        "Product": "FortiNDR 7.4",
+        "Solution": "Migrate to a fixed release"
+      },
+      {
+        "Product": "FortiNDR 7.2",
+        "Solution": "Migrate to a fixed release"
+      },
+      {
+        "Product": "FortiNDR 7.1",
+        "Solution": "Migrate to a fixed release"
+      },
+      {
+        "Product": "FortiRecorder 7.6",
+        "Solution": "Upgrade to 7.6.1 or above"
+      },
+      {
+        "Product": "FortiRecorder 7.2",
+        "Solution": "Upgrade to 7.2.12 or above"
+      },
+      {
+        "Product": "FortiVoice 8.0",
+        "Solution": "Upgrade to 8.0.2 or above"
+      },
+      {
+        "Product": "FortiVoice 7.4",
+        "Solution": "Upgrade to 7.4.2 or above"
+      },
+      {
+        "Product": "FortiVoice 7.2",
+        "Solution": "Upgrade to 7.2.5 or above"
+      },
+      {
+        "Product": "FortiVoice 7.0",
+        "Solution": "Migrate to a fixed release"
+      }
+    ],
+    "CVE": [
+      "CVE-2026-142384"
+    ],
+    "Severity": "HIGH",
+    "ExtractionStatus": "Version table extracted",
+    "ContentUpdatedAt": "",
+    "ContentHash": "3001361af61593d8e44ce83c68bf11f0a8ae6534bd6e16bec74980f0d438343f"
+  },
+  {
+    "Vendor": "Fortinet",
+    "Title": "Authentication bypass in administrative interface",
+    "URL": "https://fortiguard.fortinet.com/psirt/FG-IR-26-290",
+    "PublishedDate": "Wed, 09 Dec 2026 00:00:00 -0700",
+    "CollectedAt": "2026-12-10T20:42:46.447146+00:00",
+    "AffectedProduct": [
+      "FortiAnalyzer 8.0",
+      "FortiAnalyzer 7.6",
+      "FortiAnalyzer Cloud 8.0",
+      "FortiAnalyzer Cloud 7.6",
+      "FortiManager 8.0",
+      "FortiManager 7.6",
+      "FortiManager Cloud 8.0",
+      "FortiManager Cloud 7.6"
+    ],
+    "AffectedVersions": [
+      {
+        "Product": "FortiAnalyzer 8.0",
+        "Versions": "8.0.1 through 8.0.2"
+      },
+      {
+        "Product": "FortiAnalyzer 7.6",
+        "Versions": "7.6.8"
+      },
+      {
+        "Product": "FortiAnalyzer Cloud 8.0",
+        "Versions": "8.0.1 through 8.0.2"
+      },
+      {
+        "Product": "FortiAnalyzer Cloud 7.6",
+        "Versions": "7.6.8"
+      },
+      {
+        "Product": "FortiManager 8.0",
+        "Versions": "8.0.1 through 8.0.2"
+      },
+      {
+        "Product": "FortiManager 7.6",
+        "Versions": "7.6.8"
+      },
+      {
+        "Product": "FortiManager Cloud 8.0",
+        "Versions": "8.0.1 through 8.0.2"
+      },
+      {
+        "Product": "FortiManager Cloud 7.6",
+        "Versions": "7.6.8"
+      }
+    ],
+    "FixedVersion": [
+      {
+        "Product": "FortiAnalyzer 8.0",
+        "Solution": "Upgrade to 8.0.3 or above"
+      },
+      {
+        "Product": "FortiAnalyzer 7.6",
+        "Solution": "Upgrade to 7.6.9 or above"
+      },
+      {
+        "Product": "FortiAnalyzer Cloud 8.0",
+        "Solution": "Upgrade to 8.0.3 or above"
+      },
+      {
+        "Product": "FortiAnalyzer Cloud 7.6",
+        "Solution": "Upgrade to 7.6.9 or above"
+      },
+      {
+        "Product": "FortiManager 8.0",
+        "Solution": "Upgrade to 8.0.3 or above"
+      },
+      {
+        "Product": "FortiManager 7.6",
+        "Solution": "Upgrade to 7.6.9 or above"
+      },
+      {
+        "Product": "FortiManager Cloud 8.0",
+        "Solution": "Upgrade to 8.0.3 or above"
+      },
+      {
+        "Product": "FortiManager Cloud 7.6",
+        "Solution": "Upgrade to 7.6.9 or above"
+      }
+    ],
+    "CVE": [
+      "CVE-2026-147577"
+    ],
+    "Severity": "CRITICAL",
+    "ExtractionStatus": "Version table extracted",
+    "ContentUpdatedAt": "",
+    "ContentHash": "8a6a8f8efb8d1ee5c169dd656734c7253e84067118f0b8ed62589af341678ae7"
+  },
+  {
+    "Vendor": "Fortinet",
+    "Title": "Denial of service in the SSLVPN",
+    "URL": "https://fortiguard.fortinet.com/psirt/FG-IR-26-288",
+    "PublishedDate": "Wed, 09 Dec 2026 00:00:00 -0700",
+    "CollectedAt": "2026-12-10T20:42:46.447146+00:00",
+    "AffectedProduct": [
+      "FortiOS 8.0",
+      "FortiOS 7.6",
+      "FortiOS 7.4",
+      "FortiOS 7.2"
+    ],
+    "AffectedVersions": [
+      {
+        "Product": "FortiOS 8.0",
+        "Versions": "8.0.0"
+      },
+      {
+        "Product": "FortiOS 7.6",
+        "Versions": "7.6.0 through 7.6.7"
+      },
+      {
+        "Product": "FortiOS 7.4",
+        "Versions": "7.4.0 through 7.4.12"
+      },
+      {
+        "Product": "FortiOS 7.2",
+        "Versions": "7.2 all versions"
+      }
+    ],
+    "FixedVersion": [
+      {
+        "Product": "FortiOS 8.0",
+        "Solution": "Upgrade to 8.0.1 or above"
+      },
+      {
+        "Product": "FortiOS 7.6",
+        "Solution": "Upgrade to 7.6.8 or above"
+      },
+      {
+        "Product": "FortiOS 7.4",
+        "Solution": "Upgrade to 7.4.13 or above"
+      },
+      {
+        "Product": "FortiOS 7.2",
+        "Solution": "Migrate to a fixed release"
+      }
+    ],
+    "CVE": [
+      "CVE-2026-142392"
+    ],
+    "Severity": "MEDIUM",
+    "ExtractionStatus": "Version table extracted",
+    "ContentUpdatedAt": "",
+    "ContentHash": "019b4395ae795da18598fe61ccb4b24a21aba1fc2865955efb276747a418a0cb"
+  },
+  {
+    "Vendor": "Fortinet",
     "Title": "HTTP/2 Bomb CVE-2026-49975",
     "URL": "https://fortiguard.fortinet.com/psirt/FG-IR-26-163",
     "PublishedDate": "Wed, 12 Aug 2026 00:00:00 -0700",
-    "CollectedAt": "2026-12-09T18:45:33.595683+00:00",
+    "CollectedAt": "2026-12-10T20:42:46.447146+00:00",
     "AffectedProduct": [
       "FortiAnalyzer 8.0",
       "FortiAnalyzer 7.6",
@@ -93,10 +663,735 @@
   },
   {
     "Vendor": "Fortinet",
+    "Title": "Improper authentication in OFTP",
+    "URL": "https://fortiguard.fortinet.com/psirt/FG-IR-26-294",
+    "PublishedDate": "Wed, 09 Dec 2026 00:00:00 -0700",
+    "CollectedAt": "2026-12-10T20:42:46.447146+00:00",
+    "AffectedProduct": [
+      "FortiAnalyzer 8.0",
+      "FortiAnalyzer 7.6",
+      "FortiAnalyzer 7.4",
+      "FortiAnalyzer 7.2",
+      "FortiManager 8.0",
+      "FortiManager 7.6",
+      "FortiManager 7.4",
+      "FortiManager 7.2"
+    ],
+    "AffectedVersions": [
+      {
+        "Product": "FortiAnalyzer 8.0",
+        "Versions": "8.0.0"
+      },
+      {
+        "Product": "FortiAnalyzer 7.6",
+        "Versions": "7.6.0 through 7.6.7"
+      },
+      {
+        "Product": "FortiAnalyzer 7.4",
+        "Versions": "7.4.0 through 7.4.11"
+      },
+      {
+        "Product": "FortiAnalyzer 7.2",
+        "Versions": "7.2.0 through 7.2.12"
+      },
+      {
+        "Product": "FortiManager 8.0",
+        "Versions": "8.0.0"
+      },
+      {
+        "Product": "FortiManager 7.6",
+        "Versions": "7.6.0 through 7.6.7"
+      },
+      {
+        "Product": "FortiManager 7.4",
+        "Versions": "7.4.0 through 7.4.11"
+      },
+      {
+        "Product": "FortiManager 7.2",
+        "Versions": "7.2.0"
+      }
+    ],
+    "FixedVersion": [
+      {
+        "Product": "FortiAnalyzer 8.0",
+        "Solution": "Upgrade to 8.0.1 or above"
+      },
+      {
+        "Product": "FortiAnalyzer 7.6",
+        "Solution": "Upgrade to 7.6.8 or above"
+      },
+      {
+        "Product": "FortiAnalyzer 7.4",
+        "Solution": "Upgrade to 7.4.12 or above"
+      },
+      {
+        "Product": "FortiAnalyzer 7.2",
+        "Solution": "Upgrade to 7.2.13 or above"
+      },
+      {
+        "Product": "FortiManager 8.0",
+        "Solution": "Upgrade to 8.0.1 or above"
+      },
+      {
+        "Product": "FortiManager 7.6",
+        "Solution": "Upgrade to 7.6.8 or above"
+      },
+      {
+        "Product": "FortiManager 7.4",
+        "Solution": "Upgrade to 7.4.12 or above"
+      },
+      {
+        "Product": "FortiManager 7.2",
+        "Solution": "Upgrade to 7.2.13 or above"
+      }
+    ],
+    "CVE": [
+      "CVE-2026-149136"
+    ],
+    "Severity": "HIGH",
+    "ExtractionStatus": "Version table extracted",
+    "ContentUpdatedAt": "",
+    "ContentHash": "2bddcb4a47a9cd6d11b39161fb4c8d8697de466fd1d9e7e29b8f151bbfd31f21"
+  },
+  {
+    "Vendor": "Fortinet",
+    "Title": "Improper input validation in Windows Agent Templates",
+    "URL": "https://fortiguard.fortinet.com/psirt/FG-IR-26-286",
+    "PublishedDate": "Wed, 09 Dec 2026 00:00:00 -0700",
+    "CollectedAt": "2026-12-10T20:42:46.447146+00:00",
+    "AffectedProduct": [
+      "FortiSIEM 7.6",
+      "FortiSIEM 7.5"
+    ],
+    "AffectedVersions": [
+      {
+        "Product": "FortiSIEM 7.6",
+        "Versions": "7.6.0"
+      },
+      {
+        "Product": "FortiSIEM 7.5",
+        "Versions": "7.5.0"
+      }
+    ],
+    "FixedVersion": [
+      {
+        "Product": "FortiSIEM 7.6",
+        "Solution": "Upgrade to 7.6.1 or above"
+      },
+      {
+        "Product": "FortiSIEM 7.5",
+        "Solution": "Migrate to a fixed release"
+      }
+    ],
+    "CVE": [
+      "CVE-2026-142390"
+    ],
+    "Severity": "LOW",
+    "ExtractionStatus": "Version table extracted",
+    "ContentUpdatedAt": "",
+    "ContentHash": "d76323b3c42a839767e456a471b12eb17094795d3123649b3f996933f38b44df"
+  },
+  {
+    "Vendor": "Fortinet",
+    "Title": "Improper limitation of a pathname to a restricted directory in clusterd",
+    "URL": "https://fortiguard.fortinet.com/psirt/FG-IR-26-295",
+    "PublishedDate": "Wed, 09 Dec 2026 00:00:00 -0700",
+    "CollectedAt": "2026-12-10T20:42:46.447146+00:00",
+    "AffectedProduct": [
+      "FortiAnalyzer 8.0",
+      "FortiAnalyzer 7.6",
+      "FortiAnalyzer 7.4",
+      "FortiAnalyzer 7.2",
+      "FortiAnalyzer Cloud 8.0",
+      "FortiAnalyzer Cloud 7.6",
+      "FortiAnalyzer Cloud 7.4",
+      "FortiAnalyzer Cloud 7.2",
+      "FortiManager 8.0",
+      "FortiManager 7.6",
+      "FortiManager 7.4",
+      "FortiManager 7.2",
+      "FortiManager Cloud 8.0",
+      "FortiManager Cloud 7.6",
+      "FortiManager Cloud 7.4",
+      "FortiManager Cloud 7.2"
+    ],
+    "AffectedVersions": [
+      {
+        "Product": "FortiAnalyzer 8.0",
+        "Versions": "8.0.0 through 8.0.1"
+      },
+      {
+        "Product": "FortiAnalyzer 7.6",
+        "Versions": "7.6.0 through 7.6.7"
+      },
+      {
+        "Product": "FortiAnalyzer 7.4",
+        "Versions": "7.4.0 through 7.4.11"
+      },
+      {
+        "Product": "FortiAnalyzer 7.2",
+        "Versions": "7.2.0 through 7.2.12"
+      },
+      {
+        "Product": "FortiAnalyzer Cloud 8.0",
+        "Versions": "8.0.1"
+      },
+      {
+        "Product": "FortiAnalyzer Cloud 7.6",
+        "Versions": "7.6.0 through 7.6.7"
+      },
+      {
+        "Product": "FortiAnalyzer Cloud 7.4",
+        "Versions": "7.4.1 through 7.4.11"
+      },
+      {
+        "Product": "FortiAnalyzer Cloud 7.2",
+        "Versions": "7.2.1 through 7.2.12"
+      },
+      {
+        "Product": "FortiManager 8.0",
+        "Versions": "8.0.0 through 8.0.1"
+      },
+      {
+        "Product": "FortiManager 7.6",
+        "Versions": "7.6.0 through 7.6.7"
+      },
+      {
+        "Product": "FortiManager 7.4",
+        "Versions": "7.4.0 through 7.4.11"
+      },
+      {
+        "Product": "FortiManager 7.2",
+        "Versions": "7.2.0 through 7.2.12"
+      },
+      {
+        "Product": "FortiManager Cloud 8.0",
+        "Versions": "8.0.1"
+      },
+      {
+        "Product": "FortiManager Cloud 7.6",
+        "Versions": "7.6.0 through 7.6.7"
+      },
+      {
+        "Product": "FortiManager Cloud 7.4",
+        "Versions": "7.4.1 through 7.4.11"
+      },
+      {
+        "Product": "FortiManager Cloud 7.2",
+        "Versions": "7.2.1 through 7.2.12"
+      }
+    ],
+    "FixedVersion": [
+      {
+        "Product": "FortiAnalyzer 8.0",
+        "Solution": "Upgrade to 8.0.2 or above"
+      },
+      {
+        "Product": "FortiAnalyzer 7.6",
+        "Solution": "Upgrade to 7.6.8 or above"
+      },
+      {
+        "Product": "FortiAnalyzer 7.4",
+        "Solution": "Upgrade to 7.4.12 or above"
+      },
+      {
+        "Product": "FortiAnalyzer 7.2",
+        "Solution": "Upgrade to 7.2.13 or above"
+      },
+      {
+        "Product": "FortiAnalyzer Cloud 8.0",
+        "Solution": "Upgrade to 8.0.2 or above"
+      },
+      {
+        "Product": "FortiAnalyzer Cloud 7.6",
+        "Solution": "Upgrade to 7.6.8 or above"
+      },
+      {
+        "Product": "FortiAnalyzer Cloud 7.4",
+        "Solution": "Upgrade to 7.4.12 or above"
+      },
+      {
+        "Product": "FortiAnalyzer Cloud 7.2",
+        "Solution": "Upgrade to 7.2.13 or above"
+      },
+      {
+        "Product": "FortiManager 8.0",
+        "Solution": "Upgrade to 8.0.2 or above"
+      },
+      {
+        "Product": "FortiManager 7.6",
+        "Solution": "Upgrade to 7.6.8 or above"
+      },
+      {
+        "Product": "FortiManager 7.4",
+        "Solution": "Upgrade to 7.4.12 or above"
+      },
+      {
+        "Product": "FortiManager 7.2",
+        "Solution": "Upgrade to 7.2.13 or above"
+      },
+      {
+        "Product": "FortiManager Cloud 8.0",
+        "Solution": "Upgrade to 8.0.2 or above"
+      },
+      {
+        "Product": "FortiManager Cloud 7.6",
+        "Solution": "Upgrade to 7.6.8 or above"
+      },
+      {
+        "Product": "FortiManager Cloud 7.4",
+        "Solution": "Upgrade to 7.4.12 or above"
+      },
+      {
+        "Product": "FortiManager Cloud 7.2",
+        "Solution": "Upgrade to 7.2.13 or above"
+      }
+    ],
+    "CVE": [
+      "CVE-2026-149137"
+    ],
+    "Severity": "CRITICAL",
+    "ExtractionStatus": "Version table extracted",
+    "ContentUpdatedAt": "",
+    "ContentHash": "0c61fc7493d686e3f85206d18d8a71558522ada9dfaeae549082645d4a4be20f"
+  },
+  {
+    "Vendor": "Fortinet",
+    "Title": "Multiple Improper Access Control vulnerabilities inside API endpoints",
+    "URL": "https://fortiguard.fortinet.com/psirt/FG-IR-26-283",
+    "PublishedDate": "Wed, 09 Dec 2026 00:00:00 -0700",
+    "CollectedAt": "2026-12-10T20:42:46.447146+00:00",
+    "AffectedProduct": [
+      "FortiSIEM 7.5"
+    ],
+    "AffectedVersions": [
+      {
+        "Product": "FortiSIEM 7.5",
+        "Versions": "7.5.0"
+      }
+    ],
+    "FixedVersion": [
+      {
+        "Product": "FortiSIEM 7.5",
+        "Solution": "Upgrade to 7.5.1 or above"
+      }
+    ],
+    "CVE": [
+      "CVE-2026-142386",
+      "CVE-2026-142387"
+    ],
+    "Severity": "HIGH",
+    "ExtractionStatus": "Version table extracted",
+    "ContentUpdatedAt": "",
+    "ContentHash": "ea1bbeac61c8b854374aff2586ab53960a7599af74f698f561b0bbd00e88ee44"
+  },
+  {
+    "Vendor": "Fortinet",
+    "Title": "OS command injection in SNMP Trap",
+    "URL": "https://fortiguard.fortinet.com/psirt/FG-IR-26-284",
+    "PublishedDate": "Wed, 09 Dec 2026 00:00:00 -0700",
+    "CollectedAt": "2026-12-10T20:42:46.447146+00:00",
+    "AffectedProduct": [
+      "FortiSIEM 7.5"
+    ],
+    "AffectedVersions": [
+      {
+        "Product": "FortiSIEM 7.5",
+        "Versions": "7.5.0"
+      }
+    ],
+    "FixedVersion": [
+      {
+        "Product": "FortiSIEM 7.5",
+        "Solution": "Upgrade to 7.5.1 or above"
+      }
+    ],
+    "CVE": [
+      "CVE-2026-142388"
+    ],
+    "Severity": "HIGH",
+    "ExtractionStatus": "Version table extracted",
+    "ContentUpdatedAt": "",
+    "ContentHash": "73a52cff4be62831e6d5ead1547f43009277d8f8ef1658d7f3e309854c15b22d"
+  },
+  {
+    "Vendor": "Fortinet",
+    "Title": "Out of Bound Write in capwap",
+    "URL": "https://fortiguard.fortinet.com/psirt/FG-IR-26-289",
+    "PublishedDate": "Wed, 09 Dec 2026 00:00:00 -0700",
+    "CollectedAt": "2026-12-10T20:42:46.447146+00:00",
+    "AffectedProduct": [
+      "FortiOS 8.0",
+      "FortiOS 7.6",
+      "FortiOS 7.4",
+      "FortiOS 7.2"
+    ],
+    "AffectedVersions": [
+      {
+        "Product": "FortiOS 8.0",
+        "Versions": "8.0.0"
+      },
+      {
+        "Product": "FortiOS 7.6",
+        "Versions": "7.6.0 through 7.6.8"
+      },
+      {
+        "Product": "FortiOS 7.4",
+        "Versions": "7.4 all versions"
+      },
+      {
+        "Product": "FortiOS 7.2",
+        "Versions": "7.2 all versions"
+      }
+    ],
+    "FixedVersion": [
+      {
+        "Product": "FortiOS 8.0",
+        "Solution": "Upgrade to 8.0.1 or above"
+      },
+      {
+        "Product": "FortiOS 7.6",
+        "Solution": "Upgrade to 7.6.9 or above"
+      },
+      {
+        "Product": "FortiOS 7.4",
+        "Solution": "Migrate to a fixed release"
+      },
+      {
+        "Product": "FortiOS 7.2",
+        "Solution": "Migrate to a fixed release"
+      }
+    ],
+    "CVE": [
+      "CVE-2026-144390"
+    ],
+    "Severity": "MEDIUM",
+    "ExtractionStatus": "Version table extracted",
+    "ContentUpdatedAt": "",
+    "ContentHash": "282c277d258301550defe91699d9b992a4e2e97227609fbdbcd431a194367898"
+  },
+  {
+    "Vendor": "Fortinet",
+    "Title": "Path confusion vulnerability in GUI",
+    "URL": "https://fortiguard.fortinet.com/psirt/FG-IR-26-280",
+    "PublishedDate": "Wed, 09 Dec 2026 00:00:00 -0700",
+    "CollectedAt": "2026-12-10T20:42:46.447146+00:00",
+    "AffectedProduct": [
+      "FortiWeb 8.0",
+      "FortiWeb 7.6",
+      "FortiWeb 7.4",
+      "FortiWeb 7.2"
+    ],
+    "AffectedVersions": [
+      {
+        "Product": "FortiWeb 8.0",
+        "Versions": "8.0.2 through 8.0.5"
+      },
+      {
+        "Product": "FortiWeb 7.6",
+        "Versions": "7.6.5 through 7.6.9"
+      },
+      {
+        "Product": "FortiWeb 7.4",
+        "Versions": "7.4.10 through 7.4.12"
+      },
+      {
+        "Product": "FortiWeb 7.2",
+        "Versions": "7.2.12"
+      }
+    ],
+    "FixedVersion": [
+      {
+        "Product": "FortiWeb 8.0",
+        "Solution": "Upgrade to 8.0.6 or above"
+      },
+      {
+        "Product": "FortiWeb 7.6",
+        "Solution": "Upgrade to 7.6.10 or above"
+      },
+      {
+        "Product": "FortiWeb 7.4",
+        "Solution": "Upgrade to 7.4.14 or above"
+      },
+      {
+        "Product": "FortiWeb 7.2",
+        "Solution": "Upgrade to 7.2.13 or above"
+      }
+    ],
+    "CVE": [
+      "CVE-2026-142383"
+    ],
+    "Severity": "CRITICAL",
+    "ExtractionStatus": "Version table extracted",
+    "ContentUpdatedAt": "",
+    "ContentHash": "a7a4050645c485f4fc75aeeeca6e735244dda589c764276028afd1657bb93250"
+  },
+  {
+    "Vendor": "Fortinet",
+    "Title": "Session Hijacking via Global Scope Override in SSLVPN Portal JavaScript",
+    "URL": "https://fortiguard.fortinet.com/psirt/FG-IR-26-287",
+    "PublishedDate": "Wed, 09 Dec 2026 00:00:00 -0700",
+    "CollectedAt": "2026-12-10T20:42:46.447146+00:00",
+    "AffectedProduct": [
+      "FortiOS 8.0",
+      "FortiOS 7.6",
+      "FortiOS 7.4",
+      "FortiOS 7.2"
+    ],
+    "AffectedVersions": [
+      {
+        "Product": "FortiOS 8.0",
+        "Versions": "8.0.0"
+      },
+      {
+        "Product": "FortiOS 7.6",
+        "Versions": "7.6.0 through 7.6.7"
+      },
+      {
+        "Product": "FortiOS 7.4",
+        "Versions": "7.4 all versions"
+      },
+      {
+        "Product": "FortiOS 7.2",
+        "Versions": "7.2 all versions"
+      }
+    ],
+    "FixedVersion": [
+      {
+        "Product": "FortiOS 8.0",
+        "Solution": "Upgrade to 8.0.1 or above"
+      },
+      {
+        "Product": "FortiOS 7.6",
+        "Solution": "Upgrade to 7.6.8 or above"
+      },
+      {
+        "Product": "FortiOS 7.4",
+        "Solution": "Migrate to a fixed release"
+      },
+      {
+        "Product": "FortiOS 7.2",
+        "Solution": "Migrate to a fixed release"
+      }
+    ],
+    "CVE": [
+      "CVE-2026-142391"
+    ],
+    "Severity": "MEDIUM",
+    "ExtractionStatus": "Version table extracted",
+    "ContentUpdatedAt": "",
+    "ContentHash": "9b6a5d6a06f7e53f4f6d686e3116589c669bafa84fc8707a545b8fd048603210"
+  },
+  {
+    "Vendor": "Fortinet",
+    "Title": "Stored XSS in administrative interface",
+    "URL": "https://fortiguard.fortinet.com/psirt/FG-IR-26-285",
+    "PublishedDate": "Wed, 09 Dec 2026 00:00:00 -0700",
+    "CollectedAt": "2026-12-10T20:42:46.447146+00:00",
+    "AffectedProduct": [
+      "FortiSIEM 7.5"
+    ],
+    "AffectedVersions": [
+      {
+        "Product": "FortiSIEM 7.5",
+        "Versions": "7.5.0"
+      }
+    ],
+    "FixedVersion": [
+      {
+        "Product": "FortiSIEM 7.5",
+        "Solution": "Upgrade to 7.5.1 or above"
+      }
+    ],
+    "CVE": [
+      "CVE-2026-142389"
+    ],
+    "Severity": "MEDIUM",
+    "ExtractionStatus": "Version table extracted",
+    "ContentUpdatedAt": "",
+    "ContentHash": "bd7e663d465e7fc54a812985cea82aa46e194eb90ce85c24fbc0f9eb8811b743"
+  },
+  {
+    "Vendor": "Fortinet",
+    "Title": "Unauthenticated resource exhaustion in GUI",
+    "URL": "https://fortiguard.fortinet.com/psirt/FG-IR-26-282",
+    "PublishedDate": "Wed, 09 Dec 2026 00:00:00 -0700",
+    "CollectedAt": "2026-12-10T20:42:46.447146+00:00",
+    "AffectedProduct": [
+      "FortiMail 8.0",
+      "FortiMail 7.6",
+      "FortiMail 7.4",
+      "FortiNDR 7.6",
+      "FortiNDR 7.4",
+      "FortiNDR 7.2",
+      "FortiNDR 7.1",
+      "FortiRecorder 7.6",
+      "FortiRecorder 7.2",
+      "FortiVoice 8.0",
+      "FortiVoice 7.4",
+      "FortiVoice 7.2",
+      "FortiVoice 7.0"
+    ],
+    "AffectedVersions": [
+      {
+        "Product": "FortiMail 8.0",
+        "Versions": "8.0.0"
+      },
+      {
+        "Product": "FortiMail 7.6",
+        "Versions": "7.6.0 through 7.6.5"
+      },
+      {
+        "Product": "FortiMail 7.4",
+        "Versions": "7.4.0 through 7.4.7"
+      },
+      {
+        "Product": "FortiNDR 7.6",
+        "Versions": "7.6.0 through 7.6.4"
+      },
+      {
+        "Product": "FortiNDR 7.4",
+        "Versions": "7.4 all versions"
+      },
+      {
+        "Product": "FortiNDR 7.2",
+        "Versions": "7.2 all versions"
+      },
+      {
+        "Product": "FortiNDR 7.1",
+        "Versions": "7.1 all versions"
+      },
+      {
+        "Product": "FortiRecorder 7.6",
+        "Versions": "7.6.0"
+      },
+      {
+        "Product": "FortiRecorder 7.2",
+        "Versions": "7.2.0 through 7.2.11"
+      },
+      {
+        "Product": "FortiVoice 8.0",
+        "Versions": "8.0.0 through 8.0.1"
+      },
+      {
+        "Product": "FortiVoice 7.4",
+        "Versions": "7.4.0 through 7.4.1"
+      },
+      {
+        "Product": "FortiVoice 7.2",
+        "Versions": "7.2.0 through 7.2.4"
+      },
+      {
+        "Product": "FortiVoice 7.0",
+        "Versions": "7.0 all versions"
+      }
+    ],
+    "FixedVersion": [
+      {
+        "Product": "FortiMail 8.0",
+        "Solution": "Upgrade to 8.0.2 or above"
+      },
+      {
+        "Product": "FortiMail 7.6",
+        "Solution": "Upgrade to 7.6.6 or above"
+      },
+      {
+        "Product": "FortiMail 7.4",
+        "Solution": "Upgrade to 7.4.8 or above"
+      },
+      {
+        "Product": "FortiNDR 7.6",
+        "Solution": "Upgrade to 7.6.5 or above"
+      },
+      {
+        "Product": "FortiNDR 7.4",
+        "Solution": "Migrate to a fixed release"
+      },
+      {
+        "Product": "FortiNDR 7.2",
+        "Solution": "Migrate to a fixed release"
+      },
+      {
+        "Product": "FortiNDR 7.1",
+        "Solution": "Migrate to a fixed release"
+      },
+      {
+        "Product": "FortiRecorder 7.6",
+        "Solution": "Upgrade to 7.6.1 or above"
+      },
+      {
+        "Product": "FortiRecorder 7.2",
+        "Solution": "Upgrade to 7.2.12 or above"
+      },
+      {
+        "Product": "FortiVoice 8.0",
+        "Solution": "Upgrade to 8.0.2 or above"
+      },
+      {
+        "Product": "FortiVoice 7.4",
+        "Solution": "Upgrade to 7.4.2 or above"
+      },
+      {
+        "Product": "FortiVoice 7.2",
+        "Solution": "Upgrade to 7.2.5 or above"
+      },
+      {
+        "Product": "FortiVoice 7.0",
+        "Solution": "Migrate to a fixed release"
+      }
+    ],
+    "CVE": [
+      "CVE-2026-142385"
+    ],
+    "Severity": "HIGH",
+    "ExtractionStatus": "Version table extracted",
+    "ContentUpdatedAt": "",
+    "ContentHash": "80ed9685fed1dd3a0df87e7e8722bb41176d54f1bf6e620b1adda9d2bdc91d1f"
+  },
+  {
+    "Vendor": "Fortinet",
+    "Title": "Weak password recovery mechanism for forgotten password",
+    "URL": "https://fortiguard.fortinet.com/psirt/FG-IR-26-296",
+    "PublishedDate": "Wed, 09 Dec 2026 00:00:00 -0700",
+    "CollectedAt": "2026-12-10T20:42:46.447146+00:00",
+    "AffectedProduct": [
+      "FortiAuthenticator 8.0",
+      "FortiAuthenticator 6.6"
+    ],
+    "AffectedVersions": [
+      {
+        "Product": "FortiAuthenticator 8.0",
+        "Versions": "8.0.0 through 8.0.4"
+      },
+      {
+        "Product": "FortiAuthenticator 6.6",
+        "Versions": "6.6.0 through 6.6.11"
+      }
+    ],
+    "FixedVersion": [
+      {
+        "Product": "FortiAuthenticator 8.0",
+        "Solution": "Upgrade to 8.0.5 or above"
+      },
+      {
+        "Product": "FortiAuthenticator 6.6",
+        "Solution": "Upgrade to 6.6.12 or above"
+      }
+    ],
+    "CVE": [
+      "CVE-2026-149138"
+    ],
+    "Severity": "CRITICAL",
+    "ExtractionStatus": "Version table extracted",
+    "ContentUpdatedAt": "",
+    "ContentHash": "15c1ef38de060821f6feceed243326653702dcd565595067fc419a81bb4803e9"
+  },
+  {
+    "Vendor": "Fortinet",
     "Title": "Java4Shell Vulnerability - CVE-2026-114938",
     "URL": "https://fortiguard.fortinet.com/psirt/FG-IR-26-278",
     "PublishedDate": "Wed, 18 Nov 2026 00:00:00 -0700",
-    "CollectedAt": "2026-12-09T18:45:33.595683+00:00",
+    "CollectedAt": "2026-12-10T20:42:46.447146+00:00",
     "AffectedProduct": [],
     "AffectedVersions": [],
     "FixedVersion": [],
@@ -112,7 +1407,7 @@
     "Title": "Double free in signal handler",
     "URL": "https://fortiguard.fortinet.com/psirt/FG-IR-26-182",
     "PublishedDate": "Tue, 13 Oct 2026 00:00:00 -0700",
-    "CollectedAt": "2026-12-09T18:45:33.595683+00:00",
+    "CollectedAt": "2026-12-10T20:42:46.447146+00:00",
     "AffectedProduct": [
       "FortiOS 7.6",
       "FortiOS 7.4",
@@ -198,1499 +1493,5 @@
     "ExtractionStatus": "Version table extracted",
     "ContentUpdatedAt": "",
     "ContentHash": "bb32450ff4e4689b698b7e6e7ccec4eb05b4cf49c2884f69586a0fa416da7ee9"
-  },
-  {
-    "Vendor": "Fortinet",
-    "Title": "NGINX vulnerabilities",
-    "URL": "https://fortiguard.fortinet.com/psirt/FG-IR-26-279",
-    "PublishedDate": "Fri, 20 Nov 2026 00:00:00 -0700",
-    "CollectedAt": "2026-12-09T18:45:33.595683+00:00",
-    "AffectedProduct": [],
-    "AffectedVersions": [],
-    "FixedVersion": [],
-    "CVE": [
-      "CVE-2026-113425",
-      "CVE-2026-118899",
-      "CVE-2026-120967",
-      "CVE-2026-120993",
-      "CVE-2026-121810",
-      "CVE-2026-123007",
-      "CVE-2026-123633",
-      "CVE-2026-123634",
-      "CVE-2026-123640",
-      "CVE-2026-125283"
-    ],
-    "Severity": "HIGH",
-    "ExtractionStatus": "Version table not found"
-  },
-  {
-    "Vendor": "Fortinet",
-    "Title": "Improper certificate validation in RADIUS protocol",
-    "URL": "https://fortiguard.fortinet.com/psirt/FG-IR-26-247",
-    "PublishedDate": "Tue, 10 Nov 2026 00:00:00 -0700",
-    "CollectedAt": "2026-12-09T18:45:33.595683+00:00",
-    "AffectedProduct": [
-      "FortiAnalyzer 8.0",
-      "FortiAnalyzer 7.6",
-      "FortiAnalyzer 7.4",
-      "FortiAnalyzer 7.2",
-      "FortiAnalyzer Cloud 8.0",
-      "FortiAnalyzer Cloud 7.6",
-      "FortiAnalyzer Cloud 7.4",
-      "FortiAnalyzer Cloud 7.2",
-      "FortiManager 8.0",
-      "FortiManager 7.6",
-      "FortiManager 7.4",
-      "FortiManager 7.2",
-      "FortiManager Cloud 8.0",
-      "FortiManager Cloud 7.6",
-      "FortiManager Cloud 7.4",
-      "FortiManager Cloud 7.2",
-      "FortiSASE-Sovereign 26.2",
-      "FortiSASE-Sovereign 25.4",
-      "FortiSASE-Sovereign 25.3",
-      "FortiSASE-Sovereign 25"
-    ],
-    "AffectedVersions": [
-      {
-        "Product": "FortiAnalyzer 8.0",
-        "Versions": "8.0.0 through 8.0.1"
-      },
-      {
-        "Product": "FortiAnalyzer 7.6",
-        "Versions": "7.6.0 through 7.6.7"
-      },
-      {
-        "Product": "FortiAnalyzer 7.4",
-        "Versions": "7.4.0 through 7.4.11"
-      },
-      {
-        "Product": "FortiAnalyzer 7.2",
-        "Versions": "7.2.0 through 7.2.13"
-      },
-      {
-        "Product": "FortiAnalyzer Cloud 8.0",
-        "Versions": "8.0.1"
-      },
-      {
-        "Product": "FortiAnalyzer Cloud 7.6",
-        "Versions": "7.6.0 through 7.6.7"
-      },
-      {
-        "Product": "FortiAnalyzer Cloud 7.4",
-        "Versions": "7.4.1 through 7.4.11"
-      },
-      {
-        "Product": "FortiAnalyzer Cloud 7.2",
-        "Versions": "7.2.1 through 7.2.13"
-      },
-      {
-        "Product": "FortiManager 8.0",
-        "Versions": "8.0.0 through 8.0.1"
-      },
-      {
-        "Product": "FortiManager 7.6",
-        "Versions": "7.6.0 through 7.6.7"
-      },
-      {
-        "Product": "FortiManager 7.4",
-        "Versions": "7.4.0 through 7.4.11"
-      },
-      {
-        "Product": "FortiManager 7.2",
-        "Versions": "7.2.0 through 7.2.13"
-      },
-      {
-        "Product": "FortiManager Cloud 8.0",
-        "Versions": "8.0.1"
-      },
-      {
-        "Product": "FortiManager Cloud 7.6",
-        "Versions": "7.6.0 through 7.6.7"
-      },
-      {
-        "Product": "FortiManager Cloud 7.4",
-        "Versions": "7.4.1 through 7.4.11"
-      },
-      {
-        "Product": "FortiManager Cloud 7.2",
-        "Versions": "7.2.1 through 7.2.13"
-      },
-      {
-        "Product": "FortiSASE-Sovereign 26.2",
-        "Versions": "26.2 all versions"
-      },
-      {
-        "Product": "FortiSASE-Sovereign 25.4",
-        "Versions": "25.4 all versions"
-      },
-      {
-        "Product": "FortiSASE-Sovereign 25.3",
-        "Versions": "25.3 all versions"
-      },
-      {
-        "Product": "FortiSASE-Sovereign 25",
-        "Versions": "25 all versions"
-      }
-    ],
-    "FixedVersion": [
-      {
-        "Product": "FortiAnalyzer 8.0",
-        "Solution": "Upgrade to 8.0.2 or above"
-      },
-      {
-        "Product": "FortiAnalyzer 7.6",
-        "Solution": "Upgrade to 7.6.8 or above"
-      },
-      {
-        "Product": "FortiAnalyzer 7.4",
-        "Solution": "Upgrade to 7.4.12 or above"
-      },
-      {
-        "Product": "FortiAnalyzer 7.2",
-        "Solution": "Upgrade to upcoming 7.2.14 or above"
-      },
-      {
-        "Product": "FortiAnalyzer Cloud 8.0",
-        "Solution": "Upgrade to 8.0.2 or above"
-      },
-      {
-        "Product": "FortiAnalyzer Cloud 7.6",
-        "Solution": "Upgrade to 7.6.8 or above"
-      },
-      {
-        "Product": "FortiAnalyzer Cloud 7.4",
-        "Solution": "Upgrade to 7.4.12 or above"
-      },
-      {
-        "Product": "FortiAnalyzer Cloud 7.2",
-        "Solution": "Upgrade to upcoming 7.2.14 or above"
-      },
-      {
-        "Product": "FortiManager 8.0",
-        "Solution": "Upgrade to 8.0.2 or above"
-      },
-      {
-        "Product": "FortiManager 7.6",
-        "Solution": "Upgrade to 7.6.8 or above"
-      },
-      {
-        "Product": "FortiManager 7.4",
-        "Solution": "Upgrade to 7.4.12 or above"
-      },
-      {
-        "Product": "FortiManager 7.2",
-        "Solution": "Upgrade to upcoming 7.2.14 or above"
-      },
-      {
-        "Product": "FortiManager Cloud 8.0",
-        "Solution": "Upgrade to 8.0.2 or above"
-      },
-      {
-        "Product": "FortiManager Cloud 7.6",
-        "Solution": "Upgrade to 7.6.8 or above"
-      },
-      {
-        "Product": "FortiManager Cloud 7.4",
-        "Solution": "Upgrade to 7.4.12 or above"
-      },
-      {
-        "Product": "FortiManager Cloud 7.2",
-        "Solution": "Upgrade to upcoming 7.2.14 or above"
-      },
-      {
-        "Product": "FortiSASE-Sovereign 26.2",
-        "Solution": "Fortinet remediated this issue in 26.2 (not released) and hence customers do not need to perform any action."
-      },
-      {
-        "Product": "FortiSASE-Sovereign 25.4",
-        "Solution": "Migrate to a fixed release"
-      },
-      {
-        "Product": "FortiSASE-Sovereign 25.3",
-        "Solution": "Migrate to a fixed release"
-      },
-      {
-        "Product": "FortiSASE-Sovereign 25",
-        "Solution": "Migrate to a fixed release"
-      }
-    ],
-    "CVE": [
-      "CVE-2026-126232"
-    ],
-    "Severity": "HIGH",
-    "ExtractionStatus": "Version table extracted",
-    "ContentUpdatedAt": "",
-    "ContentHash": "8cb08a55317f819963121ea6fd0f05608bb81cba108a6d6112dda5583f66c5ae"
-  },
-  {
-    "Vendor": "Fortinet",
-    "Title": "Improper neutralization of special elements used in a template engine i",
-    "URL": "https://fortiguard.fortinet.com/psirt/FG-IR-26-225",
-    "PublishedDate": "Tue, 10 Nov 2026 00:00:00 -0700",
-    "CollectedAt": "2026-12-09T18:45:33.595683+00:00",
-    "AffectedProduct": [
-      "FortiManager 8.0",
-      "FortiManager 7.6",
-      "FortiManager 7.4",
-      "FortiManager Cloud 8.0",
-      "FortiManager Cloud 7.6",
-      "FortiManager Cloud 7.4"
-    ],
-    "AffectedVersions": [
-      {
-        "Product": "FortiManager 8.0",
-        "Versions": "8.0.0 through 8.0.1"
-      },
-      {
-        "Product": "FortiManager 7.6",
-        "Versions": "7.6.0 through 7.6.7"
-      },
-      {
-        "Product": "FortiManager 7.4",
-        "Versions": "7.4.0 through 7.4.11"
-      },
-      {
-        "Product": "FortiManager Cloud 8.0",
-        "Versions": "8.0.0 through 8.0.1"
-      },
-      {
-        "Product": "FortiManager Cloud 7.6",
-        "Versions": "7.6.0 through 7.6.7"
-      },
-      {
-        "Product": "FortiManager Cloud 7.4",
-        "Versions": "7.4.1 through 7.4.11"
-      }
-    ],
-    "FixedVersion": [
-      {
-        "Product": "FortiManager 8.0",
-        "Solution": "Upgrade to 8.0.2 or above"
-      },
-      {
-        "Product": "FortiManager 7.6",
-        "Solution": "Upgrade to 7.6.8 or above"
-      },
-      {
-        "Product": "FortiManager 7.4",
-        "Solution": "Upgrade to 7.4.12 or above"
-      },
-      {
-        "Product": "FortiManager Cloud 8.0",
-        "Solution": "Upgrade to 8.0.2 or above"
-      },
-      {
-        "Product": "FortiManager Cloud 7.6",
-        "Solution": "Upgrade to 7.6.8 or above"
-      },
-      {
-        "Product": "FortiManager Cloud 7.4",
-        "Solution": "Upgrade to 7.4.12 or above"
-      }
-    ],
-    "CVE": [
-      "CVE-2026-126180"
-    ],
-    "Severity": "HIGH",
-    "ExtractionStatus": "Version table extracted",
-    "ContentUpdatedAt": "",
-    "ContentHash": "ace6d9c979a746bfc5277451f2ced7103edb1adfb27056418031839cbfeaabe6"
-  },
-  {
-    "Vendor": "Fortinet",
-    "Title": "Improper neutralization of special elements used in an OS command",
-    "URL": "https://fortiguard.fortinet.com/psirt/FG-IR-26-246",
-    "PublishedDate": "Tue, 10 Nov 2026 00:00:00 -0700",
-    "CollectedAt": "2026-12-09T18:45:33.595683+00:00",
-    "AffectedProduct": [
-      "FortiAnalyzer 8.0",
-      "FortiAnalyzer 7.6",
-      "FortiAnalyzer 7.4",
-      "FortiAnalyzer 7.2",
-      "FortiAnalyzer Cloud 7.6",
-      "FortiAnalyzer Cloud 7.4",
-      "FortiAnalyzer Cloud 7.2",
-      "FortiManager 8.0",
-      "FortiManager 7.6",
-      "FortiManager 7.4",
-      "FortiManager 7.2",
-      "FortiManager Cloud 7.6",
-      "FortiManager Cloud 7.4",
-      "FortiManager Cloud 7.2"
-    ],
-    "AffectedVersions": [
-      {
-        "Product": "FortiAnalyzer 8.0",
-        "Versions": "8.0.0"
-      },
-      {
-        "Product": "FortiAnalyzer 7.6",
-        "Versions": "7.6.0 through 7.6.7"
-      },
-      {
-        "Product": "FortiAnalyzer 7.4",
-        "Versions": "7.4.0 through 7.4.11"
-      },
-      {
-        "Product": "FortiAnalyzer 7.2",
-        "Versions": "7.2.0 through 7.2.13"
-      },
-      {
-        "Product": "FortiAnalyzer Cloud 7.6",
-        "Versions": "7.6.0 through 7.6.7"
-      },
-      {
-        "Product": "FortiAnalyzer Cloud 7.4",
-        "Versions": "7.4.1 through 7.4.11"
-      },
-      {
-        "Product": "FortiAnalyzer Cloud 7.2",
-        "Versions": "7.2 all versions"
-      },
-      {
-        "Product": "FortiManager 8.0",
-        "Versions": "8.0.0"
-      },
-      {
-        "Product": "FortiManager 7.6",
-        "Versions": "7.6.0 through 7.6.7"
-      },
-      {
-        "Product": "FortiManager 7.4",
-        "Versions": "7.4.0 through 7.4.11"
-      },
-      {
-        "Product": "FortiManager 7.2",
-        "Versions": "7.2.0 through 7.2.13"
-      },
-      {
-        "Product": "FortiManager Cloud 7.6",
-        "Versions": "7.6.0 through 7.6.7"
-      },
-      {
-        "Product": "FortiManager Cloud 7.4",
-        "Versions": "7.4.1 through 7.4.11"
-      },
-      {
-        "Product": "FortiManager Cloud 7.2",
-        "Versions": "7.2 all versions"
-      }
-    ],
-    "FixedVersion": [
-      {
-        "Product": "FortiAnalyzer 8.0",
-        "Solution": "Upgrade to 8.0.1 or above"
-      },
-      {
-        "Product": "FortiAnalyzer 7.6",
-        "Solution": "Upgrade to 7.6.8 or above"
-      },
-      {
-        "Product": "FortiAnalyzer 7.4",
-        "Solution": "Upgrade to 7.4.12 or above"
-      },
-      {
-        "Product": "FortiAnalyzer 7.2",
-        "Solution": "Upgrade to upcoming 7.2.14 or above"
-      },
-      {
-        "Product": "FortiAnalyzer Cloud 7.6",
-        "Solution": "Upgrade to 7.6.8 or above"
-      },
-      {
-        "Product": "FortiAnalyzer Cloud 7.4",
-        "Solution": "Upgrade to 7.4.12 or above"
-      },
-      {
-        "Product": "FortiAnalyzer Cloud 7.2",
-        "Solution": "Migrate to a fixed release"
-      },
-      {
-        "Product": "FortiManager 8.0",
-        "Solution": "Upgrade to 8.0.1 or above"
-      },
-      {
-        "Product": "FortiManager 7.6",
-        "Solution": "Upgrade to 7.6.8 or above"
-      },
-      {
-        "Product": "FortiManager 7.4",
-        "Solution": "Upgrade to 7.4.12 or above"
-      },
-      {
-        "Product": "FortiManager 7.2",
-        "Solution": "Upgrade to upcoming 7.2.14 or above"
-      },
-      {
-        "Product": "FortiManager Cloud 7.6",
-        "Solution": "Upgrade to 7.6.8 or above"
-      },
-      {
-        "Product": "FortiManager Cloud 7.4",
-        "Solution": "Upgrade to 7.4.12 or above"
-      },
-      {
-        "Product": "FortiManager Cloud 7.2",
-        "Solution": "Migrate to a fixed release"
-      }
-    ],
-    "CVE": [
-      "CVE-2026-126231"
-    ],
-    "Severity": "HIGH",
-    "ExtractionStatus": "Version table extracted",
-    "ContentUpdatedAt": "",
-    "ContentHash": "dfa157d9ce483fa89681bbdb65dce1bf85241a047c7642621264ff98de3ef333"
-  },
-  {
-    "Vendor": "Fortinet",
-    "Title": "Improper neutralization of special elements used in an SQL command",
-    "URL": "https://fortiguard.fortinet.com/psirt/FG-IR-26-221",
-    "PublishedDate": "Tue, 10 Nov 2026 00:00:00 -0700",
-    "CollectedAt": "2026-12-09T18:45:33.595683+00:00",
-    "AffectedProduct": [
-      "FortiAnalyzer 7.6",
-      "FortiAnalyzer 7.4",
-      "FortiAnalyzer 7.2",
-      "FortiAnalyzer Cloud 7.6",
-      "FortiAnalyzer Cloud 7.4",
-      "FortiAnalyzer Cloud 7.2",
-      "FortiManager 7.6",
-      "FortiManager 7.4",
-      "FortiManager 7.2",
-      "FortiManager Cloud 7.6",
-      "FortiManager Cloud 7.4",
-      "FortiManager Cloud 7.2"
-    ],
-    "AffectedVersions": [
-      {
-        "Product": "FortiAnalyzer 7.6",
-        "Versions": "7.6.0 through 7.6.7"
-      },
-      {
-        "Product": "FortiAnalyzer 7.4",
-        "Versions": "7.4.0 through 7.4.11"
-      },
-      {
-        "Product": "FortiAnalyzer 7.2",
-        "Versions": "7.2.2 through 7.2.12"
-      },
-      {
-        "Product": "FortiAnalyzer Cloud 7.6",
-        "Versions": "7.6.0 through 7.6.7"
-      },
-      {
-        "Product": "FortiAnalyzer Cloud 7.4",
-        "Versions": "7.4.1 through 7.4.11"
-      },
-      {
-        "Product": "FortiAnalyzer Cloud 7.2",
-        "Versions": "7.2.2 through 7.2.13"
-      },
-      {
-        "Product": "FortiManager 7.6",
-        "Versions": "7.6.0 through 7.6.7"
-      },
-      {
-        "Product": "FortiManager 7.4",
-        "Versions": "7.4.0 through 7.4.11"
-      },
-      {
-        "Product": "FortiManager 7.2",
-        "Versions": "7.2.2 through 7.2.12"
-      },
-      {
-        "Product": "FortiManager Cloud 7.6",
-        "Versions": "7.6.0 through 7.6.7"
-      },
-      {
-        "Product": "FortiManager Cloud 7.4",
-        "Versions": "7.4.1 through 7.4.11"
-      },
-      {
-        "Product": "FortiManager Cloud 7.2",
-        "Versions": "7.2.2 through 7.2.13"
-      }
-    ],
-    "FixedVersion": [
-      {
-        "Product": "FortiAnalyzer 7.6",
-        "Solution": "Upgrade to 7.6.8 or above"
-      },
-      {
-        "Product": "FortiAnalyzer 7.4",
-        "Solution": "Upgrade to 7.4.12 or above"
-      },
-      {
-        "Product": "FortiAnalyzer 7.2",
-        "Solution": "Upgrade to upcoming 7.2.14 or above"
-      },
-      {
-        "Product": "FortiAnalyzer Cloud 7.6",
-        "Solution": "Upgrade to 7.6.8 or above"
-      },
-      {
-        "Product": "FortiAnalyzer Cloud 7.4",
-        "Solution": "Upgrade to 7.4.12 or above"
-      },
-      {
-        "Product": "FortiAnalyzer Cloud 7.2",
-        "Solution": "Migrate to a fixed release"
-      },
-      {
-        "Product": "FortiManager 7.6",
-        "Solution": "Upgrade to 7.6.8 or above"
-      },
-      {
-        "Product": "FortiManager 7.4",
-        "Solution": "Upgrade to 7.4.12 or above"
-      },
-      {
-        "Product": "FortiManager 7.2",
-        "Solution": "Upgrade to upcoming 7.2.14 or above"
-      },
-      {
-        "Product": "FortiManager Cloud 7.6",
-        "Solution": "Upgrade to 7.6.8 or above"
-      },
-      {
-        "Product": "FortiManager Cloud 7.4",
-        "Solution": "Upgrade to 7.4.12 or above"
-      },
-      {
-        "Product": "FortiManager Cloud 7.2",
-        "Solution": "Migrate to a fixed release"
-      }
-    ],
-    "CVE": [
-      "CVE-2026-126175"
-    ],
-    "Severity": "HIGH",
-    "ExtractionStatus": "Version table extracted",
-    "ContentUpdatedAt": "",
-    "ContentHash": "a54eb3e8493ceced29bac178fc27dca7b4497e1c9d2b77e2913a2fa2cc379f8a"
-  },
-  {
-    "Vendor": "Fortinet",
-    "Title": "Linux kernel RCE CVE-2026-98432",
-    "URL": "https://fortiguard.fortinet.com/psirt/FG-IR-26-188",
-    "PublishedDate": "Mon, 02 Nov 2026 00:00:00 -0700",
-    "CollectedAt": "2026-12-09T18:45:33.595683+00:00",
-    "AffectedProduct": [],
-    "AffectedVersions": [],
-    "FixedVersion": [],
-    "CVE": [
-      "CVE-2026-98432",
-      "cve-2026-98432"
-    ],
-    "Severity": "CRITICAL",
-    "ExtractionStatus": "Version table not found"
-  },
-  {
-    "Vendor": "Fortinet",
-    "Title": "Node2Shell CVEs",
-    "URL": "https://fortiguard.fortinet.com/psirt/FG-IR-26-187",
-    "PublishedDate": "Mon, 26 Oct 2026 00:00:00 -0700",
-    "CollectedAt": "2026-12-09T18:45:33.595683+00:00",
-    "AffectedProduct": [],
-    "AffectedVersions": [],
-    "FixedVersion": [],
-    "CVE": [
-      "CVE-2026-105481",
-      "CVE-2026-105482",
-      "CVE-2026-105483",
-      "CVE-2026-106069",
-      "CVE-2026-106070",
-      "CVE-2026-106071",
-      "CVE-2026-106072",
-      "CVE-2026-106073",
-      "CVE-2026-106074",
-      "CVE-2026-111497"
-    ],
-    "Severity": "CRITICAL",
-    "ExtractionStatus": "Version table not found"
-  },
-  {
-    "Vendor": "Fortinet",
-    "Title": "Unauthenticated adjacent command execution via HA",
-    "URL": "https://fortiguard.fortinet.com/psirt/FG-IR-26-273",
-    "PublishedDate": "Tue, 10 Nov 2026 00:00:00 -0700",
-    "CollectedAt": "2026-12-09T18:45:33.595683+00:00",
-    "AffectedProduct": [
-      "FortiOS 8.0",
-      "FortiOS 7.6",
-      "FortiOS 7.4",
-      "FortiOS 7.2"
-    ],
-    "AffectedVersions": [
-      {
-        "Product": "FortiOS 8.0",
-        "Versions": "8.0.0"
-      },
-      {
-        "Product": "FortiOS 7.6",
-        "Versions": "7.6.0 through 7.6.7"
-      },
-      {
-        "Product": "FortiOS 7.4",
-        "Versions": "7.4.0 through 7.4.12"
-      },
-      {
-        "Product": "FortiOS 7.2",
-        "Versions": "7.2.0 through 7.2.13"
-      }
-    ],
-    "FixedVersion": [
-      {
-        "Product": "FortiOS 8.0",
-        "Solution": "Upgrade to 8.0.1 or above"
-      },
-      {
-        "Product": "FortiOS 7.6",
-        "Solution": "Upgrade to 7.6.8 or above"
-      },
-      {
-        "Product": "FortiOS 7.4",
-        "Solution": "Upgrade to 7.4.13 or above"
-      },
-      {
-        "Product": "FortiOS 7.2",
-        "Solution": "Upgrade to 7.2.14 or above"
-      }
-    ],
-    "CVE": [
-      "CVE-2026-126259"
-    ],
-    "Severity": "CRITICAL",
-    "ExtractionStatus": "Version table extracted",
-    "ContentUpdatedAt": "2026-11-27T14:51:17.942804+00:00",
-    "ContentHash": "9727dbf9bb76989b8c7126ebe69758488c87013962752a4cb897c4bec5926330"
-  },
-  {
-    "Vendor": "Fortinet",
-    "Title": "Numeric truncation error",
-    "URL": "https://fortiguard.fortinet.com/psirt/FG-IR-26-268",
-    "PublishedDate": "Tue, 10 Nov 2026 00:00:00 -0700",
-    "CollectedAt": "2026-12-09T18:45:33.595683+00:00",
-    "AffectedProduct": [
-      "FortiOS 8.0",
-      "FortiOS 7.6",
-      "FortiOS 7.4",
-      "FortiOS 7.2",
-      "FortiSASE 26.3",
-      "FortiSASE 26.2",
-      "FortiSASE 26.1",
-      "FortiSASE 25.4",
-      "FortiSASE 25.3",
-      "FortiSASE 25.2",
-      "FortiSASE 25.1.a",
-      "FortiSASE 25.1"
-    ],
-    "AffectedVersions": [
-      {
-        "Product": "FortiOS 8.0",
-        "Versions": "8.0.0 through 8.0.1"
-      },
-      {
-        "Product": "FortiOS 7.6",
-        "Versions": "7.6.0 through 7.6.7"
-      },
-      {
-        "Product": "FortiOS 7.4",
-        "Versions": "7.4.0 through 7.4.12"
-      },
-      {
-        "Product": "FortiOS 7.2",
-        "Versions": "7.2.0 through 7.2.13"
-      },
-      {
-        "Product": "FortiSASE 26.3",
-        "Versions": "26.3.1"
-      },
-      {
-        "Product": "FortiSASE 26.3",
-        "Versions": "26.3.1_a"
-      },
-      {
-        "Product": "FortiSASE 26.2",
-        "Versions": "26.2 all versions"
-      },
-      {
-        "Product": "FortiSASE 26.1",
-        "Versions": "26.1 all versions"
-      },
-      {
-        "Product": "FortiSASE 25.4",
-        "Versions": "25.4 all versions"
-      },
-      {
-        "Product": "FortiSASE 25.3",
-        "Versions": "25.3 all versions"
-      },
-      {
-        "Product": "FortiSASE 25.2",
-        "Versions": "25.2 all versions"
-      },
-      {
-        "Product": "FortiSASE 25.1.a",
-        "Versions": "25.1.a all versions"
-      },
-      {
-        "Product": "FortiSASE 25.1",
-        "Versions": "25.1 all versions"
-      }
-    ],
-    "FixedVersion": [
-      {
-        "Product": "FortiOS 8.0",
-        "Solution": "Upgrade to 8.0.2 or above"
-      },
-      {
-        "Product": "FortiOS 7.6",
-        "Solution": "Upgrade to 7.6.8 or above"
-      },
-      {
-        "Product": "FortiOS 7.4",
-        "Solution": "Upgrade to 7.4.13 or above"
-      },
-      {
-        "Product": "FortiOS 7.2",
-        "Solution": "Upgrade to 7.2.14 or above"
-      },
-      {
-        "Product": "FortiSASE 26.3",
-        "Solution": "Fortinet remediated this issue in 26.3.2 and hence customers do not need to perform any action."
-      },
-      {
-        "Product": "FortiSASE 26.3",
-        "Solution": "Fortinet remediated this issue in 26.3.2 and hence customers do not need to perform any action."
-      },
-      {
-        "Product": "FortiSASE 26.2",
-        "Solution": "Migrate to a fixed release"
-      },
-      {
-        "Product": "FortiSASE 26.1",
-        "Solution": "Migrate to a fixed release"
-      },
-      {
-        "Product": "FortiSASE 25.4",
-        "Solution": "Migrate to a fixed release"
-      },
-      {
-        "Product": "FortiSASE 25.3",
-        "Solution": "Migrate to a fixed release"
-      },
-      {
-        "Product": "FortiSASE 25.2",
-        "Solution": "Migrate to a fixed release"
-      },
-      {
-        "Product": "FortiSASE 25.1.a",
-        "Solution": "Migrate to a fixed release"
-      },
-      {
-        "Product": "FortiSASE 25.1",
-        "Solution": "Migrate to a fixed release"
-      }
-    ],
-    "CVE": [
-      "CVE-2026-126254"
-    ],
-    "Severity": "CRITICAL",
-    "ExtractionStatus": "Version table extracted",
-    "ContentUpdatedAt": "",
-    "ContentHash": "400014ba8e8ba010e0b13d30999ddff443eeff80b99c620cc0e0c1958543d131"
-  },
-  {
-    "Vendor": "Fortinet",
-    "Title": "SSLVPN Improper Certificate Validation",
-    "URL": "https://fortiguard.fortinet.com/psirt/FG-IR-26-193",
-    "PublishedDate": "Tue, 10 Nov 2026 00:00:00 -0700",
-    "CollectedAt": "2026-12-09T18:45:33.595683+00:00",
-    "AffectedProduct": [
-      "FortiOS 7.6",
-      "FortiOS 7.4",
-      "FortiOS 7.2"
-    ],
-    "AffectedVersions": [
-      {
-        "Product": "FortiOS 7.6",
-        "Versions": "7.6.0 through 7.6.4"
-      },
-      {
-        "Product": "FortiOS 7.4",
-        "Versions": "7.4.0 through 7.4.9"
-      },
-      {
-        "Product": "FortiOS 7.2",
-        "Versions": "7.2.0 through 7.2.13"
-      }
-    ],
-    "FixedVersion": [
-      {
-        "Product": "FortiOS 7.6",
-        "Solution": "Upgrade to 7.6.5 or above"
-      },
-      {
-        "Product": "FortiOS 7.4",
-        "Solution": "Upgrade to 7.4.10 or above"
-      },
-      {
-        "Product": "FortiOS 7.2",
-        "Solution": "Upgrade to 7.2.14 or above"
-      }
-    ],
-    "CVE": [
-      "CVE-2026-121528"
-    ],
-    "Severity": "HIGH",
-    "ExtractionStatus": "Version table extracted",
-    "ContentUpdatedAt": "2026-11-27T14:51:17.942804+00:00",
-    "ContentHash": "0d21de3425e2b82e9150e98d5fd3fa8ee209ca74395ecb3465588e69f5483929"
-  },
-  {
-    "Vendor": "Fortinet",
-    "Title": "Allocation of resources without limits or throttling in fastapi",
-    "URL": "https://fortiguard.fortinet.com/psirt/FG-IR-26-258",
-    "PublishedDate": "Tue, 10 Nov 2026 00:00:00 -0700",
-    "CollectedAt": "2026-12-09T18:45:33.595683+00:00",
-    "AffectedProduct": [
-      "FortiAuthenticator 8.0",
-      "FortiAuthenticator 6.6"
-    ],
-    "AffectedVersions": [
-      {
-        "Product": "FortiAuthenticator 8.0",
-        "Versions": "8.0.0 through 8.0.3"
-      },
-      {
-        "Product": "FortiAuthenticator 6.6",
-        "Versions": "6.6.0 through 6.6.10"
-      }
-    ],
-    "FixedVersion": [
-      {
-        "Product": "FortiAuthenticator 8.0",
-        "Solution": "Upgrade to 8.0.4 or above"
-      },
-      {
-        "Product": "FortiAuthenticator 6.6",
-        "Solution": "Upgrade to 6.6.11 or above"
-      }
-    ],
-    "CVE": [
-      "CVE-2026-126244"
-    ],
-    "Severity": "HIGH",
-    "ExtractionStatus": "Version table extracted",
-    "ContentUpdatedAt": "",
-    "ContentHash": "c51590640a448d1b23526f50b099a22cfc7c187295ef5938a8151fa44eb447da"
-  },
-  {
-    "Vendor": "Fortinet",
-    "Title": "Arbitrary file write and delete in JSON API",
-    "URL": "https://fortiguard.fortinet.com/psirt/FG-IR-26-190",
-    "PublishedDate": "Tue, 10 Nov 2026 00:00:00 -0700",
-    "CollectedAt": "2026-12-09T18:45:33.595683+00:00",
-    "AffectedProduct": [
-      "FortiAnalyzer 7.6",
-      "FortiAnalyzer 7.4",
-      "FortiAnalyzer 7.2",
-      "FortiManager 7.6",
-      "FortiManager 7.4",
-      "FortiManager 7.2",
-      "FortiManager Cloud 7.6",
-      "FortiManager Cloud 7.4",
-      "FortiManager Cloud 7.2"
-    ],
-    "AffectedVersions": [
-      {
-        "Product": "FortiAnalyzer 7.6",
-        "Versions": "7.6.0 through 7.6.4"
-      },
-      {
-        "Product": "FortiAnalyzer 7.4",
-        "Versions": "7.4.0 through 7.4.7"
-      },
-      {
-        "Product": "FortiAnalyzer 7.2",
-        "Versions": "7.2.0 through 7.2.11"
-      },
-      {
-        "Product": "FortiManager 7.6",
-        "Versions": "7.6.0 through 7.6.4"
-      },
-      {
-        "Product": "FortiManager 7.4",
-        "Versions": "7.4.0 through 7.4.7"
-      },
-      {
-        "Product": "FortiManager 7.2",
-        "Versions": "7.2.0 through 7.2.11"
-      },
-      {
-        "Product": "FortiManager Cloud 7.6",
-        "Versions": "7.6.0 through 7.6.4"
-      },
-      {
-        "Product": "FortiManager Cloud 7.4",
-        "Versions": "7.4.1 through 7.4.7"
-      },
-      {
-        "Product": "FortiManager Cloud 7.2",
-        "Versions": "7.2.1 through 7.2.10"
-      }
-    ],
-    "FixedVersion": [
-      {
-        "Product": "FortiAnalyzer 7.6",
-        "Solution": "Upgrade to 7.6.5 or above"
-      },
-      {
-        "Product": "FortiAnalyzer 7.4",
-        "Solution": "Upgrade to 7.4.8 or above"
-      },
-      {
-        "Product": "FortiAnalyzer 7.2",
-        "Solution": "Upgrade to 7.2.12 or above"
-      },
-      {
-        "Product": "FortiManager 7.6",
-        "Solution": "Upgrade to 7.6.5 or above"
-      },
-      {
-        "Product": "FortiManager 7.4",
-        "Solution": "Upgrade to 7.4.8 or above"
-      },
-      {
-        "Product": "FortiManager 7.2",
-        "Solution": "Upgrade to 7.2.12 or above"
-      },
-      {
-        "Product": "FortiManager Cloud 7.6",
-        "Solution": "Upgrade to 7.6.5 or above"
-      },
-      {
-        "Product": "FortiManager Cloud 7.4",
-        "Solution": "Upgrade to 7.4.8 or above"
-      },
-      {
-        "Product": "FortiManager Cloud 7.2",
-        "Solution": "Upgrade to 7.2.11 or above"
-      }
-    ],
-    "CVE": [
-      "CVE-2025-61625"
-    ],
-    "Severity": "HIGH",
-    "ExtractionStatus": "Version table extracted",
-    "ContentUpdatedAt": "",
-    "ContentHash": "248d5d3de14b0442c9ac0dd45a176526a9f6ad4dcd3ccd90a391822550f489f2"
-  },
-  {
-    "Vendor": "Fortinet",
-    "Title": "Authentication bypass",
-    "URL": "https://fortiguard.fortinet.com/psirt/FG-IR-26-271",
-    "PublishedDate": "Tue, 10 Nov 2026 00:00:00 -0700",
-    "CollectedAt": "2026-12-09T18:45:33.595683+00:00",
-    "AffectedProduct": [
-      "FortiAuthenticator 8.0",
-      "FortiAuthenticator 6.6"
-    ],
-    "AffectedVersions": [
-      {
-        "Product": "FortiAuthenticator 8.0",
-        "Versions": "8.0.0 through 8.0.3"
-      },
-      {
-        "Product": "FortiAuthenticator 6.6",
-        "Versions": "6.6.0 through 6.6.10"
-      }
-    ],
-    "FixedVersion": [
-      {
-        "Product": "FortiAuthenticator 8.0",
-        "Solution": "Upgrade to 8.0.4 or above"
-      },
-      {
-        "Product": "FortiAuthenticator 6.6",
-        "Solution": "Upgrade to 6.6.11 or above"
-      }
-    ],
-    "CVE": [
-      "CVE-2026-126257"
-    ],
-    "Severity": "CRITICAL",
-    "ExtractionStatus": "Version table extracted",
-    "ContentUpdatedAt": "",
-    "ContentHash": "6f2138bb18ac0ad165f9cdb974cd1a2b2d6d77a1c543bb72b91705c8a78f7db5"
-  },
-  {
-    "Vendor": "Fortinet",
-    "Title": "Authentication bypass by primary weakness",
-    "URL": "https://fortiguard.fortinet.com/psirt/FG-IR-26-267",
-    "PublishedDate": "Tue, 10 Nov 2026 00:00:00 -0700",
-    "CollectedAt": "2026-12-09T18:45:33.595683+00:00",
-    "AffectedProduct": [
-      "FortiOS 8.0",
-      "FortiOS 7.6",
-      "FortiOS 7.4",
-      "FortiOS 7.2",
-      "FortiOS 7.0",
-      "FortiSASE 26.3",
-      "FortiSASE 26.2",
-      "FortiSASE 26.1",
-      "FortiSASE 25.4",
-      "FortiSASE 25.3",
-      "FortiSASE 25.2",
-      "FortiSASE 25.1.a",
-      "FortiSASE 25.1"
-    ],
-    "AffectedVersions": [
-      {
-        "Product": "FortiOS 8.0",
-        "Versions": "8.0.0 through 8.0.1"
-      },
-      {
-        "Product": "FortiOS 7.6",
-        "Versions": "7.6.0 through 7.6.7"
-      },
-      {
-        "Product": "FortiOS 7.4",
-        "Versions": "7.4.0 through 7.4.12"
-      },
-      {
-        "Product": "FortiOS 7.2",
-        "Versions": "7.2.0 through 7.2.13"
-      },
-      {
-        "Product": "FortiOS 7.0",
-        "Versions": "7.0.1 through 7.0.19"
-      },
-      {
-        "Product": "FortiSASE 26.3",
-        "Versions": "26.3.1"
-      },
-      {
-        "Product": "FortiSASE 26.3",
-        "Versions": "26.3.1_a"
-      },
-      {
-        "Product": "FortiSASE 26.2",
-        "Versions": "26.2 all versions"
-      },
-      {
-        "Product": "FortiSASE 26.1",
-        "Versions": "26.1 all versions"
-      },
-      {
-        "Product": "FortiSASE 25.4",
-        "Versions": "25.4 all versions"
-      },
-      {
-        "Product": "FortiSASE 25.3",
-        "Versions": "25.3 all versions"
-      },
-      {
-        "Product": "FortiSASE 25.2",
-        "Versions": "25.2 all versions"
-      },
-      {
-        "Product": "FortiSASE 25.1.a",
-        "Versions": "25.1.a all versions"
-      },
-      {
-        "Product": "FortiSASE 25.1",
-        "Versions": "25.1 all versions"
-      }
-    ],
-    "FixedVersion": [
-      {
-        "Product": "FortiOS 8.0",
-        "Solution": "Upgrade to 8.0.2 or above"
-      },
-      {
-        "Product": "FortiOS 7.6",
-        "Solution": "Upgrade to 7.6.8 or above"
-      },
-      {
-        "Product": "FortiOS 7.4",
-        "Solution": "Upgrade to 7.4.13 or above"
-      },
-      {
-        "Product": "FortiOS 7.2",
-        "Solution": "Upgrade to 7.2.14 or above"
-      },
-      {
-        "Product": "FortiOS 7.0",
-        "Solution": "Migrate to a fixed release"
-      },
-      {
-        "Product": "FortiSASE 26.3",
-        "Solution": "Fortinet remediated this issue in 26.3.2 and hence customers do not need to perform any action."
-      },
-      {
-        "Product": "FortiSASE 26.3",
-        "Solution": "Fortinet remediated this issue in 26.3.2 and hence customers do not need to perform any action."
-      },
-      {
-        "Product": "FortiSASE 26.2",
-        "Solution": "Migrate to a fixed release"
-      },
-      {
-        "Product": "FortiSASE 26.1",
-        "Solution": "Migrate to a fixed release"
-      },
-      {
-        "Product": "FortiSASE 25.4",
-        "Solution": "Migrate to a fixed release"
-      },
-      {
-        "Product": "FortiSASE 25.3",
-        "Solution": "Migrate to a fixed release"
-      },
-      {
-        "Product": "FortiSASE 25.2",
-        "Solution": "Migrate to a fixed release"
-      },
-      {
-        "Product": "FortiSASE 25.1.a",
-        "Solution": "Migrate to a fixed release"
-      },
-      {
-        "Product": "FortiSASE 25.1",
-        "Solution": "Migrate to a fixed release"
-      }
-    ],
-    "CVE": [
-      "CVE-2026-126253"
-    ],
-    "Severity": "CRITICAL",
-    "ExtractionStatus": "Version table extracted",
-    "ContentUpdatedAt": "",
-    "ContentHash": "13d0642b6aed6e418a70c4bdd65a162a3a6efb1fa43e094804d9ce8f8d0d65de"
-  },
-  {
-    "Vendor": "Fortinet",
-    "Title": "Authentication bypass by spoofing",
-    "URL": "https://fortiguard.fortinet.com/psirt/FG-IR-26-229",
-    "PublishedDate": "Tue, 10 Nov 2026 00:00:00 -0700",
-    "CollectedAt": "2026-12-09T18:45:33.595683+00:00",
-    "AffectedProduct": [
-      "FortiAnalyzer 8.0",
-      "FortiAnalyzer 7.6",
-      "FortiAnalyzer 7.4",
-      "FortiAnalyzer 7.2",
-      "FortiAnalyzer Cloud 8.0",
-      "FortiAnalyzer Cloud 7.6",
-      "FortiAnalyzer Cloud 7.4",
-      "FortiAnalyzer Cloud 7.2",
-      "FortiAnalyzer-BigData 7.6",
-      "FortiAnalyzer-BigData 7.4",
-      "FortiAnalyzer-BigData 7.2",
-      "FortiManager 8.0",
-      "FortiManager 7.6",
-      "FortiManager 7.4",
-      "FortiManager 7.2",
-      "FortiManager Cloud 8.0",
-      "FortiManager Cloud 7.6",
-      "FortiManager Cloud 7.4",
-      "FortiManager Cloud 7.2",
-      "FortiSASE-Sovereign 26.2",
-      "FortiSASE-Sovereign 25.4",
-      "FortiSASE-Sovereign 25.3",
-      "FortiSASE-Sovereign 25"
-    ],
-    "AffectedVersions": [
-      {
-        "Product": "FortiAnalyzer 8.0",
-        "Versions": "8.0.0 through 8.0.1"
-      },
-      {
-        "Product": "FortiAnalyzer 7.6",
-        "Versions": "7.6.0 through 7.6.7"
-      },
-      {
-        "Product": "FortiAnalyzer 7.4",
-        "Versions": "7.4.0 through 7.4.11"
-      },
-      {
-        "Product": "FortiAnalyzer 7.2",
-        "Versions": "7.2.0 through 7.2.12"
-      },
-      {
-        "Product": "FortiAnalyzer Cloud 8.0",
-        "Versions": "8.0.1"
-      },
-      {
-        "Product": "FortiAnalyzer Cloud 7.6",
-        "Versions": "7.6.0 through 7.6.7"
-      },
-      {
-        "Product": "FortiAnalyzer Cloud 7.4",
-        "Versions": "7.4.1 through 7.4.11"
-      },
-      {
-        "Product": "FortiAnalyzer Cloud 7.2",
-        "Versions": "7.2.1 through 7.2.12"
-      },
-      {
-        "Product": "FortiAnalyzer-BigData 7.6",
-        "Versions": "7.6.0 through 7.6.2"
-      },
-      {
-        "Product": "FortiAnalyzer-BigData 7.4",
-        "Versions": "7.4.0 through 7.4.6"
-      },
-      {
-        "Product": "FortiAnalyzer-BigData 7.2",
-        "Versions": "7.2.0 through 7.2.12"
-      },
-      {
-        "Product": "FortiManager 8.0",
-        "Versions": "8.0.0 through 8.0.1"
-      },
-      {
-        "Product": "FortiManager 7.6",
-        "Versions": "7.6.0 through 7.6.7"
-      },
-      {
-        "Product": "FortiManager 7.4",
-        "Versions": "7.4.0 through 7.4.11"
-      },
-      {
-        "Product": "FortiManager 7.2",
-        "Versions": "7.2.0 through 7.2.12"
-      },
-      {
-        "Product": "FortiManager Cloud 8.0",
-        "Versions": "8.0.1"
-      },
-      {
-        "Product": "FortiManager Cloud 7.6",
-        "Versions": "7.6.0 through 7.6.7"
-      },
-      {
-        "Product": "FortiManager Cloud 7.4",
-        "Versions": "7.4.1 through 7.4.11"
-      },
-      {
-        "Product": "FortiManager Cloud 7.2",
-        "Versions": "7.2.1 through 7.2.12"
-      },
-      {
-        "Product": "FortiSASE-Sovereign 26.2",
-        "Versions": "26.2 all versions"
-      },
-      {
-        "Product": "FortiSASE-Sovereign 25.4",
-        "Versions": "25.4 all versions"
-      },
-      {
-        "Product": "FortiSASE-Sovereign 25.3",
-        "Versions": "25.3 all versions"
-      },
-      {
-        "Product": "FortiSASE-Sovereign 25",
-        "Versions": "25 all versions"
-      }
-    ],
-    "FixedVersion": [
-      {
-        "Product": "FortiAnalyzer 8.0",
-        "Solution": "Upgrade to 8.0.2 or above"
-      },
-      {
-        "Product": "FortiAnalyzer 7.6",
-        "Solution": "Upgrade to 7.6.8 or above"
-      },
-      {
-        "Product": "FortiAnalyzer 7.4",
-        "Solution": "Upgrade to 7.4.12 or above"
-      },
-      {
-        "Product": "FortiAnalyzer 7.2",
-        "Solution": "Upgrade to 7.2.13 or above"
-      },
-      {
-        "Product": "FortiAnalyzer Cloud 8.0",
-        "Solution": "Upgrade to 8.0.2 or above"
-      },
-      {
-        "Product": "FortiAnalyzer Cloud 7.6",
-        "Solution": "Upgrade to 7.6.8 or above"
-      },
-      {
-        "Product": "FortiAnalyzer Cloud 7.4",
-        "Solution": "Upgrade to 7.4.12 or above"
-      },
-      {
-        "Product": "FortiAnalyzer Cloud 7.2",
-        "Solution": "Upgrade to 7.2.13 or above"
-      },
-      {
-        "Product": "FortiAnalyzer-BigData 7.6",
-        "Solution": "Upgrade to upcoming 7.6.3 or above"
-      },
-      {
-        "Product": "FortiAnalyzer-BigData 7.4",
-        "Solution": "Upgrade to upcoming 7.4.7 or above"
-      },
-      {
-        "Product": "FortiAnalyzer-BigData 7.2",
-        "Solution": "Upgrade to upcoming 7.2.13 or above"
-      },
-      {
-        "Product": "FortiManager 8.0",
-        "Solution": "Upgrade to 8.0.2 or above"
-      },
-      {
-        "Product": "FortiManager 7.6",
-        "Solution": "Upgrade to 7.6.8 or above"
-      },
-      {
-        "Product": "FortiManager 7.4",
-        "Solution": "Upgrade to 7.4.12 or above"
-      },
-      {
-        "Product": "FortiManager 7.2",
-        "Solution": "Upgrade to 7.2.13 or above"
-      },
-      {
-        "Product": "FortiManager Cloud 8.0",
-        "Solution": "Upgrade to 8.0.2 or above"
-      },
-      {
-        "Product": "FortiManager Cloud 7.6",
-        "Solution": "Upgrade to 7.6.8 or above"
-      },
-      {
-        "Product": "FortiManager Cloud 7.4",
-        "Solution": "Upgrade to 7.4.12 or above"
-      },
-      {
-        "Product": "FortiManager Cloud 7.2",
-        "Solution": "Upgrade to 7.2.13 or above"
-      },
-      {
-        "Product": "FortiSASE-Sovereign 26.2",
-        "Solution": "Fortinet remediated this issue in 26.2 (not released) and hence customers do not need to perform any action."
-      },
-      {
-        "Product": "FortiSASE-Sovereign 25.4",
-        "Solution": "Migrate to a fixed release"
-      },
-      {
-        "Product": "FortiSASE-Sovereign 25.3",
-        "Solution": "Migrate to a fixed release"
-      },
-      {
-        "Product": "FortiSASE-Sovereign 25",
-        "Solution": "Migrate to a fixed release"
-      }
-    ],
-    "CVE": [
-      "CVE-2026-126184"
-    ],
-    "Severity": "HIGH",
-    "ExtractionStatus": "Version table extracted",
-    "ContentUpdatedAt": "2026-11-17T14:14:00.907507+00:00",
-    "ContentHash": "8e97ff0d60a72a71590752fab149c816477fa31a7231c354a3e7cd0be1f29ab8"
-  },
-  {
-    "Vendor": "Fortinet",
-    "Title": "Authorization bypass through user-controlled key",
-    "URL": "https://fortiguard.fortinet.com/psirt/FG-IR-26-235",
-    "PublishedDate": "Tue, 10 Nov 2026 00:00:00 -0700",
-    "CollectedAt": "2026-12-09T18:45:33.595683+00:00",
-    "AffectedProduct": [
-      "FortiManager 8.0",
-      "FortiManager 7.6",
-      "FortiManager 7.4"
-    ],
-    "AffectedVersions": [
-      {
-        "Product": "FortiManager 8.0",
-        "Versions": "8.0.0 through 8.0.1"
-      },
-      {
-        "Product": "FortiManager 7.6",
-        "Versions": "7.6.0 through 7.6.7"
-      },
-      {
-        "Product": "FortiManager 7.4",
-        "Versions": "7.4.0 through 7.4.11"
-      }
-    ],
-    "FixedVersion": [
-      {
-        "Product": "FortiManager 8.0",
-        "Solution": "Upgrade to 8.0.2 or above"
-      },
-      {
-        "Product": "FortiManager 7.6",
-        "Solution": "Upgrade to 7.6.8 or above"
-      },
-      {
-        "Product": "FortiManager 7.4",
-        "Solution": "Upgrade to 7.4.12 or above"
-      }
-    ],
-    "CVE": [
-      "CVE-2026-126218"
-    ],
-    "Severity": "HIGH",
-    "ExtractionStatus": "Version table extracted",
-    "ContentUpdatedAt": "",
-    "ContentHash": "5026b3fbf33e710112bfd9b3480627fbcd954f3d87d63998e7d268ab5cc57837"
-  },
-  {
-    "Vendor": "Fortinet",
-    "Title": "Authorization bypass through user-controlled key",
-    "URL": "https://fortiguard.fortinet.com/psirt/FG-IR-26-208",
-    "PublishedDate": "Tue, 10 Nov 2026 00:00:00 -0700",
-    "CollectedAt": "2026-12-09T18:45:33.595683+00:00",
-    "AffectedProduct": [
-      "FortiMail 8.0",
-      "FortiMail 7.6",
-      "FortiMail 7.4"
-    ],
-    "AffectedVersions": [
-      {
-        "Product": "FortiMail 8.0",
-        "Versions": "8.0.0 through 8.0.1"
-      },
-      {
-        "Product": "FortiMail 7.6",
-        "Versions": "7.6.0 through 7.6.6"
-      },
-      {
-        "Product": "FortiMail 7.4",
-        "Versions": "7.4.0 through 7.4.8"
-      }
-    ],
-    "FixedVersion": [
-      {
-        "Product": "FortiMail 8.0",
-        "Solution": "Upgrade to 8.0.2 or above"
-      },
-      {
-        "Product": "FortiMail 7.6",
-        "Solution": "Upgrade to 7.6.7 or above"
-      },
-      {
-        "Product": "FortiMail 7.4",
-        "Solution": "Upgrade to 7.4.9 or above"
-      }
-    ],
-    "CVE": [
-      "CVE-2026-126156"
-    ],
-    "Severity": "CRITICAL",
-    "ExtractionStatus": "Version table extracted",
-    "ContentUpdatedAt": "2026-11-27T14:51:17.942804+00:00",
-    "ContentHash": "36e96e36d1a28e2d4a86087cebb1e88d664d9cd535fd4e01917e994c0915dff0"
   }
 ]
