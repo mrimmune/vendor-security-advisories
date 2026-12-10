@@ -1,6 +1,26 @@
 [
   {
     "Vendor": "Cisco",
+    "AdvisoryKey": "cisco-sa-notice-j8koP0jH",
+    "Title": "Cisco Advance Notification for Publication of December 16, 2026, Security Advisories",
+    "URL": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-notice-j8koP0jH",
+    "Severity": "INFORMATIONAL",
+    "CVE": [
+      "NA"
+    ],
+    "CVSS": null,
+    "AffectedProduct": [
+      "NA"
+    ],
+    "AffectedVersions": [],
+    "FixedVersion": [],
+    "OriginalPublishedDate": "2026-12-10T19:15:00",
+    "LastUpdated": "2026-12-10T19:15:00",
+    "Summary": "<p>On December 16, 2026, the Cisco Product Security Incident Response Team (PSIRT) will publish advisories to disclose security vulnerability information along with fixed software releases for the following Cisco products:</p>\r\n<ul>\r\n<li>Secure Firewall Adaptive Security Appliance (ASA) Software</li>\r\n<li>Secure Firewall Threat Defense (FTD) Software</li>\r\n</ul>\r\n<p>To remediate vulnerabilities to be disclosed on December 16, 2026, Cisco strongly recommends that customers upgrade to the fixed software indicated in the advisories.</p>\r\n<p>For more information about changes in Cisco PSIRT vulnerability disclosure, see <a href=\"https://blogs.cisco.com/security/strengthening-the-foundation-a-predictable-customer-focused-response-to-ai-accelerated-vulnerability-discovery\">Strengthening the Foundation: A Predictable, Customer-Focused Response to AI-Accelerated Vulnerability Discovery</a>.</p>",
+    "CSAFURL": "https://sec.cloudapps.cisco.com/security/center/contentjson/CiscoSecurityAdvisory/cisco-sa-notice-j8koP0jH/csaf/cisco-sa-notice-j8koP0jH.json"
+  },
+  {
+    "Vendor": "Cisco",
     "AdvisoryKey": "cisco-sa-oct2026-node-js-Jj3SQ19u",
     "Title": "Vulnerabilities in Node.js and Brotli Affecting Cisco Products: October 2026",
     "URL": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-oct2026-node-js-Jj3SQ19u",
@@ -36,7 +56,7 @@
     "FixedVersion": [],
     "OriginalPublishedDate": "2026-10-27T21:30:00",
     "LastUpdated": "2026-12-09T18:24:24",
-    "Summary": "\r\n<p>On October 21, 2026, Node.js announced the availability of fixes for multiple vulnerabilities across the following supported release lines: 22.x, 24.x, and 26.x.&nbsp;</p>\r\n<p>These vulnerabilities impact critical operations such as the Brotli decoder, DNS resolution, and TLS certificate validation. The vulnerabilities pose risks for remote code execution and traffic interception. For more information, see <a href=\"https://nodejs.org/en/blog/vulnerability/october-2026-security-releases\" target=\"_blank\" rel=\"noopener\">Node.js Security Release</a>.&nbsp;</p>\r\n<p>The following vulnerabilities have a Security Impact Rating (SIR) of High and are addressed in this advisory:&nbsp;</p>\r\n<ul>\r\n<li>CVE-2026-111497 - Brotli decoder out-of-bounds write; potential remote code execution</li>\r\n<li>CVE-2026-105482 - DNS resolution truncation involving embedded NUL characters</li>\r\n<li>CVE-2026-105483 - TLS hostname validation bypass using fullwidth IP digits</li>\r\n<li>CVE-2026-106069 - TLS hostname validation bypass with noncanonical IP addresses</li>\r\n</ul>\r\n<p>For information about Splunk products and offerings, including AppDynamics, see <a href=\"https://advisory.splunk.com/advisories/SVD-2026-1015\">Vulnerabilities in Node.js (CVE-2026-111497, CVE-2026-105482, CVE-2026-105483, CVE-2026-106069) on Splunk Products - October 2026</a></p>\r\n<p>This investigation was expanded to cover Brotli outside of Node.js on October 30, 2026. The Brotli decoder flaw (CVE-2026-111497), which is in the Google Brotli C decoder, is often bundled with or linked to other software, so products beyond Node.js may be affected. For software that may be affected, see&nbsp;<a title=\"https://broccoli2shell.com/\" href=\"https://broccoli2shell.com/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" data-outlook-id=\"33538e9f-dac8-44dc-a9e3-abc25ad3b5de\">Broccoli2Shell</a>.</p>\r\n<p><strong>Important: </strong>If a product is not listed within this advisory, Cisco's review indicates that the product is not affected by these vulnerabilities.</p>\r\n\r\n<p>This advisory is available at the following link:<br><a href=\"https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-oct2026-node-js-Jj3SQ19u\">https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-oct2026-node-js-Jj3SQ19u</a></p>",
+    "Summary": "\r\n<p>On October 21, 2026, Node.js announced the availability of fixes for multiple vulnerabilities across the following supported release lines: 22.x, 24.x, and 26.x.</p>\r\n<p>These vulnerabilities impact critical operations such as the Brotli decoder, DNS resolution, and TLS certificate validation. The vulnerabilities pose risks for remote code execution and traffic interception. For more information, see <a href=\"https://nodejs.org/en/blog/vulnerability/october-2026-security-releases\" target=\"_blank\" rel=\"noopener\">Node.js Security Release</a>.&nbsp;</p>\r\n<p>The following vulnerabilities have a Security Impact Rating (SIR) of High and are addressed in this advisory:&nbsp;</p>\r\n<ul>\r\n<li>CVE-2026-111497 - Brotli decoder out-of-bounds write; potential remote code execution</li>\r\n<li>CVE-2026-105482 - DNS resolution truncation involving embedded NUL characters</li>\r\n<li>CVE-2026-105483 - TLS hostname validation bypass using fullwidth IP digits</li>\r\n<li>CVE-2026-106069 - TLS hostname validation bypass with noncanonical IP addresses</li>\r\n</ul>\r\n<p>For information about Splunk products and offerings, including AppDynamics, see <a href=\"https://advisory.splunk.com/advisories/SVD-2026-1015\">Vulnerabilities in Node.js (CVE-2026-111497, CVE-2026-105482, CVE-2026-105483, CVE-2026-106069) on Splunk Products - October 2026</a></p>\r\n<p>This investigation was expanded to cover Brotli outside of Node.js on October 30, 2026. The Brotli decoder flaw (CVE-2026-111497), which is in the Google Brotli C decoder, is often bundled with or linked to other software, so products beyond Node.js may be affected. For software that may be affected, see&nbsp;<a title=\"https://broccoli2shell.com/\" href=\"https://broccoli2shell.com/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" data-outlook-id=\"33538e9f-dac8-44dc-a9e3-abc25ad3b5de\">Broccoli2Shell</a>.</p>\r\n<p><strong>Important: </strong>If a product is not listed within this advisory, Cisco's review indicates that the product is not affected by these vulnerabilities.</p>\r\n\r\n<p>This advisory is available at the following link:<br><a href=\"https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-oct2026-node-js-Jj3SQ19u\">https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-oct2026-node-js-Jj3SQ19u</a></p>",
     "CSAFURL": "https://sec.cloudapps.cisco.com/security/center/contentjson/CiscoSecurityAdvisory/cisco-sa-oct2026-node-js-Jj3SQ19u/csaf/cisco-sa-oct2026-node-js-Jj3SQ19u.json"
   },
   {
@@ -23151,44 +23171,5 @@
     "LastUpdated": "2026-08-19T16:00:00",
     "Summary": "\r\n<p>A vulnerability in the web-based management interface of Cisco Industrial Ethernet (IE) 1000 Series Switches could allow an authenticated, remote attacker to conduct a stored cross-site scripting (XSS) attack against a user of the interface.</p>\r\n<p>This vulnerability is due to insufficient validation of user-supplied input by the web-based management interface of an affected system. An attacker could exploit this vulnerability by injecting malicious code into specific pages of the interface. A successful exploit could allow the attacker to execute arbitrary script code in the context of another user. To exploit this vulnerability, the attacker must have valid user credentials on the affected system.</p>\r\n\r\n<p>Cisco has released software updates that address this vulnerability. There are no workarounds that address this vulnerability.</p>\r\n<p>This advisory is available at the following link:<br><a href=\"https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-ie1k-NgXUFF52\">https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-ie1k-NgXUFF52</a></p>",
     "CSAFURL": "https://sec.cloudapps.cisco.com/security/center/contentjson/CiscoSecurityAdvisory/cisco-sa-ie1k-NgXUFF52/csaf/cisco-sa-ie1k-NgXUFF52.json"
-  },
-  {
-    "Vendor": "Cisco",
-    "AdvisoryKey": "cisco-sa-ucce-pcce-ssrf-TghHxD",
-    "Title": "Cisco Packaged Contact Center Enterprise and Cisco Unified Contact Center Enterprise Server-Side Request Forgery Vulnerability",
-    "URL": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-ucce-pcce-ssrf-TghHxD",
-    "Severity": "MEDIUM",
-    "CVE": [
-      "CVE-2026-20314"
-    ],
-    "CVSS": 5.0,
-    "AffectedProduct": [
-      "Cisco Packaged Contact Center Enterprise",
-      "Cisco Unified Contact Center Enterprise"
-    ],
-    "AffectedVersions": [
-      "Cisco Packaged Contact Center Enterprise 10.5(1)",
-      "Cisco Packaged Contact Center Enterprise 10.5(1)_ES7",
-      "Cisco Packaged Contact Center Enterprise 10.5(2)",
-      "Cisco Packaged Contact Center Enterprise 10.5(2)_ES8",
-      "Cisco Packaged Contact Center Enterprise 11.0(1)",
-      "Cisco Packaged Contact Center Enterprise 11.0(2)",
-      "Cisco Packaged Contact Center Enterprise 11.5(1)",
-      "Cisco Packaged Contact Center Enterprise 11.6(1)",
-      "Cisco Packaged Contact Center Enterprise 11.6(2)",
-      "Cisco Packaged Contact Center Enterprise 12.0(1)",
-      "Cisco Packaged Contact Center Enterprise 12.5(1)",
-      "Cisco Packaged Contact Center Enterprise 12.5(2)",
-      "Cisco Packaged Contact Center Enterprise 12.6(1)",
-      "Cisco Packaged Contact Center Enterprise 12.6(2)",
-      "Cisco Packaged Contact Center Enterprise 15.0(1)"
-    ],
-    "FixedVersion": [
-      "15.0 -> 15.0(1)ES202607"
-    ],
-    "OriginalPublishedDate": "2026-08-19T16:00:00",
-    "LastUpdated": "2026-08-19T16:00:00",
-    "Summary": "\r\n<p>A vulnerability in Cisco Packaged Contact Center Enterprise (Packaged CCE) and Cisco Unified Contact Center Enterprise (Unified CCE) could allow an authenticated, remote attacker to conduct server-side request forgery (SSRF) attacks through an affected device.</p>\r\n<p>This vulnerability is due to improper input validation for specific HTTP requests. An attacker could exploit this vulnerability by sending a crafted HTTP request to an affected device. A successful exploit could allow the attacker to send arbitrary network requests that are sourced from the affected device. To exploit this vulnerability, the attacker must have valid user credentials on the affected device.&nbsp;</p>\r\n\r\n<p>Cisco has released software updates that address this vulnerability. There are no workarounds that address this vulnerability.</p>\r\n<p>This advisory is available at the following link:<br><a href=\"https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-ucce-pcce-ssrf-TghHxD\">https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-ucce-pcce-ssrf-TghHxD</a></p>",
-    "CSAFURL": "https://sec.cloudapps.cisco.com/security/center/contentjson/CiscoSecurityAdvisory/cisco-sa-ucce-pcce-ssrf-TghHxD/csaf/cisco-sa-ucce-pcce-ssrf-TghHxD.json"
   }
 ]
