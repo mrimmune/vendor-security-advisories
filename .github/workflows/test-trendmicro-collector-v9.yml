@@ -1,0 +1,48 @@
+name: Test Trend Micro Collector V9
+on:
+  push:
+    branches: [test-trendmicro-v1]
+    paths:
+      - trendmicro_collector_v9.py
+      - trendmicro_v9_fixture.zip
+      - .github/workflows/test-trendmicro-collector-v9.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  regression:
+    if: github.ref == 'refs/heads/test-trendmicro-v1'
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - name: Check inputs
+        run: |
+          git log -1 --oneline
+          test -f trendmicro_collector_v9.py
+          test -f trendmicro_v9_fixture.zip
+      - run: python -m pip install requests beautifulsoup4
+      - run: python -m py_compile trendmicro_collector_v9.py
+      - name: Regression and live holdout collection
+        run: python trendmicro_collector_v9.py --fixture trendmicro_v9_fixture.zip --live
+      - name: Check test gates
+        run: |
+          python - <<'PY'
+          import json
+          d=json.load(open('trendmicro_v9_results/trendmicro_v9_debug.json'))
+          assert d['RegressionCount']==d['HoldoutFetched']==20
+          assert not d['Errors']
+          assert all(r['ProductionEligible'] is False for r in d['Regression']+d['Holdout'])
+          assert d['ProductionCount']==0
+          assert not any(r['MissingBaselineCVE'] for r in d['Comparisons'])
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: trendmicro-collector-v9-results
+          path: trendmicro_v9_results/
+          retention-days: 7
+          if-no-files-found: warn
