@@ -1,0 +1,55 @@
+
+name: Test Trend Micro Collector V10
+
+on:
+  push:
+    branches: [test-trendmicro-v1]
+    paths:
+      - trendmicro_collector_v10.py
+      - trendmicro_v10_fixture.zip
+      - .github/workflows/test-trendmicro-collector-v10.yml
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  regression:
+    if: github.ref == 'refs/heads/test-trendmicro-v1'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+
+    steps:
+      - uses: actions/checkout@v5
+
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+
+      - run: python -m pip install beautifulsoup4 requests
+
+      - run: python -m py_compile trendmicro_collector_v10.py
+
+      - run: python trendmicro_collector_v10.py --fixture trendmicro_v10_fixture.zip
+
+      - name: Check test gates
+        run: |
+          python - <<'PY'
+          import json, xml.etree.ElementTree as ET
+          from pathlib import Path
+          p=Path('trendmicro_v10_results')
+          d=json.loads((p/'trendmicro_v10_debug.json').read_text())
+          assert d['Succeeded']==40 and d['ProductionCount']==0
+          assert all(r['ProductionEligible'] is False for r in d['Advisories'])
+          assert d['PartialReferenceMetrics']=={'TP':18,'FP':0,'FN':0}
+          assert len(ET.parse(p/'trendmicro_review_test.xml').findall('./channel/item'))==40
+          assert not ET.parse(p/'trendmicro_validated_test.xml').findall('./channel/item')
+          PY
+
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: trendmicro-collector-v10-results
+          path: trendmicro_v10_results/
+          if-no-files-found: warn
+          retention-days: 7
