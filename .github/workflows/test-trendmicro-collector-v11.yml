@@ -1,0 +1,46 @@
+name: Test Trend Micro Collector V11
+on:
+  push:
+    branches: [test-trendmicro-v1]
+    paths:
+      - trendmicro_collector_v11.py
+      - trendmicro_v10_fixture.zip
+      - .github/workflows/test-trendmicro-collector-v11.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  regression:
+    if: github.ref == 'refs/heads/test-trendmicro-v1'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - run: python -m pip install beautifulsoup4 requests
+      - run: python -m py_compile trendmicro_collector_v11.py
+      - run: python trendmicro_collector_v11.py --fixture trendmicro_v10_fixture.zip
+      - name: Check test-only gates
+        run: |
+          python - <<'PY'
+          import json, xml.etree.ElementTree as ET
+          from pathlib import Path
+          p=Path('trendmicro_v11_results')
+          d=json.loads((p/'trendmicro_v11_debug.json').read_text())
+          q=json.loads((p/'quality_gate.json').read_text())
+          f=json.loads((p/'field_regression.json').read_text())
+          assert d['Succeeded']==40 and q['CorrectedCVSS']==22
+          assert len(f['Checks'])==40 and all(all(x['Checks'].values()) for x in f['Checks'])
+          assert all(r['ProductionEligible'] is False for r in d['Advisories'])
+          assert q['ProductionCount']==0 and q['FullGroundTruth'] is False
+          assert len(ET.parse(p/'trendmicro_review_test.xml').findall('./channel/item'))==40
+          assert not ET.parse(p/'trendmicro_validated_test.xml').findall('./channel/item')
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: trendmicro-collector-v11-results
+          path: trendmicro_v11_results/
+          retention-days: 7
