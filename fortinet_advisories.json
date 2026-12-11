@@ -4,7 +4,7 @@
     "Title": "Concurrent execution using shared resource with improper synchronization in httpd",
     "URL": "https://fortiguard.fortinet.com/psirt/FG-IR-26-292",
     "PublishedDate": "Wed, 09 Dec 2026 00:00:00 -0700",
-    "CollectedAt": "2026-12-10T20:42:46.447146+00:00",
+    "CollectedAt": "2026-12-11T21:50:01.765681+00:00",
     "AffectedProduct": [
       "FortiAnalyzer 8.0",
       "FortiAnalyzer 7.6",
@@ -96,7 +96,7 @@
     "Title": "Incorrect comparison in clusterd",
     "URL": "https://fortiguard.fortinet.com/psirt/FG-IR-26-293",
     "PublishedDate": "Wed, 09 Dec 2026 00:00:00 -0700",
-    "CollectedAt": "2026-12-10T20:42:46.447146+00:00",
+    "CollectedAt": "2026-12-11T21:50:01.765681+00:00",
     "AffectedProduct": [
       "FortiAnalyzer 8.0",
       "FortiAnalyzer 7.6",
@@ -134,11 +134,11 @@
       },
       {
         "Product": "FortiAnalyzer Cloud 8.0",
-        "Versions": "8.0.0 through 8.0.2"
+        "Versions": "8.0.0 through 8.0.3"
       },
       {
         "Product": "FortiAnalyzer Cloud 7.6",
-        "Versions": "7.6.4 through 7.6.8"
+        "Versions": "7.6.4 through 7.6.9"
       },
       {
         "Product": "FortiAnalyzer Cloud 7.4",
@@ -166,11 +166,11 @@
       },
       {
         "Product": "FortiManager Cloud 8.0",
-        "Versions": "8.0.0 through 8.0.2"
+        "Versions": "8.0.0 through 8.0.3"
       },
       {
         "Product": "FortiManager Cloud 7.6",
-        "Versions": "7.6.4 through 7.6.8"
+        "Versions": "7.6.4 through 7.6.9"
       },
       {
         "Product": "FortiManager Cloud 7.4",
@@ -200,11 +200,11 @@
       },
       {
         "Product": "FortiAnalyzer Cloud 8.0",
-        "Solution": "Upgrade to 8.0.3 or above"
+        "Solution": "Upgrade to upcoming 8.0.4 or above"
       },
       {
         "Product": "FortiAnalyzer Cloud 7.6",
-        "Solution": "Upgrade to 7.6.9 or above"
+        "Solution": "Upgrade to upcoming 7.6.10 or above"
       },
       {
         "Product": "FortiAnalyzer Cloud 7.4",
@@ -232,11 +232,11 @@
       },
       {
         "Product": "FortiManager Cloud 8.0",
-        "Solution": "Upgrade to 8.0.3 or above"
+        "Solution": "Upgrade to upcoming 8.0.4 or above"
       },
       {
         "Product": "FortiManager Cloud 7.6",
-        "Solution": "Upgrade to 7.6.9 or above"
+        "Solution": "Upgrade to upcoming 7.6.10 or above"
       },
       {
         "Product": "FortiManager Cloud 7.4",
@@ -252,15 +252,15 @@
     ],
     "Severity": "HIGH",
     "ExtractionStatus": "Version table extracted",
-    "ContentUpdatedAt": "",
-    "ContentHash": "cbbfefab48515017d004a14736c45a9dd4a38c9b283f4c2e0c6ae0ae9a4362f6"
+    "ContentUpdatedAt": "2026-12-11T21:50:01.765681+00:00",
+    "ContentHash": "d6af59067d80a1b9ccbed12c9b1d0c38a1acfebb7e29214ca30821121cfad9f0"
   },
   {
     "Vendor": "Fortinet",
     "Title": "Missing release of memory after effective lifetime in iked",
     "URL": "https://fortiguard.fortinet.com/psirt/FG-IR-26-291",
     "PublishedDate": "Wed, 09 Dec 2026 00:00:00 -0700",
-    "CollectedAt": "2026-12-10T20:42:46.447146+00:00",
+    "CollectedAt": "2026-12-11T21:50:01.765681+00:00",
     "AffectedProduct": [
       "FortiOS 8.0"
     ],
@@ -289,7 +289,7 @@
     "Title": "Out-of-bound write",
     "URL": "https://fortiguard.fortinet.com/psirt/FG-IR-26-281",
     "PublishedDate": "Thu, 10 Dec 2026 00:00:00 -0700",
-    "CollectedAt": "2026-12-10T20:42:46.447146+00:00",
+    "CollectedAt": "2026-12-11T21:50:01.765681+00:00",
     "AffectedProduct": [
       "FortiMail 8.0",
       "FortiMail 7.6",
@@ -426,7 +426,7 @@
     "Title": "Authentication bypass in administrative interface",
     "URL": "https://fortiguard.fortinet.com/psirt/FG-IR-26-290",
     "PublishedDate": "Wed, 09 Dec 2026 00:00:00 -0700",
-    "CollectedAt": "2026-12-10T20:42:46.447146+00:00",
+    "CollectedAt": "2026-12-11T21:50:01.765681+00:00",
     "AffectedProduct": [
       "FortiAnalyzer 8.0",
       "FortiAnalyzer 7.6",
@@ -518,7 +518,7 @@
     "Title": "Denial of service in the SSLVPN",
     "URL": "https://fortiguard.fortinet.com/psirt/FG-IR-26-288",
     "PublishedDate": "Wed, 09 Dec 2026 00:00:00 -0700",
-    "CollectedAt": "2026-12-10T20:42:46.447146+00:00",
+    "CollectedAt": "2026-12-11T21:50:01.765681+00:00",
     "AffectedProduct": [
       "FortiOS 8.0",
       "FortiOS 7.6",
@@ -574,7 +574,7 @@
     "Title": "HTTP/2 Bomb CVE-2026-49975",
     "URL": "https://fortiguard.fortinet.com/psirt/FG-IR-26-163",
     "PublishedDate": "Wed, 12 Aug 2026 00:00:00 -0700",
-    "CollectedAt": "2026-12-10T20:42:46.447146+00:00",
+    "CollectedAt": "2026-12-11T21:50:01.765681+00:00",
     "AffectedProduct": [
       "FortiAnalyzer 8.0",
       "FortiAnalyzer 7.6",
@@ -666,7 +666,7 @@
     "Title": "Improper authentication in OFTP",
     "URL": "https://fortiguard.fortinet.com/psirt/FG-IR-26-294",
     "PublishedDate": "Wed, 09 Dec 2026 00:00:00 -0700",
-    "CollectedAt": "2026-12-10T20:42:46.447146+00:00",
+    "CollectedAt": "2026-12-11T21:50:01.765681+00:00",
     "AffectedProduct": [
       "FortiAnalyzer 8.0",
       "FortiAnalyzer 7.6",
@@ -758,7 +758,7 @@
     "Title": "Improper input validation in Windows Agent Templates",
     "URL": "https://fortiguard.fortinet.com/psirt/FG-IR-26-286",
     "PublishedDate": "Wed, 09 Dec 2026 00:00:00 -0700",
-    "CollectedAt": "2026-12-10T20:42:46.447146+00:00",
+    "CollectedAt": "2026-12-11T21:50:01.765681+00:00",
     "AffectedProduct": [
       "FortiSIEM 7.6",
       "FortiSIEM 7.5"
@@ -796,7 +796,7 @@
     "Title": "Improper limitation of a pathname to a restricted directory in clusterd",
     "URL": "https://fortiguard.fortinet.com/psirt/FG-IR-26-295",
     "PublishedDate": "Wed, 09 Dec 2026 00:00:00 -0700",
-    "CollectedAt": "2026-12-10T20:42:46.447146+00:00",
+    "CollectedAt": "2026-12-11T21:50:01.765681+00:00",
     "AffectedProduct": [
       "FortiAnalyzer 8.0",
       "FortiAnalyzer 7.6",
@@ -960,7 +960,7 @@
     "Title": "Multiple Improper Access Control vulnerabilities inside API endpoints",
     "URL": "https://fortiguard.fortinet.com/psirt/FG-IR-26-283",
     "PublishedDate": "Wed, 09 Dec 2026 00:00:00 -0700",
-    "CollectedAt": "2026-12-10T20:42:46.447146+00:00",
+    "CollectedAt": "2026-12-11T21:50:01.765681+00:00",
     "AffectedProduct": [
       "FortiSIEM 7.5"
     ],
@@ -990,7 +990,7 @@
     "Title": "OS command injection in SNMP Trap",
     "URL": "https://fortiguard.fortinet.com/psirt/FG-IR-26-284",
     "PublishedDate": "Wed, 09 Dec 2026 00:00:00 -0700",
-    "CollectedAt": "2026-12-10T20:42:46.447146+00:00",
+    "CollectedAt": "2026-12-11T21:50:01.765681+00:00",
     "AffectedProduct": [
       "FortiSIEM 7.5"
     ],
@@ -1019,7 +1019,7 @@
     "Title": "Out of Bound Write in capwap",
     "URL": "https://fortiguard.fortinet.com/psirt/FG-IR-26-289",
     "PublishedDate": "Wed, 09 Dec 2026 00:00:00 -0700",
-    "CollectedAt": "2026-12-10T20:42:46.447146+00:00",
+    "CollectedAt": "2026-12-11T21:50:01.765681+00:00",
     "AffectedProduct": [
       "FortiOS 8.0",
       "FortiOS 7.6",
@@ -1075,7 +1075,7 @@
     "Title": "Path confusion vulnerability in GUI",
     "URL": "https://fortiguard.fortinet.com/psirt/FG-IR-26-280",
     "PublishedDate": "Wed, 09 Dec 2026 00:00:00 -0700",
-    "CollectedAt": "2026-12-10T20:42:46.447146+00:00",
+    "CollectedAt": "2026-12-11T21:50:01.765681+00:00",
     "AffectedProduct": [
       "FortiWeb 8.0",
       "FortiWeb 7.6",
@@ -1131,7 +1131,7 @@
     "Title": "Session Hijacking via Global Scope Override in SSLVPN Portal JavaScript",
     "URL": "https://fortiguard.fortinet.com/psirt/FG-IR-26-287",
     "PublishedDate": "Wed, 09 Dec 2026 00:00:00 -0700",
-    "CollectedAt": "2026-12-10T20:42:46.447146+00:00",
+    "CollectedAt": "2026-12-11T21:50:01.765681+00:00",
     "AffectedProduct": [
       "FortiOS 8.0",
       "FortiOS 7.6",
@@ -1187,7 +1187,7 @@
     "Title": "Stored XSS in administrative interface",
     "URL": "https://fortiguard.fortinet.com/psirt/FG-IR-26-285",
     "PublishedDate": "Wed, 09 Dec 2026 00:00:00 -0700",
-    "CollectedAt": "2026-12-10T20:42:46.447146+00:00",
+    "CollectedAt": "2026-12-11T21:50:01.765681+00:00",
     "AffectedProduct": [
       "FortiSIEM 7.5"
     ],
@@ -1216,7 +1216,7 @@
     "Title": "Unauthenticated resource exhaustion in GUI",
     "URL": "https://fortiguard.fortinet.com/psirt/FG-IR-26-282",
     "PublishedDate": "Wed, 09 Dec 2026 00:00:00 -0700",
-    "CollectedAt": "2026-12-10T20:42:46.447146+00:00",
+    "CollectedAt": "2026-12-11T21:50:01.765681+00:00",
     "AffectedProduct": [
       "FortiMail 8.0",
       "FortiMail 7.6",
@@ -1353,7 +1353,7 @@
     "Title": "Weak password recovery mechanism for forgotten password",
     "URL": "https://fortiguard.fortinet.com/psirt/FG-IR-26-296",
     "PublishedDate": "Wed, 09 Dec 2026 00:00:00 -0700",
-    "CollectedAt": "2026-12-10T20:42:46.447146+00:00",
+    "CollectedAt": "2026-12-11T21:50:01.765681+00:00",
     "AffectedProduct": [
       "FortiAuthenticator 8.0",
       "FortiAuthenticator 6.6"
@@ -1391,7 +1391,7 @@
     "Title": "Java4Shell Vulnerability - CVE-2026-114938",
     "URL": "https://fortiguard.fortinet.com/psirt/FG-IR-26-278",
     "PublishedDate": "Wed, 18 Nov 2026 00:00:00 -0700",
-    "CollectedAt": "2026-12-10T20:42:46.447146+00:00",
+    "CollectedAt": "2026-12-11T21:50:01.765681+00:00",
     "AffectedProduct": [],
     "AffectedVersions": [],
     "FixedVersion": [],
@@ -1407,7 +1407,7 @@
     "Title": "Double free in signal handler",
     "URL": "https://fortiguard.fortinet.com/psirt/FG-IR-26-182",
     "PublishedDate": "Tue, 13 Oct 2026 00:00:00 -0700",
-    "CollectedAt": "2026-12-10T20:42:46.447146+00:00",
+    "CollectedAt": "2026-12-11T21:50:01.765681+00:00",
     "AffectedProduct": [
       "FortiOS 7.6",
       "FortiOS 7.4",
