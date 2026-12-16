@@ -4896,6 +4896,23 @@
       "Cisco Unified Computing System Central Software"
     ],
     "AffectedVersions": [
+      "Cisco Unified Computing System Central Software 1.0(1a)",
+      "Cisco Unified Computing System Central Software 1.1(1a)",
+      "Cisco Unified Computing System Central Software 1.1(1b)",
+      "Cisco Unified Computing System Central Software 1.1(2a)",
+      "Cisco Unified Computing System Central Software 1.2(1a)",
+      "Cisco Unified Computing System Central Software 1.2(1d)",
+      "Cisco Unified Computing System Central Software 1.2(1e)",
+      "Cisco Unified Computing System Central Software 1.2(1f)",
+      "Cisco Unified Computing System Central Software 1.3(1a)",
+      "Cisco Unified Computing System Central Software 1.3(1b)",
+      "Cisco Unified Computing System Central Software 1.3(1c)",
+      "Cisco Unified Computing System Central Software 1.4(1a)",
+      "Cisco Unified Computing System Central Software 1.4(1b)",
+      "Cisco Unified Computing System Central Software 1.4(1c)",
+      "Cisco Unified Computing System Central Software 1.5(1a)",
+      "Cisco Unified Computing System Central Software 1.5(1b)",
+      "Cisco Unified Computing System Central Software 1.5(1c)",
       "Cisco Unified Computing System Central Software 2.0(1a)",
       "Cisco Unified Computing System Central Software 2.0(1b)",
       "Cisco Unified Computing System Central Software 2.0(1c)",
@@ -4922,8 +4939,7 @@
       "Cisco Unified Computing System Central Software 2.1(1a)",
       "Cisco Unified Computing System Central Software 2.1(1b)",
       "Cisco Unified Computing System Central Software 2.1(1c)",
-      "Cisco Unified Computing System Central Software 2.1(2a)",
-      "Cisco Unified Computing System Central Software 2.1(2b)"
+      "Cisco Unified Computing System Central Software 2.1(2a)"
     ],
     "FixedVersion": [
       "2.1 -> 2.1(2c)"
