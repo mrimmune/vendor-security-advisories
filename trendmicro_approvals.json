@@ -1,0 +1,90 @@
+[
+  {
+    "AdvisoryKey": "KA-0017793",
+    "Product": "Deep Discovery Inspector",
+    "CVE": "CVE-2024-46902",
+    "SourceURL": "https://success.trendmicro.com/en-US/solution/KA-0017793",
+    "LastUpdated": "2026-02-27",
+    "MappingSHA256": "bcaf5ffb662c24448116137aba66e1dcd298f761d7753266b76157dec009f441",
+    "VerifiedMapping": {
+      "Product": "Deep Discovery Inspector (EN)",
+      "CVE": "CVE-2024-46902",
+      "Status": "AFFECTED",
+      "CVSS": 4.9,
+      "ProductAffectedVersions": [
+        "5.8–6.5 (upgrade required)",
+        "6.6 builds below 1097",
+        "6.7 builds below 1107"
+      ],
+      "ProductFixedVersions": [
+        "6.6 CP 1097",
+        "6.7 CP 1107"
+      ],
+      "RemediationSummary": "DDI 5.8–6.5: upgrade first to 6.6 or 6.7, then apply the patch for that branch.",
+      "RemediationByBranch": [
+        {
+          "Branch": "6.6",
+          "IntroducedFix": "6.6 CP 1097"
+        },
+        {
+          "Branch": "6.7",
+          "IntroducedFix": "6.7 CP 1107"
+        }
+      ],
+      "UpgradePrerequisite": {
+        "From": "5.8–6.5",
+        "TargetBranches": [
+          "6.6",
+          "6.7"
+        ],
+        "SourceURL": "https://success.trendmicro.com/en-US/solution/KA-0017793"
+      },
+      "SourceURL": "https://success.trendmicro.com/en-US/solution/KA-0017793",
+      "ProductionEligible": true
+    }
+  },
+  {
+    "AdvisoryKey": "KA-0017793",
+    "Product": "Deep Discovery Inspector",
+    "CVE": "CVE-2024-46903",
+    "SourceURL": "https://success.trendmicro.com/en-US/solution/KA-0017793",
+    "LastUpdated": "2026-02-27",
+    "MappingSHA256": "d8b0c669f5574d454d78b727cd862545eeee75ce0d6a333950759e04ede712ed",
+    "VerifiedMapping": {
+      "Product": "Deep Discovery Inspector (EN)",
+      "CVE": "CVE-2024-46903",
+      "Status": "AFFECTED",
+      "CVSS": 6.5,
+      "ProductAffectedVersions": [
+        "5.8–6.5 (upgrade required)",
+        "6.6 builds below 1097",
+        "6.7 builds below 1107"
+      ],
+      "ProductFixedVersions": [
+        "6.6 CP 1097",
+        "6.7 CP 1107"
+      ],
+      "RemediationSummary": "DDI 5.8–6.5: upgrade first to 6.6 or 6.7, then apply the patch for that branch.",
+      "RemediationByBranch": [
+        {
+          "Branch": "6.6",
+          "IntroducedFix": "6.6 CP 1097"
+        },
+        {
+          "Branch": "6.7",
+          "IntroducedFix": "6.7 CP 1107"
+        }
+      ],
+      "UpgradePrerequisite": {
+        "From": "5.8–6.5",
+        "TargetBranches": [
+          "6.6",
+          "6.7"
+        ],
+        "SourceURL": "https://success.trendmicro.com/en-US/solution/KA-0017793"
+      },
+      "SourceURL": "https://success.trendmicro.com/en-US/solution/KA-0017793",
+      "ProductionEligible": true
+    }
+  }
+]
