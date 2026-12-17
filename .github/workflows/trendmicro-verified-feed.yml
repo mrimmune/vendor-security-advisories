@@ -1,0 +1,24 @@
+name: Build verified Trend Micro RSS
+on:
+  workflow_dispatch:
+  push:
+    branches: [test-trendmicro-v1]
+    paths:
+      - trendmicro_review_test.xml
+      - trendmicro_approvals.json
+      - build_trendmicro_verified_feed.py
+      - .github/workflows/trendmicro-verified-feed.yml
+permissions:
+  contents: read
+jobs:
+  build:
+    if: github.ref == 'refs/heads/test-trendmicro-v1'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 build_trendmicro_verified_feed.py trendmicro_review_test.xml trendmicro_approvals.json trendmicro_verified.xml
+      - uses: actions/upload-artifact@v4
+        with:
+          name: trendmicro-verified-rss
+          path: trendmicro_verified.xml
+          if-no-files-found: error
