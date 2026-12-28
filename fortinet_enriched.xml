@@ -5,7 +5,7 @@
     <link>https://fortiguard.fortinet.com/psirt</link>
     <description>Fortinet PSIRT advisories enriched with affected and fixed versions</description>
     <language>en</language>
-    <lastBuildDate>Sun, 27 Dec 2026 11:40:10 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 13:59:55 +0000</lastBuildDate>
     <item>
       <title>Path confusion vulnerability in GUI</title>
       <link>https://fortiguard.fortinet.com/psirt/FG-IR-26-280</link>
@@ -103,6 +103,13 @@
       <guid isPermaLink="true">https://fortiguard.fortinet.com/psirt/FG-IR-26-289</guid>
       <pubDate>Wed, 09 Dec 2026 07:00:00 +0000</pubDate>
       <description>{"Severity":"MEDIUM","CVE":["CVE-2026-144390"],"AffectedProduct":["FortiOS 8.0","FortiOS 7.6","FortiOS 7.4","FortiOS 7.2"],"AffectedVersions":[{"Product":"FortiOS 8.0","Versions":"8.0.0"},{"Product":"FortiOS 7.6","Versions":"7.6.0 through 7.6.8"},{"Product":"FortiOS 7.4","Versions":"7.4 all versions"},{"Product":"FortiOS 7.2","Versions":"7.2 all versions"}],"FixedVersion":[{"Product":"FortiOS 8.0","Solution":"Upgrade to 8.0.1 or above"},{"Product":"FortiOS 7.6","Solution":"Upgrade to 7.6.9 or above"},{"Product":"FortiOS 7.4","Solution":"Migrate to a fixed release"},{"Product":"FortiOS 7.2","Solution":"Migrate to a fixed release"}],"AffectedVersionsText":"FortiOS 8.0: 8.0.0\nFortiOS 7.6: 7.6.0 through 7.6.8\nFortiOS 7.4: 7.4 all versions\nFortiOS 7.2: 7.2 all versions","FixedVersionText":"FortiOS 8.0: Upgrade to 8.0.1 or above\nFortiOS 7.6: Upgrade to 7.6.9 or above\nFortiOS 7.4: Migrate to a fixed release\nFortiOS 7.2: Migrate to a fixed release","ExtractionStatus":"Version table extracted","OriginalPublishedDate":"Wed, 09 Dec 2026 00:00:00 -0700"}</description>
+    </item>
+    <item>
+      <title>PHP2Shell core RCE vulnerability patches (CVE-2026-109618 and CVE-2026-109619)</title>
+      <link>https://fortiguard.fortinet.com/psirt/FG-IR-26-186</link>
+      <guid isPermaLink="true">https://fortiguard.fortinet.com/psirt/FG-IR-26-186</guid>
+      <pubDate>Wed, 21 Oct 2026 07:00:00 +0000</pubDate>
+      <description>{"Severity":"MEDIUM","CVE":["CVE-2026-109618","CVE-2026-109619","CVE-2026-115560","cve-2026-109618","cve-2026-109619"],"AffectedProduct":["FortiDDoS 5.7","FortiDDoS 5.6","FortiSOAR PaaS 8.0","FortiSOAR PaaS 7.6","FortiSOAR on-premise 8.0","FortiSOAR on-premise 7.6"],"AffectedVersions":[{"Product":"FortiDDoS 5.7","Versions":"5.7.0 through 5.7.4"},{"Product":"FortiDDoS 5.6","Versions":"5.6 all versions"},{"Product":"FortiSOAR PaaS 8.0","Versions":"8.0.0"},{"Product":"FortiSOAR PaaS 7.6","Versions":"7.6.0 through 7.6.7"},{"Product":"FortiSOAR on-premise 8.0","Versions":"8.0.0"},{"Product":"FortiSOAR on-premise 7.6","Versions":"7.6.0 through 7.6.7"}],"FixedVersion":[{"Product":"FortiDDoS 5.7","Solution":"Upgrade to 5.7.5 or above"},{"Product":"FortiDDoS 5.6","Solution":"Migrate to a fixed release"},{"Product":"FortiSOAR PaaS 8.0","Solution":"Upgrade to 8.0.1 or above"},{"Product":"FortiSOAR PaaS 7.6","Solution":"Upgrade to 7.6.8 or above"},{"Product":"FortiSOAR on-premise 8.0","Solution":"Upgrade to 8.0.1 or above"},{"Product":"FortiSOAR on-premise 7.6","Solution":"Upgrade to 7.6.8 or above"}],"AffectedVersionsText":"FortiDDoS 5.7: 5.7.0 through 5.7.4\nFortiDDoS 5.6: 5.6 all versions\nFortiSOAR PaaS 8.0: 8.0.0\nFortiSOAR PaaS 7.6: 7.6.0 through 7.6.7\nFortiSOAR on-premise 8.0: 8.0.0\nFortiSOAR on-premise 7.6: 7.6.0 through 7.6.7","FixedVersionText":"FortiDDoS 5.7: Upgrade to 5.7.5 or above\nFortiDDoS 5.6: Migrate to a fixed release\nFortiSOAR PaaS 8.0: Upgrade to 8.0.1 or above\nFortiSOAR PaaS 7.6: Upgrade to 7.6.8 or above\nFortiSOAR on-premise 8.0: Upgrade to 8.0.1 or above\nFortiSOAR on-premise 7.6: Upgrade to 7.6.8 or above","ExtractionStatus":"Version table extracted","OriginalPublishedDate":"Wed, 21 Oct 2026 00:00:00 -0700"}</description>
     </item>
     <item>
       <title>Session Hijacking via Global Scope Override in SSLVPN Portal JavaScript</title>
