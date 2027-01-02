@@ -5,7 +5,7 @@
     <link>https://fortiguard.fortinet.com/psirt</link>
     <description>Fortinet PSIRT advisories enriched with affected and fixed versions</description>
     <language>en</language>
-    <lastBuildDate>Fri, 01 Jan 2027 13:29:01 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 12:00:07 +0000</lastBuildDate>
     <item>
       <title>Path confusion vulnerability in GUI</title>
       <link>https://fortiguard.fortinet.com/psirt/FG-IR-26-280</link>
